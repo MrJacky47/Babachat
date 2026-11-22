@@ -5,7 +5,7 @@
    "kategori": "Maklumat peribadi",
    "ikon": "kad nama",
    "tajuk": "Apa itu maklumat peribadi?",
-   "fakta": "Maklumat peribadi ialah apa-apa yang boleh mengenal pasti atau mencari kamu.",
+   "fakta": "Maklumat peribadi ialah maklumat yang boleh menunjukkan siapa kamu atau tempat kamu berada.",
    "nasihat": "Rahsiakan nama penuh, alamat, sekolah dan nombor telefon.",
    "dialog_baba": [
     "Hmm, Baba ada satu rahsia penting!",
@@ -20,7 +20,7 @@
    "fakta": "Alamat rumah memberitahu orang lain di mana kamu tinggal.",
    "nasihat": "Jangan sesekali kongsi alamat rumah dengan kawan dalam talian.",
    "dialog_baba": [
-    "Meerkat tak pernah tunjuk lubang sarangnya kepada orang asing!",
+    "Meerkat tak pernah tunjuk lubang sarangnya kepada orang yang tidak kamu kenal!",
     "Kamu pun jangan beritahu alamat rumah ya."
    ]
   },
@@ -29,8 +29,8 @@
    "kategori": "Maklumat peribadi",
    "ikon": "sekolah",
    "tajuk": "Nama sekolah",
-   "fakta": "Nama sekolah boleh digunakan untuk mencari kamu di dunia sebenar.",
-   "nasihat": "Jangan sebut nama sekolah dalam chat atau profil.",
+   "fakta": "Nama sekolah boleh membantu orang mencari kamu.",
+   "nasihat": "Jangan sebut nama sekolah dalam sembang atau profil.",
    "dialog_baba": [
     "Psst! Orang asing tak perlu tahu sekolah kamu.",
     "Kalau ada yang tanya, cakap sahaja, \"Maaf, itu rahsia.\""
@@ -41,7 +41,7 @@
    "kategori": "Maklumat peribadi",
    "ikon": "telefon",
    "tajuk": "Nombor telefon",
-   "fakta": "Dengan nombor telefon, orang boleh menghubungi kamu di luar aplikasi.",
+   "fakta": "Dengan nombor telefon, orang boleh menghubungi kamu di luar permainan atau aplikasi.",
    "nasihat": "Kongsi nombor telefon dengan keluarga dan kawan yang dikenali sahaja.",
    "dialog_baba": [
     "Nombor telefon ibarat kunci pintu rumah kamu.",
@@ -81,7 +81,7 @@
    "nasihat": "Elakkan memuat naik gambar berpakaian sekolah.",
    "dialog_baba": [
     "Wah, baju sekolah kamu kemas!",
-    "Tapi lencana itu boleh beritahu orang asing di mana kamu belajar."
+    "Tapi lencana itu boleh beritahu orang yang tidak kamu kenal di mana kamu belajar."
    ]
   },
   {
@@ -105,7 +105,7 @@
    "nasihat": "Jangan kongsi rutin harian dengan orang tidak dikenali.",
    "dialog_baba": [
     "Bila kamu bangun, pergi tuisyen, balik rumah...",
-    "Itu semua rahsia keluarga. Jangan cerita kepada orang asing!"
+    "Itu semua rahsia keluarga. Jangan cerita kepada orang yang tidak kamu kenal!"
    ]
   },
   {
@@ -117,7 +117,7 @@
    "nasihat": "Jangan kongsi maklumat keluarga dengan orang yang tidak dikenali.",
    "dialog_baba": [
     "Keluarga meerkat saling menjaga.",
-    "Kita jaga keluarga dengan tidak berkongsi maklumat mereka online."
+    "Kita jaga keluarga dengan tidak berkongsi maklumat mereka dalam talian."
    ]
   },
   {
@@ -129,7 +129,7 @@
    "nasihat": "Jangan ambil gambar kad atau dokumen untuk dikongsi.",
    "dialog_baba": [
     "Kad pelajar kamu ada nama, gambar dan sekolah.",
-    "Itu terlalu banyak maklumat untuk orang asing!"
+    "Itu terlalu banyak maklumat untuk orang yang tidak kamu kenal!"
    ]
   },
   {
@@ -138,7 +138,7 @@
    "ikon": "e-mel",
    "tajuk": "Alamat e-mel",
    "fakta": "Alamat e-mel boleh digunakan untuk menghantar penipuan atau mencuba log masuk.",
-   "nasihat": "Gunakan e-mel keluarga dan jangan kongsi dengan orang asing.",
+   "nasihat": "Gunakan e-mel keluarga dan jangan kongsi dengan orang yang tidak kamu kenal.",
    "dialog_baba": [
     "Peti surat digital kamu perlu dijaga.",
     "Kalau ada mesej pelik, tunjuk kepada ibu bapa ya."
@@ -161,7 +161,7 @@
    "kategori": "Maklumat peribadi",
    "ikon": "cermin",
    "tajuk": "Soalan kuiz pelik",
-   "fakta": "Kuiz online seperti \"nama haiwan pertama kamu\" boleh mendedahkan jawapan keselamatan akaun.",
+   "fakta": "Kuiz dalam talian seperti \"nama haiwan pertama kamu\" boleh mendedahkan jawapan keselamatan akaun.",
    "nasihat": "Elakkan menjawab kuiz yang meminta maklumat peribadi.",
    "dialog_baba": [
     "Kuiz seronok, tapi ada yang licik!",
@@ -173,10 +173,10 @@
    "kategori": "Maklumat peribadi",
    "ikon": "perisai",
    "tajuk": "Profil yang selamat",
-   "fakta": "Profil yang selamat menggunakan avatar, nama samaran dan tetapan private.",
+   "fakta": "Profil yang selamat menggunakan avatar, nama samaran dan tetapan peribadi.",
    "nasihat": "Minta ibu bapa membantu menyemak profil kamu.",
    "dialog_baba": [
-    "Profil Baba? Avatar meerkat, nama samaran, akaun private!",
+    "Profil Baba? Avatar meerkat, nama samaran, akaun peribadi!",
     "Jom buat profil kamu sehebat perisai!"
    ]
   },
@@ -189,7 +189,7 @@
    "nasihat": "Fikir sebelum kongsi: adakah aku selesa jika semua orang melihatnya?",
    "dialog_baba": [
     "Jejak kaki di pasir hilang dibawa angin...",
-    "Tapi jejak digital boleh kekal lama. Melangkah dengan berhati-hati!"
+    "Tapi jejak digital boleh kekal lama. Melangkah dengan sentiasa berjaga-jaga!"
    ]
   },
   {
@@ -209,7 +209,7 @@
    "kategori": "Kata laluan",
    "ikon": "kunci rosak",
    "tajuk": "Kata laluan lemah",
-   "fakta": "Kata laluan seperti 123456 atau \"password\" mudah diteka.",
+   "fakta": "Kata laluan seperti 123456 atau \"kata laluan\" mudah diteka.",
    "nasihat": "Jangan guna nama, tarikh lahir atau nombor berturutan.",
    "dialog_baba": [
     "1-2-3-4-5-6? Alamak, itu kunci yang paling mudah dibuka!",
@@ -304,12 +304,12 @@
    "id": "IG026",
    "kategori": "Kata laluan",
    "ikon": "admin",
-   "tajuk": "Admin palsu",
-   "fakta": "Admin atau staf game sebenar tidak akan meminta kata laluan kamu.",
-   "nasihat": "Laporkan sesiapa yang menyamar sebagai admin.",
+   "tajuk": "Pentadbir palsu",
+   "fakta": "Pentadbir atau staf permainan sebenar tidak akan meminta kata laluan kamu.",
+   "nasihat": "Laporkan sesiapa yang menyamar sebagai pentadbir.",
    "dialog_baba": [
-    "\"Saya admin, bagi password.\" Hmm, mencurigakan!",
-    "Admin sebenar tak perlukan kata laluan kamu."
+    "\"Saya pentadbir, bagi kata laluan.\" Hmm, mencurigakan!",
+    "Pentadbir sebenar tak perlukan kata laluan kamu."
    ]
   },
   {
@@ -352,8 +352,8 @@
    "id": "IG030",
    "kategori": "Kata laluan",
    "ikon": "virus",
-   "tajuk": "Fail daripada orang asing",
-   "fakta": "Fail atau aplikasi daripada orang asing boleh mengandungi virus.",
+   "tajuk": "Fail daripada orang yang tidak kamu kenal",
+   "fakta": "Fail atau aplikasi daripada orang yang tidak kamu kenal boleh mengandungi virus.",
    "nasihat": "Jangan buka fail yang dihantar oleh orang tidak dikenali.",
    "dialog_baba": [
     "Hadiah misteri dalam fail? Jangan buka!",
@@ -405,7 +405,7 @@
    "nasihat": "Jangan nilai seseorang selamat hanya kerana dia nampak baik.",
    "dialog_baba": [
     "Pemangsa tak semestinya nampak jahat.",
-    "Ada yang sangat peramah. Sebab itu kita berhati-hati."
+    "Ada yang sangat peramah. Sebab itu kita sentiasa berjaga-jaga."
    ]
   },
   {
@@ -436,12 +436,12 @@
    "id": "IG037",
    "kategori": "Kenali grooming",
    "ikon": "game",
-   "tajuk": "Grooming dalam game",
-   "fakta": "Pemangsa menggunakan chat dalam game kerana ramai kanak-kanak bermain di situ.",
-   "nasihat": "Tetapkan chat game kepada \"kawan sahaja\".",
+   "tajuk": "Grooming dalam permainan",
+   "fakta": "Pemangsa menggunakan sembang dalam permainan kerana ramai kanak-kanak bermain di situ.",
+   "nasihat": "Tetapkan sembang dalam permainan kepada \"kawan sahaja\".",
    "dialog_baba": [
-    "Game memang seronok!",
-    "Tapi chat dalam game kadang-kadang ada orang yang berniat jahat."
+    "Permainan memang seronok!",
+    "Tapi sembang dalam permainan kadang-kadang ada orang yang berniat jahat."
    ]
   },
   {
@@ -450,10 +450,10 @@
    "ikon": "bintang",
    "tajuk": "Pujian berlebihan",
    "fakta": "Pemangsa memuji berlebihan supaya kamu rasa istimewa.",
-   "nasihat": "Berhati-hati dengan pujian yang terlalu banyak daripada orang asing.",
+   "nasihat": "Berhati-hati dengan pujian yang terlalu banyak daripada orang yang tidak kamu kenal.",
    "dialog_baba": [
     "\"Kamu paling hebat di dunia!\" Wah, bunyinya manis...",
-    "Tapi kalau terlalu manis, kita kena berhati-hati."
+    "Tapi kalau terlalu manis, kita kena sentiasa berjaga-jaga."
    ]
   },
   {
@@ -500,7 +500,7 @@
    "fakta": "Pemangsa sering mengajak berpindah ke aplikasi yang lebih tersembunyi.",
    "nasihat": "Kekal di tempat yang ibu bapa boleh nampak.",
    "dialog_baba": [
-    "\"Jom chat di aplikasi lain.\" Kenapa ya?",
+    "\"Jom sembang di aplikasi lain.\" Kenapa ya?",
     "Kalau perlu disorok, itu tanda bahaya!"
    ]
   },
@@ -513,7 +513,7 @@
    "nasihat": "Letakkan telefon jauh dari katil pada waktu malam.",
    "dialog_baba": [
     "Mata Baba dah mengantuk...",
-    "Malam untuk tidur, bukan untuk chat rahsia!"
+    "Malam untuk tidur, bukan untuk sembang rahsia!"
    ]
   },
   {
@@ -521,10 +521,10 @@
    "kategori": "Kenali grooming",
    "ikon": "soalan",
    "tajuk": "Soalan semakin peribadi",
-   "fakta": "Perbualan yang beralih daripada game kepada hal peribadi ialah tanda amaran.",
+   "fakta": "Perbualan yang beralih daripada permainan kepada hal peribadi ialah tanda amaran.",
    "nasihat": "Berhenti jika soalan membuat kamu tidak selesa.",
    "dialog_baba": [
-    "Mula-mula tanya pasal game...",
+    "Mula-mula tanya pasal permainan...",
     "Lepas itu tanya pasal badan dan keluarga? Stop!"
    ]
   },
@@ -569,7 +569,7 @@
    "kategori": "Kenali grooming",
    "ikon": "rumah",
    "tajuk": "Orang yang dikenali",
-   "fakta": "Grooming juga boleh dilakukan oleh orang yang dikenali, bukan hanya orang asing.",
+   "fakta": "Grooming juga boleh dilakukan oleh orang yang dikenali, bukan hanya orang yang tidak kamu kenal.",
    "nasihat": "Beritahu orang dewasa lain yang dipercayai jika sesiapa membuat kamu tidak selesa.",
    "dialog_baba": [
     "Kadang-kadang orang yang kita kenal pun buat kita rasa pelik.",
@@ -617,10 +617,10 @@
    "kategori": "Kenali grooming",
    "ikon": "telefon",
    "tajuk": "Grooming boleh berlaku di mana-mana aplikasi",
-   "fakta": "Grooming boleh berlaku dalam game, media sosial, aplikasi chat dan laman video.",
+   "fakta": "Grooming boleh berlaku dalam permainan, media sosial, aplikasi sembang dan laman video.",
    "nasihat": "Gunakan langkah keselamatan yang sama di semua aplikasi.",
    "dialog_baba": [
-    "Game, video, chat... semuanya ada pintu masuk.",
+    "Permainan, video, sembang... semuanya ada pintu masuk.",
     "Bawa perisai keselamatan kamu ke mana-mana aplikasi!"
    ]
   },
@@ -652,11 +652,11 @@
    "id": "IG055",
    "kategori": "Tanda amaran",
    "ikon": "video",
-   "tajuk": "Ajak video call",
-   "fakta": "Ajakan video call ketika kamu bersendirian ialah tanda bahaya.",
+   "tajuk": "Ajak panggilan video",
+   "fakta": "Ajakan panggilan video ketika kamu bersendirian ialah tanda bahaya.",
    "nasihat": "Tolak dan beritahu ibu bapa.",
    "dialog_baba": [
-    "Video call dengan orang asing? No, no, no!",
+    "Panggilan video dengan orang yang tidak kamu kenal? No, no, no!",
     "Baba geleng kepala laju-laju."
    ]
   },
@@ -692,7 +692,7 @@
    "fakta": "Tawaran duit atau kredit sebagai pertukaran ialah taktik pemangsa.",
    "nasihat": "Tolak tawaran dan beritahu orang dewasa.",
    "dialog_baba": [
-    "Duit percuma? Kredit game percuma?",
+    "Duit percuma? Kredit permainan percuma?",
     "Tak ada benda percuma yang datang dengan syarat pelik!"
    ]
   },
@@ -717,7 +717,7 @@
    "nasihat": "Kamu tidak wajib membalas sesiapa.",
    "dialog_baba": [
     "\"Saya sedih kalau kamu tak balas.\" Alamak...",
-    "Kamu tak bertanggungjawab atas perasaan orang asing."
+    "Kamu tak bertanggungjawab atas perasaan orang yang tidak kamu kenal."
    ]
   },
   {
@@ -725,7 +725,7 @@
    "kategori": "Tanda amaran",
    "ikon": "cinta",
    "tajuk": "Kata \"sayang\" atau \"cinta\"",
-   "fakta": "Orang dewasa yang menyatakan cinta kepada kanak-kanak online ialah tanda bahaya.",
+   "fakta": "Orang dewasa yang menyatakan cinta kepada kanak-kanak dalam talian ialah tanda bahaya.",
    "nasihat": "Beritahu orang dewasa yang dipercayai.",
    "dialog_baba": [
     "Orang dalam talian kata dia sayang kamu?",
@@ -741,7 +741,7 @@
    "nasihat": "Hentikan perbualan dan beritahu orang dewasa sekarang.",
    "dialog_baba": [
     "Soalan macam ini tak sesuai langsung!",
-    "Tutup chat dan beritahu orang dewasa."
+    "Tutup sembang dan beritahu orang dewasa."
    ]
   },
   {
@@ -772,11 +772,11 @@
    "id": "IG065",
    "kategori": "Tanda amaran",
    "ikon": "padam",
-   "tajuk": "Disuruh padam chat",
+   "tajuk": "Disuruh padam sembang",
    "fakta": "Disuruh memadam perbualan ialah cara menyembunyikan bukti.",
    "nasihat": "Simpan perbualan dan tunjuk kepada orang dewasa.",
    "dialog_baba": [
-    "\"Padam chat kita.\" Kenapa?",
+    "\"Padam sembang kita.\" Kenapa?",
     "Kita simpan dan tunjuk kepada ibu bapa!"
    ]
   },
@@ -860,7 +860,7 @@
    "fakta": "Orang yang mahu berbual hanya ketika ibu bapa kamu tiada sedang cuba bersembunyi.",
    "nasihat": "Beritahu ibu bapa tentang permintaan seperti ini.",
    "dialog_baba": [
-    "\"Chat bila mak ayah tak ada, okey?\"",
+    "\"Sembang bila mak ayah tak ada, okey?\"",
     "Kenapa perlu tunggu mereka tiada? Itu tanda bahaya!"
    ]
   },
@@ -905,7 +905,7 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "kotak hadiah",
    "tajuk": "Hadiah bersyarat",
-   "fakta": "Hadiah daripada orang asing boleh digunakan supaya kamu rasa terhutang budi.",
+   "fakta": "Hadiah daripada orang yang tidak kamu kenal boleh digunakan supaya kamu rasa terhutang budi.",
    "nasihat": "Beritahu ibu bapa tentang hadiah daripada orang tidak dikenali.",
    "dialog_baba": [
     "Hadiah yang datang dengan \"kena tolong saya\"?",
@@ -916,12 +916,12 @@
    "id": "IG077",
    "kategori": "Rahsia & hadiah",
    "ikon": "permata",
-   "tajuk": "Kredit game",
-   "fakta": "Kredit, diamond atau skin game juga boleh menjadi alat grooming.",
-   "nasihat": "Tolak hadiah game daripada orang yang tidak dikenali.",
+   "tajuk": "Kredit permainan",
+   "fakta": "Kredit, diamond atau skin permainan juga boleh menjadi alat grooming.",
+   "nasihat": "Tolak hadiah permainan daripada orang yang tidak dikenali.",
    "dialog_baba": [
     "Diamond berkilau-kilau...",
-    "Tapi kalau daripada orang asing, Baba kata: tak apa, terima kasih!"
+    "Tapi kalau daripada orang yang tidak kamu kenal, Baba kata: tak apa, terima kasih!"
    ]
   },
   {
@@ -1048,12 +1048,12 @@
    "id": "IG088",
    "kategori": "Gambar & kamera",
    "ikon": "screenshot",
-   "tajuk": "Screenshot",
-   "fakta": "Mesej atau gambar yang \"hilang sendiri\" masih boleh di-screenshot.",
+   "tajuk": "Tangkap layar",
+   "fakta": "Mesej atau gambar yang \"hilang sendiri\" masih boleh di-tangkap layar.",
    "nasihat": "Jangan percaya aplikasi yang kata gambar akan hilang.",
    "dialog_baba": [
     "Gambar hilang dalam 10 saat?",
-    "Tapi screenshot ambil masa 1 saat sahaja!"
+    "Tapi tangkap layar ambil masa 1 saat sahaja!"
    ]
   },
   {
@@ -1073,7 +1073,7 @@
    "kategori": "Gambar & kamera",
    "ikon": "avatar",
    "tajuk": "Avatar sebagai profil",
-   "fakta": "Avatar melindungi wajah kamu daripada orang asing.",
+   "fakta": "Avatar melindungi wajah kamu daripada orang yang tidak kamu kenal.",
    "nasihat": "Gunakan avatar atau kartun sebagai gambar profil.",
    "dialog_baba": [
     "Gambar profil Baba ialah avatar meerkat!",
@@ -1133,7 +1133,7 @@
    "kategori": "Gambar & kamera",
    "ikon": "live",
    "tajuk": "Siaran langsung",
-   "fakta": "Siaran langsung boleh menunjukkan wajah, rumah dan lokasi kamu kepada orang asing.",
+   "fakta": "Siaran langsung boleh menunjukkan wajah, rumah dan lokasi kamu kepada orang yang tidak kamu kenal.",
    "nasihat": "Bincang dengan ibu bapa sebelum membuat siaran langsung.",
    "dialog_baba": [
     "Live? Semua orang di dunia boleh tengok!",
@@ -1146,10 +1146,10 @@
    "ikon": "mikrofon",
    "tajuk": "Mikrofon",
    "fakta": "Suara kamu boleh mendedahkan umur dan maklumat lain.",
-   "nasihat": "Gunakan chat teks dengan orang yang tidak dikenali.",
+   "nasihat": "Gunakan sembang teks dengan orang yang tidak dikenali.",
    "dialog_baba": [
     "Suara comel kamu boleh beritahu umur kamu.",
-    "Dengan orang asing, guna teks sahaja."
+    "Dengan orang yang tidak kamu kenal, guna teks sahaja."
    ]
   },
   {
@@ -1253,7 +1253,7 @@
    "kategori": "Berjumpa & lokasi",
    "ikon": "matahari",
    "tajuk": "Siang pun tidak selamat",
-   "fakta": "Waktu siang atau tempat ramai tidak menjadikan pertemuan dengan orang asing selamat.",
+   "fakta": "Waktu siang atau tempat ramai tidak menjadikan pertemuan dengan orang yang tidak kamu kenal selamat.",
    "nasihat": "Tolak semua ajakan berjumpa.",
    "dialog_baba": [
     "Siang hari, tempat ramai...",
@@ -1278,7 +1278,7 @@
    "ikon": "lokasi",
    "tajuk": "Kongsi lokasi",
    "fakta": "Perkongsian lokasi secara langsung menunjukkan di mana kamu berada setiap masa.",
-   "nasihat": "Matikan perkongsian lokasi untuk orang asing.",
+   "nasihat": "Matikan perkongsian lokasi untuk orang yang tidak kamu kenal.",
    "dialog_baba": [
     "Titik biru di peta itu ialah kamu!",
     "Hanya keluarga boleh melihatnya."
@@ -1422,9 +1422,9 @@
    "ikon": "bukti",
    "tajuk": "Simpan bukti ugutan",
    "fakta": "Bukti ugutan membantu orang dewasa dan polis mengambil tindakan.",
-   "nasihat": "Ambil screenshot dan jangan balas.",
+   "nasihat": "Ambil tangkap layar dan jangan balas.",
    "dialog_baba": [
-    "Ugutan? Ambil screenshot dulu!",
+    "Ugutan? Ambil tangkap layar dulu!",
     "Bukti itu senjata kita."
    ]
   },
@@ -1541,22 +1541,22 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "screenshot",
    "tajuk": "Simpan bukti",
-   "fakta": "Screenshot yang menunjukkan nama akaun, mesej dan tarikh sangat berguna.",
-   "nasihat": "Ambil screenshot sebelum block.",
+   "fakta": "Tangkap layar yang menunjukkan nama akaun, mesej dan tarikh sangat berguna.",
+   "nasihat": "Ambil tangkap layar sebelum sekat.",
    "dialog_baba": [
     "Langkah pertama: tangkap bukti!",
-    "Klik screenshot, kemudian block."
+    "Klik tangkap layar, kemudian sekat."
    ]
   },
   {
    "id": "IG130",
    "kategori": "Dapatkan bantuan",
    "ikon": "block",
-   "tajuk": "Block",
-   "fakta": "Block menghalang orang itu menghubungi kamu.",
-   "nasihat": "Block orang yang membuat kamu tidak selesa.",
+   "tajuk": "Sekat",
+   "fakta": "Sekat menghalang orang itu menghubungi kamu.",
+   "nasihat": "Sekat orang yang membuat kamu tidak selesa.",
    "dialog_baba": [
-    "Tekan block, dan dia tak boleh hantar mesej lagi!",
+    "Tekan sekat, dan dia tak boleh hantar mesej lagi!",
     "Mudah dan berkesan."
    ]
   },
@@ -1564,11 +1564,11 @@
    "id": "IG131",
    "kategori": "Dapatkan bantuan",
    "ikon": "bendera",
-   "tajuk": "Report",
-   "fakta": "Report memberitahu pihak aplikasi tentang tingkah laku yang salah.",
+   "tajuk": "Lapor",
+   "fakta": "Lapor memberitahu pihak aplikasi tentang tingkah laku yang salah.",
    "nasihat": "Laporkan akaun yang mencurigakan.",
    "dialog_baba": [
-    "Report membantu melindungi kanak-kanak lain juga.",
+    "Lapor membantu melindungi kanak-kanak lain juga.",
     "Kamu wira keselamatan!"
    ]
   },
@@ -1577,7 +1577,7 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "langkah",
    "tajuk": "Tiga langkah penting",
-   "fakta": "Simpan bukti, block, dan beritahu orang dewasa.",
+   "fakta": "Simpan bukti, sekat, dan beritahu orang dewasa.",
    "nasihat": "Ingat: Simpan, Sekat, Cerita.",
    "dialog_baba": [
     "Baba ajar mantera keselamatan!",
@@ -1698,7 +1698,7 @@
    "ikon": "mulut",
    "tajuk": "Jangan balas",
    "fakta": "Membalas pembuli boleh memburukkan keadaan.",
-   "nasihat": "Simpan bukti, block dan beritahu orang dewasa.",
+   "nasihat": "Simpan bukti, sekat dan beritahu orang dewasa.",
    "dialog_baba": [
     "Pembuli mahu reaksi kamu.",
     "Jangan beri! Simpan bukti dan beritahu orang dewasa."
@@ -1770,10 +1770,10 @@
    "ikon": "troll",
    "tajuk": "Troll",
    "fakta": "Troll sengaja menulis perkara menyakitkan untuk mendapatkan reaksi.",
-   "nasihat": "Jangan layan; block sahaja.",
+   "nasihat": "Jangan layan; sekat sahaja.",
    "dialog_baba": [
     "Troll lapar reaksi kamu.",
-    "Jangan beri makan troll! Block sahaja."
+    "Jangan beri makan troll! Sekat sahaja."
    ]
   },
   {
@@ -1809,7 +1809,7 @@
    "nasihat": "Laporkan akaun palsu kepada aplikasi.",
    "dialog_baba": [
     "Ada akaun menyamar jadi kamu?",
-    "Screenshot, laporkan dan beritahu ibu bapa."
+    "Tangkap layar, laporkan dan beritahu ibu bapa."
    ]
   },
   {
@@ -1828,11 +1828,11 @@
    "id": "IG153",
    "kategori": "Buli siber",
    "ikon": "maki",
-   "tajuk": "Kata kasar dalam game",
-   "fakta": "Kata kasar dalam game juga ialah buli.",
-   "nasihat": "Mute, block dan laporkan pemain tersebut.",
+   "tajuk": "Kata kasar dalam permainan",
+   "fakta": "Kata kasar dalam permainan juga ialah buli.",
+   "nasihat": "Mute, sekat dan laporkan pemain tersebut.",
    "dialog_baba": [
-    "Ada orang maki dalam game?",
+    "Ada orang maki dalam permainan?",
     "Mute dia dan teruskan main dengan gembira!"
    ]
   },
@@ -1937,7 +1937,7 @@
    "kategori": "Penipuan",
    "ikon": "kad",
    "tajuk": "Maklumat bank",
-   "fakta": "Sesiapa yang meminta maklumat kad bank melalui chat ialah penipu.",
+   "fakta": "Sesiapa yang meminta maklumat kad bank melalui sembang ialah penipu.",
    "nasihat": "Jangan hantar maklumat kad atau bank.",
    "dialog_baba": [
     "Minta gambar kad bank ibu?",
@@ -1949,10 +1949,10 @@
    "kategori": "Penipuan",
    "ikon": "tukar",
    "tajuk": "Tukar akaun",
-   "fakta": "Menukar atau menjual akaun game boleh menyebabkan kamu hilang akaun.",
+   "fakta": "Menukar atau menjual akaun permainan boleh menyebabkan kamu hilang akaun.",
    "nasihat": "Jangan tukar akaun dengan sesiapa.",
    "dialog_baba": [
-    "Tukar akaun dengan orang asing?",
+    "Tukar akaun dengan orang yang tidak kamu kenal?",
     "Nanti akaun kamu hilang! Jangan ya."
    ]
   },
@@ -1994,7 +1994,7 @@
   },
   {
    "id": "IG167",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "umur",
    "tajuk": "Had umur media sosial",
    "fakta": "Kebanyakan aplikasi media sosial menetapkan umur minimum 13 tahun.",
@@ -2006,22 +2006,22 @@
   },
   {
    "id": "IG168",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "game",
-   "tajuk": "Had umur game",
-   "fakta": "Setiap game ada had umur yang menunjukkan kesesuaian kandungannya.",
-   "nasihat": "Pilih game yang sesuai dengan umur kamu.",
+   "tajuk": "Had umur permainan",
+   "fakta": "Setiap permainan ada had umur yang menunjukkan kesesuaian kandungannya.",
+   "nasihat": "Pilih permainan yang sesuai dengan umur kamu.",
    "dialog_baba": [
-    "Semak label umur game sebelum main.",
-    "Game yang sesuai lebih seronok dan selamat!"
+    "Semak label umur permainan sebelum main.",
+    "Permainan yang sesuai lebih seronok dan selamat!"
    ]
   },
   {
    "id": "IG169",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "kawan sahaja",
-   "tajuk": "Chat \"kawan sahaja\"",
-   "fakta": "Tetapan chat \"kawan sahaja\" menghalang orang asing menghantar mesej.",
+   "tajuk": "Sembang \"kawan sahaja\"",
+   "fakta": "Tetapan sembang \"kawan sahaja\" menghalang orang yang tidak kamu kenal menghantar mesej.",
    "nasihat": "Hidupkan tetapan ini dengan bantuan ibu bapa.",
    "dialog_baba": [
     "Satu tetapan kecil, satu perlindungan besar!",
@@ -2030,19 +2030,19 @@
   },
   {
    "id": "IG170",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "kunci",
-   "tajuk": "Akaun private",
-   "fakta": "Akaun private menghadkan siapa yang boleh melihat siaran kamu.",
-   "nasihat": "Tetapkan akaun kepada private.",
+   "tajuk": "Akaun peribadi",
+   "fakta": "Akaun peribadi menghadkan siapa yang boleh melihat siaran kamu.",
+   "nasihat": "Tetapkan akaun kepada peribadi.",
    "dialog_baba": [
-    "Akaun private ibarat taman berpagar.",
+    "Akaun peribadi ibarat taman berpagar.",
     "Hanya kawan yang kamu pilih boleh masuk."
    ]
   },
   {
    "id": "IG171",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "follow",
    "tajuk": "Pengikut asing",
    "fakta": "Orang asing yang mengikut akaun kamu boleh melihat siaran kamu jika akaun awam.",
@@ -2054,7 +2054,7 @@
   },
   {
    "id": "IG172",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "trend",
    "tajuk": "Cabaran berbahaya",
    "fakta": "Sesetengah cabaran viral boleh menyebabkan kecederaan.",
@@ -2066,7 +2066,7 @@
   },
   {
    "id": "IG173",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "berita",
    "tajuk": "Berita palsu",
    "fakta": "Tidak semua yang dikongsi di internet adalah benar.",
@@ -2078,45 +2078,45 @@
   },
   {
    "id": "IG174",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "komen",
    "tajuk": "Komen pelik",
    "fakta": "Komen yang tidak sesuai pada siaran kamu boleh dipadam dan dilaporkan.",
-   "nasihat": "Padam, block dan beritahu orang dewasa.",
+   "nasihat": "Padam, sekat dan beritahu orang dewasa.",
    "dialog_baba": [
     "Komen pelik di video kamu?",
-    "Padam, block, beritahu. Selesai!"
+    "Padam, sekat, beritahu. Selesai!"
    ]
   },
   {
    "id": "IG175",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "kahwin",
-   "tajuk": "\"Kahwin\" dalam game",
-   "fakta": "Permintaan berpasangan atau \"kahwin\" daripada orang asing dalam game boleh menjadi permulaan grooming.",
+   "tajuk": "\"Kahwin\" dalam permainan",
+   "fakta": "Permintaan berpasangan atau \"kahwin\" daripada orang yang tidak kamu kenal dalam permainan boleh menjadi permulaan grooming.",
    "nasihat": "Tolak dan beritahu orang dewasa.",
    "dialog_baba": [
-    "Kahwin dalam game? Hmm...",
-    "Dengan orang asing, Baba kata tak perlu!"
+    "Kahwin dalam permainan? Hmm...",
+    "Dengan orang yang tidak kamu kenal, Baba kata tak perlu!"
    ]
   },
   {
    "id": "IG176",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "server",
-   "tajuk": "Server orang asing",
-   "fakta": "Server atau group besar mungkin mempunyai orang dewasa yang tidak dikenali.",
+   "tajuk": "Pelayan permainan orang yang tidak kamu kenal",
+   "fakta": "Pelayan permainan atau group besar mungkin mempunyai orang dewasa yang tidak dikenali.",
    "nasihat": "Tanya ibu bapa sebelum menyertai.",
    "dialog_baba": [
-    "Jemputan ke server misteri?",
+    "Jemputan ke pelayan permainan misteri?",
     "Tanya ibu bapa dulu ya."
    ]
   },
   {
    "id": "IG177",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "streaming",
-   "tajuk": "Streaming game",
+   "tajuk": "Streaming permainan",
    "fakta": "Streaming boleh mendedahkan wajah, suara dan rumah kamu.",
    "nasihat": "Jangan tunjuk muka atau maklumat peribadi semasa streaming.",
    "dialog_baba": [
@@ -2126,31 +2126,31 @@
   },
   {
    "id": "IG178",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "beli",
-   "tajuk": "Pembelian dalam game",
-   "fakta": "Pembelian dalam game menggunakan wang sebenar.",
+   "tajuk": "Pembelian dalam permainan",
+   "fakta": "Pembelian dalam permainan menggunakan wang sebenar.",
    "nasihat": "Minta izin ibu bapa sebelum membeli.",
    "dialog_baba": [
-    "Item berkilat dalam game itu guna duit betul!",
+    "Item berkilat dalam permainan itu guna duit betul!",
     "Tanya ibu bapa dulu."
    ]
   },
   {
    "id": "IG179",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "iklan",
-   "tajuk": "Iklan dalam game",
-   "fakta": "Iklan dalam game boleh membawa ke laman yang tidak sesuai.",
+   "tajuk": "Iklan dalam permainan",
+   "fakta": "Iklan dalam permainan boleh membawa ke laman yang tidak sesuai.",
    "nasihat": "Jangan tekan iklan; tunjuk kepada ibu bapa.",
    "dialog_baba": [
-    "Iklan pelik dalam game?",
+    "Iklan pelik dalam permainan?",
     "Jangan tekan. Tunjuk kepada ibu bapa."
    ]
   },
   {
    "id": "IG180",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "jam",
    "tajuk": "Masa bermain",
    "fakta": "Bermain terlalu lama boleh menjejaskan tidur, belajar dan kesihatan.",
@@ -2162,19 +2162,19 @@
   },
   {
    "id": "IG181",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "dm",
-   "tajuk": "Mesej peribadi daripada orang asing",
-   "fakta": "Kamu tidak wajib membalas mesej peribadi daripada orang asing.",
-   "nasihat": "Abaikan, block atau beritahu orang dewasa.",
+   "tajuk": "Mesej peribadi daripada orang yang tidak kamu kenal",
+   "fakta": "Kamu tidak wajib membalas mesej peribadi daripada orang yang tidak kamu kenal.",
+   "nasihat": "Abaikan, sekat atau beritahu orang dewasa.",
    "dialog_baba": [
-    "DM daripada orang asing?",
+    "Mesej peribadi daripada orang yang tidak kamu kenal?",
     "Tak perlu balas. Baba tak balas mesej misteri!"
    ]
   },
   {
    "id": "IG182",
-   "kategori": "Game & media sosial",
+   "kategori": "Permainan & media sosial",
    "ikon": "suka",
    "tajuk": "Like bukan nilai diri",
    "fakta": "Bilangan like tidak menentukan nilai diri kamu.",
@@ -2392,7 +2392,7 @@
    "id": "IG200",
    "kategori": "Kesejahteraan digital",
    "ikon": "senyum",
-   "tajuk": "Perasaan online",
+   "tajuk": "Perasaan dalam talian",
    "fakta": "Apa yang kita lihat di internet boleh mempengaruhi perasaan.",
    "nasihat": "Berehat jika internet membuat kamu sedih atau risau.",
    "dialog_baba": [

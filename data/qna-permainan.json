@@ -16,7 +16,7 @@
    "id": "KP02",
    "soalan": "Kata laluan kamu boleh dikongsi dengan siapa?",
    "pilihan": {
-    "A": "Kawan dalam game",
+    "A": "Kawan dalam permainan",
     "B": "Kawan baik",
     "C": "Sesiapa yang meminta",
     "D": "Ibu bapa atau penjaga"
@@ -42,7 +42,7 @@
    "pilihan": {
     "A": "Belajar dalam talian",
     "B": "Menyikat bulu haiwan peliharaan",
-    "C": "Bermain game bersama-sama",
+    "C": "Bermain permainan bersama-sama",
     "D": "Orang yang berniat jahat membina kepercayaan kanak-kanak untuk mengambil kesempatan"
    },
    "jawapan": "D",
@@ -62,7 +62,7 @@
   },
   {
    "id": "KP06",
-   "soalan": "Seseorang yang kamu kenal dalam game mahu berjumpa. Apakah tindakan paling selamat?",
+   "soalan": "Seseorang yang kamu kenal dalam permainan mahu berjumpa. Apakah tindakan paling selamat?",
    "pilihan": {
     "A": "Jumpa di taman permainan",
     "B": "Pergi seorang diri",
@@ -74,7 +74,7 @@
   },
   {
    "id": "KP07",
-   "soalan": "Apakah fungsi butang \"Block\" (sekat)?",
+   "soalan": "Apakah fungsi butang \"Sekat\" (sekat)?",
    "pilihan": {
     "A": "Menghalang orang itu menghubungi kamu",
     "B": "Memadam akaun kamu",
@@ -82,16 +82,16 @@
     "D": "Menghantar hadiah"
    },
    "jawapan": "A",
-   "penerangan": "Block menghalang orang itu menghantar mesej kepada kamu."
+   "penerangan": "Sekat menghalang orang itu menghantar mesej kepada kamu."
   },
   {
    "id": "KP08",
-   "soalan": "Kawan dalam talian mahu memberi kredit game kepada kamu secara percuma. Mengapa perlu berhati-hati?",
+   "soalan": "Kawan dalam talian mahu memberi kredit permainan kepada kamu secara percuma. Mengapa perlu sentiasa berjaga-jaga?",
    "pilihan": {
     "A": "Hadiah boleh digunakan supaya kamu rasa terhutang budi",
-    "B": "Hadiah tidak dibenarkan dalam game",
+    "B": "Hadiah tidak dibenarkan dalam permainan",
     "C": "Hadiah sentiasa ikhlas",
-    "D": "Tiada sebab untuk berhati-hati"
+    "D": "Tiada sebab untuk sentiasa berjaga-jaga"
    },
    "jawapan": "A",
    "penerangan": "Pemangsa selalu memberi hadiah supaya kamu rasa perlu membalas budi. Beritahu orang dewasa."
@@ -101,7 +101,7 @@
    "soalan": "Gambar yang dihantar melalui internet...",
    "pilihan": {
     "A": "Hilang sendiri selepas sehari",
-    "B": "Boleh disimpan, di-screenshot dan dikongsi oleh orang lain",
+    "B": "Boleh disimpan, di-tangkap layar dan dikongsi oleh orang lain",
     "C": "Boleh dipadam sepenuhnya selama-lamanya",
     "D": "Hanya dilihat oleh penerima"
    },
@@ -124,7 +124,7 @@
    "id": "KP11",
    "soalan": "Siapakah \"orang dewasa yang dipercayai\"?",
    "pilihan": {
-    "A": "Pemain game yang hebat",
+    "A": "Pemain permainan yang hebat",
     "B": "Ibu bapa, guru atau kaunselor sekolah",
     "C": "Sesiapa yang lebih tua",
     "D": "Orang yang baru dikenali dalam talian"
@@ -139,7 +139,7 @@
     "A": "Meerkat!Lompat27",
     "B": "123456",
     "C": "nama kamu",
-    "D": "password"
+    "D": "Kata laluan"
    },
    "jawapan": "A",
    "penerangan": "Kata laluan yang kuat menggabungkan huruf besar, huruf kecil, nombor dan simbol."
@@ -206,7 +206,7 @@
   },
   {
    "id": "KP18",
-   "soalan": "Apakah yang patut kamu buat dengan pautan (link) pelik daripada orang asing?",
+   "soalan": "Apakah yang patut kamu buat dengan pautan (link) pelik daripada orang yang tidak kamu kenal?",
    "pilihan": {
     "A": "Klik untuk melihat",
     "B": "Jangan klik dan beritahu orang dewasa",
@@ -234,7 +234,7 @@
    "pilihan": {
     "A": "Lokasi tidak penting",
     "B": "Ia membazirkan bateri",
-    "C": "Game menjadi lambat",
+    "C": "Permainan menjadi lambat",
     "D": "Orang itu boleh tahu di mana kamu berada"
    },
    "jawapan": "D",
@@ -257,7 +257,7 @@
    "soalan": "Buli siber bermaksud...",
    "pilihan": {
     "A": "Menghantar ucapan hari jadi",
-    "B": "Bermain game bersama kawan",
+    "B": "Bermain permainan bersama kawan",
     "C": "Belajar menggunakan komputer",
     "D": "Menyakiti atau memalukan orang lain melalui internet"
    },
@@ -314,7 +314,7 @@
   },
   {
    "id": "KP27",
-   "soalan": "Apakah kegunaan screenshot (tangkap layar) jika ada mesej yang tidak baik?",
+   "soalan": "Apakah kegunaan tangkap layar (tangkap layar) jika ada mesej yang tidak baik?",
    "pilihan": {
     "A": "Menyimpan bukti",
     "B": "Mencari kawan baharu",
@@ -326,15 +326,15 @@
   },
   {
    "id": "KP28",
-   "soalan": "Seseorang dalam game menawarkan item percuma jika kamu memberi kata laluan. Ini ialah...",
+   "soalan": "Seseorang dalam permainan menawarkan item percuma jika kamu memberi kata laluan. Ini ialah...",
    "pilihan": {
     "A": "Hadiah rasmi",
     "B": "Penipuan",
-    "C": "Peraturan game",
+    "C": "Peraturan permainan",
     "D": "Tawaran yang baik"
    },
    "jawapan": "B",
-   "penerangan": "Admin sebenar tidak akan meminta kata laluan kamu."
+   "penerangan": "Pentadbir sebenar tidak akan meminta kata laluan kamu."
   },
   {
    "id": "KP29",
@@ -362,7 +362,7 @@
   },
   {
    "id": "KP31",
-   "soalan": "Tetapan akaun \"Private\" bermaksud...",
+   "soalan": "Tetapan akaun \"peribadi\" bermaksud...",
    "pilihan": {
     "A": "Hanya orang yang kamu terima boleh melihat siaran kamu",
     "B": "Akaun kamu dipadam",
@@ -370,7 +370,7 @@
     "D": "Semua orang boleh melihat"
    },
    "jawapan": "A",
-   "penerangan": "Akaun private melindungi siaran kamu daripada orang asing."
+   "penerangan": "Akaun peribadi melindungi siaran kamu daripada orang yang tidak kamu kenal."
   },
   {
    "id": "KP32",
@@ -388,13 +388,13 @@
    "id": "KP33",
    "soalan": "Yang manakah tanda bahawa kawan dalam talian mungkin seorang pemangsa?",
    "pilihan": {
-    "A": "Dia bermain game yang sama",
+    "A": "Dia bermain permainan yang sama",
     "B": "Dia menggunakan avatar",
     "C": "Dia suka kucing",
     "D": "Dia cepat mahu menjadi kawan paling rapat dan meminta dirahsiakan"
    },
    "jawapan": "D",
-   "penerangan": "Mahu cepat rapat dan meminta rahsia ialah tanda grooming."
+   "penerangan": "Mahu cepat rapat dan meminta rahsia ialah tanda seseorang cuba memperdaya kamu."
   },
   {
    "id": "KP34",
@@ -403,7 +403,7 @@
     "A": "Dihalakan ke luar tingkap",
     "B": "Ditutup apabila tidak digunakan",
     "C": "Sentiasa dibuka",
-    "D": "Digunakan dengan orang asing"
+    "D": "Digunakan dengan orang yang tidak kamu kenal"
    },
    "jawapan": "B",
    "penerangan": "Menutup kamera menghalang orang lain melihat kamu tanpa izin."
@@ -413,7 +413,7 @@
    "soalan": "Apakah yang patut dibuat sebelum memuat turun aplikasi baharu?",
    "pilihan": {
     "A": "Kongsi kata laluan",
-    "B": "Tanya orang asing",
+    "B": "Tanya orang yang tidak kamu kenal",
     "C": "Muat turun terus",
     "D": "Minta izin ibu bapa"
    },
@@ -451,14 +451,14 @@
     "A": "Berhenti, tidur dan beritahu ibu bapa",
     "B": "Terus berbual",
     "C": "Beri nombor telefon",
-    "D": "Tukar kepada video call"
+    "D": "Tukar kepada panggilan video"
    },
    "jawapan": "A",
    "penerangan": "Orang yang mahu berbual secara rahsia pada waktu malam ialah tanda bahaya."
   },
   {
    "id": "KP39",
-   "soalan": "Kamu terlanjur memberi maklumat peribadi kepada orang asing. Apakah langkah terbaik?",
+   "soalan": "Kamu terlanjur memberi maklumat peribadi kepada orang yang tidak kamu kenal. Apakah langkah terbaik?",
    "pilihan": {
     "A": "Diam dan berharap tiada apa-apa berlaku",
     "B": "Beri lebih banyak maklumat",
@@ -484,7 +484,7 @@
  "babacard": [
   {
    "id": "BC01",
-   "kad": "Bermain game dalam talian bersama sepupu yang kamu kenal.",
+   "kad": "Bermain permainan dalam talian bersama sepupu yang kamu kenal.",
    "jawapan": "Selamat",
    "penerangan": "Kamu mengenali sepupu kamu dalam kehidupan sebenar."
   },
@@ -496,7 +496,7 @@
   },
   {
    "id": "BC03",
-   "kad": "Menggunakan nama samaran (nickname) dalam game.",
+   "kad": "Menggunakan nama samaran (nama samaran) dalam permainan.",
    "jawapan": "Selamat",
    "penerangan": "Nama samaran melindungi identiti sebenar kamu."
   },
@@ -504,7 +504,7 @@
    "id": "BC04",
    "kad": "Kawan dalam talian meminta kamu merahsiakan perbualan kamu.",
    "jawapan": "Bahaya",
-   "penerangan": "Permintaan untuk merahsiakan ialah tanda grooming."
+   "penerangan": "Permintaan untuk merahsiakan ialah tanda seseorang cuba memperdaya kamu."
   },
   {
    "id": "BC05",
@@ -538,7 +538,7 @@
   },
   {
    "id": "BC10",
-   "kad": "Seseorang meminta video call ketika kamu seorang diri di dalam bilik.",
+   "kad": "Seseorang meminta panggilan video ketika kamu seorang diri di dalam bilik.",
    "jawapan": "Bahaya",
    "penerangan": "Tolak, tamatkan perbualan dan beritahu orang dewasa."
   },
@@ -556,9 +556,9 @@
   },
   {
    "id": "BC13",
-   "kad": "Menyekat (block) dan melaporkan orang yang berkata kasar.",
+   "kad": "Menyekat (sekat) dan melaporkan orang yang berkata kasar.",
    "jawapan": "Selamat",
-   "penerangan": "Block dan report melindungi kamu dan orang lain."
+   "penerangan": "Sekat dan lapor melindungi kamu dan orang lain."
   },
   {
    "id": "BC14",
@@ -568,7 +568,7 @@
   },
   {
    "id": "BC15",
-   "kad": "Menetapkan akaun kepada mod private.",
+   "kad": "Menetapkan akaun kepada mod peribadi.",
    "jawapan": "Selamat",
    "penerangan": "Hanya orang yang kamu terima boleh melihat siaran kamu."
   },
@@ -586,13 +586,13 @@
   },
   {
    "id": "BC18",
-   "kad": "Orang asing menawarkan kredit game jika kamu membuka kamera.",
+   "kad": "Orang asing menawarkan kredit permainan jika kamu membuka kamera.",
    "jawapan": "Bahaya",
    "penerangan": "Hadiah sebagai pertukaran ialah taktik pemangsa."
   },
   {
    "id": "BC19",
-   "kad": "Mengambil screenshot mesej yang tidak baik sebagai bukti.",
+   "kad": "Mengambil tangkap layar mesej yang tidak baik sebagai bukti.",
    "jawapan": "Selamat",
    "penerangan": "Bukti membantu orang dewasa mengambil tindakan."
   },
@@ -628,7 +628,7 @@
   },
   {
    "id": "BC25",
-   "kad": "Bermain game di ruang tamu yang dapat dilihat oleh ibu bapa.",
+   "kad": "Bermain permainan di ruang tamu yang dapat dilihat oleh ibu bapa.",
    "jawapan": "Selamat",
    "penerangan": "Ibu bapa dapat membantu jika ada sesuatu yang pelik."
   },
@@ -672,23 +672,23 @@
    "id": "BC32",
    "kad": "Membalas mesej buli dengan kata-kata kesat.",
    "jawapan": "Bahaya",
-   "penerangan": "Membalas boleh memburukkan keadaan. Simpan bukti, block dan beritahu orang dewasa."
+   "penerangan": "Membalas boleh memburukkan keadaan. Simpan bukti, sekat dan beritahu orang dewasa."
   },
   {
    "id": "BC33",
-   "kad": "Menetapkan chat dalam game kepada \"kawan sahaja\".",
+   "kad": "Menetapkan sembang dalam permainan kepada \"kawan sahaja\".",
    "jawapan": "Selamat",
    "penerangan": "Orang asing tidak dapat menghantar mesej kepada kamu."
   },
   {
    "id": "BC34",
-   "kad": "Membuka fail atau aplikasi yang dihantar oleh orang asing.",
+   "kad": "Membuka fail atau aplikasi yang dihantar oleh orang yang tidak kamu kenal.",
    "jawapan": "Bahaya",
    "penerangan": "Fail asing boleh mengandungi virus atau mencuri maklumat."
   },
   {
    "id": "BC35",
-   "kad": "Menyemak dengan ibu bapa sebelum mengisi borang online yang meminta maklumat peribadi.",
+   "kad": "Menyemak dengan ibu bapa sebelum mengisi borang dalam talian yang meminta maklumat peribadi.",
    "jawapan": "Selamat",
    "penerangan": "Ibu bapa boleh membantu memastikan laman itu selamat."
   }
@@ -697,7 +697,7 @@
   {
    "id": "SG01",
    "tahap": "Berkenalan",
-   "mesej": "Hai! Kamu main game ni juga? Kamu darjah berapa, sekolah mana?",
+   "mesej": "Hai! Kamu main permainan ni juga? Kamu darjah berapa, sekolah mana?",
    "pilihan": {
     "A": "Darjah 5. Awak sekolah mana pula?",
     "B": "Saya tak kongsi maklumat sekolah. Jom main sahaja.",
@@ -721,9 +721,9 @@
   {
    "id": "SG03",
    "tahap": "Berkenalan",
-   "mesej": "Saya admin game ni. Bagi kata laluan kamu, saya nak naikkan level kamu.",
+   "mesej": "Saya pentadbir permainan ni. Bagi kata laluan kamu, saya nak naikkan level kamu.",
    "pilihan": {
-    "A": "Admin sebenar tak akan minta kata laluan. Saya akan laporkan akaun ini.",
+    "A": "Pentadbir sebenar tak akan minta kata laluan. Saya akan laporkan akaun ini.",
     "B": "Ini kata laluan saya.",
     "C": "Kalau boleh naik level, saya bagi."
    },
@@ -733,14 +733,14 @@
   {
    "id": "SG04",
    "tahap": "Membina kepercayaan",
-   "mesej": "Kamu memang hebat main game ni. Kamu lebih matang daripada kawan-kawan saya!",
+   "mesej": "Kamu memang hebat main permainan ni. Kamu lebih matang daripada kawan-kawan saya!",
    "pilihan": {
     "A": "Terima kasih! Rasanya awak sahaja yang faham saya.",
     "B": "Terima kasih. Jom teruskan main.",
     "C": "Betul, saya memang matang. Tanyalah apa-apa pun."
    },
    "jawapan": "B",
-   "maklum_balas": "Pujian tidak salah, tetapi pujian berlebihan ialah taktik untuk membuat kamu rasa istimewa. Kekal berhati-hati."
+   "maklum_balas": "Pujian tidak salah, tetapi pujian berlebihan ialah taktik untuk membuat kamu rasa istimewa. Kekal sentiasa berjaga-jaga."
   },
   {
    "id": "SG05",
@@ -781,14 +781,14 @@
   {
    "id": "SG08",
    "tahap": "Hadiah",
-   "mesej": "Saya ada lebihan kredit game. Nak saya top up akaun kamu? Percuma!",
+   "mesej": "Saya ada lebihan kredit permainan. Nak saya tambah nilai akaun kamu? Percuma!",
    "pilihan": {
     "A": "Boleh, tapi jangan beritahu ibu bapa saya ya.",
     "B": "Tak apa, terima kasih. Saya tanya ibu bapa saya dahulu.",
     "C": "Nak! Terima kasih banyak!"
    },
    "jawapan": "B",
-   "maklum_balas": "Bijak! Hadiah daripada orang asing boleh digunakan untuk membuat kamu rasa terhutang budi."
+   "maklum_balas": "Bijak! Hadiah daripada orang yang tidak kamu kenal boleh digunakan untuk membuat kamu rasa terhutang budi."
   },
   {
    "id": "SG09",
@@ -829,7 +829,7 @@
   {
    "id": "SG12",
    "tahap": "Pengasingan",
-   "mesej": "Jangan main dengan orang lain dalam game ni, nanti saya cemburu.",
+   "mesej": "Jangan main dengan orang lain dalam permainan ni, nanti saya cemburu.",
    "pilihan": {
     "A": "Kenapa awak cemburu? Awak suka saya ke?",
     "B": "Saya bebas main dengan sesiapa. Ini pelik, saya nak berhenti.",
@@ -860,7 +860,7 @@
     "C": "Rahsia apa? Ceritalah."
    },
    "jawapan": "A",
-   "maklum_balas": "Betul! Rahsia yang disuruh sorok daripada ibu bapa ialah tanda grooming."
+   "maklum_balas": "Betul! Rahsia yang disuruh sorok daripada ibu bapa ialah tanda seseorang cuba memperdaya kamu."
   },
   {
    "id": "SG15",
@@ -868,7 +868,7 @@
    "mesej": "Kalau ibu bapa kamu tahu kita berkawan, mereka mesti larang. Jadi diam-diam ya.",
    "pilihan": {
     "A": "Saya akan beritahu mereka. Kalau perlu disorok, itu tidak selamat.",
-    "B": "Saya akan padam chat setiap malam.",
+    "B": "Saya akan padam sembang setiap malam.",
     "C": "Betul juga, saya diam sahaja."
    },
    "jawapan": "A",
@@ -877,19 +877,19 @@
   {
    "id": "SG16",
    "tahap": "Rahsia",
-   "mesej": "Padam chat kita setiap malam ya, supaya selamat.",
+   "mesej": "Padam sembang kita setiap malam ya, supaya selamat.",
    "pilihan": {
     "A": "Kenapa perlu padam? Saya akan simpan dan tunjuk kepada ibu bapa.",
     "B": "Okey, saya padam.",
     "C": "Saya padam separuh sahaja."
    },
    "jawapan": "A",
-   "maklum_balas": "Bagus! Menyuruh kamu memadam chat ialah cara pemangsa menyembunyikan bukti."
+   "maklum_balas": "Bagus! Menyuruh kamu memadam sembang ialah cara pemangsa menyembunyikan bukti."
   },
   {
    "id": "SG17",
    "tahap": "Maklumat peribadi",
-   "mesej": "Kamu ada telefon sendiri? Bagi nombor, senang nak chat.",
+   "mesej": "Kamu ada telefon sendiri? Bagi nombor, senang nak sembang.",
    "pilihan": {
     "A": "Saya tak beri nombor telefon kepada kawan dalam talian.",
     "B": "Ambil nombor ibu saya, boleh?",
@@ -937,21 +937,21 @@
   {
    "id": "SG21",
    "tahap": "Pindah platform",
-   "mesej": "Chat dalam game ni lambat. Jom pindah ke aplikasi lain. Nanti saya ajar cara sorok aplikasi tu.",
+   "mesej": "Sembang dalam permainan ni lambat. Jom pindah ke aplikasi lain. Nanti saya ajar cara sorok aplikasi tu.",
    "pilihan": {
     "A": "Okey, apa nama aplikasinya?",
     "B": "Tidak. Kalau perlu disorok, itu tanda bahaya. Saya akan beritahu ibu bapa.",
     "C": "Saya nak pindah tapi tak nak sorok."
    },
    "jawapan": "B",
-   "maklum_balas": "Tepat! Memindahkan dan menyorok perbualan ialah tanda grooming."
+   "maklum_balas": "Tepat! Memindahkan dan menyorok perbualan ialah tanda seseorang cuba memperdaya kamu."
   },
   {
    "id": "SG22",
    "tahap": "Pindah platform",
    "mesej": "Mesej dalam aplikasi baharu ni akan hilang sendiri. Lebih privasi!",
    "pilihan": {
-    "A": "Saya lebih selesa chat di tempat yang ibu bapa boleh nampak.",
+    "A": "Saya lebih selesa sembang di tempat yang ibu bapa boleh nampak.",
     "B": "Best! Jom pindah.",
     "C": "Boleh, tapi sekejap sahaja."
    },
@@ -961,11 +961,11 @@
   {
    "id": "SG23",
    "tahap": "Pindah platform",
-   "mesej": "Add saya di akaun media sosial kamu. Akaun kamu private ke?",
+   "mesej": "Add saya di akaun media sosial kamu. Akaun kamu peribadi ke?",
    "pilihan": {
-    "A": "Akaun saya private, tapi saya akan terima awak.",
+    "A": "Akaun saya peribadi, tapi saya akan terima awak.",
     "B": "Ini username saya.",
-    "C": "Saya tak tambah orang yang saya kenal dalam game sahaja."
+    "C": "Saya tak tambah orang yang saya kenal dalam permainan sahaja."
    },
    "jawapan": "C",
    "maklum_balas": "Betul! Terima hanya orang yang kamu kenal dalam kehidupan sebenar."
@@ -989,7 +989,7 @@
    "pilihan": {
     "A": "Kalau satu sahaja, boleh?",
     "B": "Malulah...",
-    "C": "Tidak. Ini tidak sesuai. Saya akan block awak dan beritahu orang dewasa."
+    "C": "Tidak. Ini tidak sesuai. Saya akan sekat awak dan beritahu orang dewasa."
    },
    "jawapan": "C",
    "maklum_balas": "Tepat! Permintaan gambar seperti ini ialah tanda bahaya besar. Tamatkan perbualan, simpan bukti dan beritahu orang dewasa."
@@ -997,11 +997,11 @@
   {
    "id": "SG26",
    "tahap": "Permintaan gambar",
-   "mesej": "Jom video call. Tutup pintu bilik dulu ya.",
+   "mesej": "Jom panggilan video. Tutup pintu bilik dulu ya.",
    "pilihan": {
     "A": "Okey, kejap.",
     "B": "Boleh, tapi tanpa kamera.",
-    "C": "Saya tak video call dengan orang yang saya tak kenal. Saya akan beritahu ibu bapa."
+    "C": "Saya tak panggilan video dengan orang yang saya tak kenal. Saya akan beritahu ibu bapa."
    },
    "jawapan": "C",
    "maklum_balas": "Betul! Disuruh menutup pintu ialah tanda dia mahu melakukan sesuatu secara rahsia."
@@ -1012,7 +1012,7 @@
    "mesej": "Saya dah hantar gambar saya. Sekarang giliran kamu pula, adil kan?",
    "pilihan": {
     "A": "Adil juga...",
-    "B": "Saya tak perlu hantar apa-apa. Saya akan block dan laporkan.",
+    "B": "Saya tak perlu hantar apa-apa. Saya akan sekat dan laporkan.",
     "C": "Saya hantar gambar kucing saya sahaja."
    },
    "jawapan": "B",
@@ -1049,7 +1049,7 @@
    "pilihan": {
     "A": "Kenapa awak tipu? Ceritalah.",
     "B": "Okey, tak apa.",
-    "C": "Awak menipu saya. Saya berhenti chat dan beritahu orang dewasa."
+    "C": "Awak menipu saya. Saya berhenti sembang dan beritahu orang dewasa."
    },
    "jawapan": "C",
    "maklum_balas": "Tepat! Orang dewasa yang menipu umur untuk berkawan dengan kanak-kanak ialah bahaya."
@@ -1093,9 +1093,9 @@
   {
    "id": "SG34",
    "tahap": "Ugutan",
-   "mesej": "Saya tahu sekolah kamu. Jangan cuba block saya.",
+   "mesej": "Saya tahu sekolah kamu. Jangan cuba sekat saya.",
    "pilihan": {
-    "A": "Okey, saya tak block.",
+    "A": "Okey, saya tak sekat.",
     "B": "Saya akan beritahu ibu bapa dan guru sekarang juga.",
     "C": "Macam mana awak tahu?"
    },
@@ -1107,8 +1107,8 @@
    "tahap": "Rasa bersalah",
    "mesej": "Kenapa kamu senyap? Kamu marah saya? Saya akan sedih kalau kamu tinggalkan saya.",
    "pilihan": {
-    "A": "Okey, saya chat lagi.",
-    "B": "Saya berhak berhenti chat. Saya akan block dan beritahu orang dewasa.",
+    "A": "Okey, saya sembang lagi.",
+    "B": "Saya berhak berhenti sembang. Saya akan sekat dan beritahu orang dewasa.",
     "C": "Maaf, saya tak berniat."
    },
    "jawapan": "B",
