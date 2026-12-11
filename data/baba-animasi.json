@@ -91,10 +91,10 @@
      "tahan": false
     },
     "lambai": {
-     "n": 14,
-     "ms": 1400,
+     "n": 16,
+     "ms": 1600,
      "fail": "assets/baba/baba-lambai.webp",
-     "tahan": true
+     "tahan": false
     }
    },
    "pusing": {

@@ -5,11 +5,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "kad nama",
    "tajuk": "Apa itu maklumat peribadi?",
-   "fakta": "Maklumat peribadi ialah maklumat yang boleh menunjukkan siapa kamu atau tempat kamu berada.",
+   "fakta": "Maklumat peribadi ialah maklumat yang boleh menunjukkan siapa anda atau tempat anda berada.",
    "nasihat": "Rahsiakan nama penuh, alamat, sekolah dan nombor telefon.",
    "dialog_baba": [
     "Hmm, Baba ada satu rahsia penting!",
-    "Nama penuh, alamat dan sekolah kamu ialah harta karun. Simpan baik-baik ya!"
+    "Nama penuh, alamat dan sekolah anda ialah harta karun. Simpan baik-baik ya!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Maklumat peribadi ialah maklumat yang boleh menunjukkan siapa anda atau tempat anda berada.",
+     "ilu": "kunci"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Rahsiakan nama penuh, alamat, sekolah dan nombor telefon.",
+     "ilu": "telefon"
+    }
    ]
   },
   {
@@ -17,11 +29,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "rumah",
    "tajuk": "Alamat rumah",
-   "fakta": "Alamat rumah memberitahu orang lain di mana kamu tinggal.",
+   "fakta": "Alamat rumah memberitahu orang lain di mana anda tinggal.",
    "nasihat": "Jangan sesekali kongsi alamat rumah dengan kawan dalam talian.",
    "dialog_baba": [
-    "Meerkat tak pernah tunjuk lubang sarangnya kepada orang yang tidak kamu kenal!",
-    "Kamu pun jangan beritahu alamat rumah ya."
+    "Meerkat tak pernah tunjuk lubang sarangnya kepada orang yang tidak anda kenal!",
+    "Anda pun jangan beritahu alamat rumah ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Alamat rumah memberitahu orang lain di mana anda tinggal.",
+     "ilu": "rumah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sesekali kongsi alamat rumah dengan kawan dalam talian.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -29,11 +53,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "sekolah",
    "tajuk": "Nama sekolah",
-   "fakta": "Nama sekolah boleh membantu orang mencari kamu.",
+   "fakta": "Nama sekolah boleh membantu orang mencari anda.",
    "nasihat": "Jangan sebut nama sekolah dalam sembang atau profil.",
    "dialog_baba": [
-    "Psst! Orang asing tak perlu tahu sekolah kamu.",
+    "Psst! Orang asing tak perlu tahu sekolah anda.",
     "Kalau ada yang tanya, cakap sahaja, \"Maaf, itu rahsia.\""
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Nama sekolah boleh membantu orang mencari anda.",
+     "ilu": "sekolah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sebut nama sekolah dalam sembang atau profil.",
+     "ilu": "sembang"
+    }
    ]
   },
   {
@@ -41,11 +77,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "telefon",
    "tajuk": "Nombor telefon",
-   "fakta": "Dengan nombor telefon, orang boleh menghubungi kamu di luar permainan atau aplikasi.",
+   "fakta": "Dengan nombor telefon, orang boleh menghubungi anda di luar permainan atau aplikasi.",
    "nasihat": "Kongsi nombor telefon dengan keluarga dan kawan yang dikenali sahaja.",
    "dialog_baba": [
-    "Nombor telefon ibarat kunci pintu rumah kamu.",
-    "Jangan beri kunci kepada orang yang kamu tak kenal!"
+    "Nombor telefon ibarat kunci pintu rumah anda.",
+    "Jangan beri kunci kepada orang yang anda tak kenal!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Dengan nombor telefon, orang boleh menghubungi anda di luar permainan atau aplikasi.",
+     "ilu": "telefon"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kongsi nombor telefon dengan keluarga dan kawan yang dikenali sahaja.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -53,11 +101,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "kek",
    "tajuk": "Tarikh lahir",
-   "fakta": "Tarikh lahir boleh digunakan untuk meneka kata laluan atau menyamar sebagai kamu.",
+   "fakta": "Tarikh lahir boleh digunakan untuk meneka kata laluan atau menyamar sebagai anda.",
    "nasihat": "Jangan letak tarikh lahir penuh dalam profil.",
    "dialog_baba": [
     "Baba suka hari jadi... tapi tarikhnya rahsia!",
     "Simpan untuk keluarga dan kawan rapat sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tarikh lahir boleh digunakan untuk meneka kata laluan atau menyamar sebagai anda.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan letak tarikh lahir penuh dalam profil.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -65,11 +125,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "topeng",
    "tajuk": "Nama samaran",
-   "fakta": "Nama samaran melindungi nama sebenar kamu di internet.",
+   "fakta": "Nama samaran melindungi nama sebenar anda di internet.",
    "nasihat": "Gunakan nama samaran yang tidak menunjukkan nama, umur atau sekolah.",
    "dialog_baba": [
     "Nama samaran Baba? Hmm... Si Meerkat Berani!",
-    "Pilih nama yang seronok tapi tidak mendedahkan diri kamu."
+    "Pilih nama yang seronok tapi tidak mendedahkan diri anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Nama samaran melindungi nama sebenar anda di internet.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan nama samaran yang tidak menunjukkan nama, umur atau sekolah.",
+     "ilu": "sekolah"
+    }
    ]
   },
   {
@@ -77,11 +149,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "baju",
    "tajuk": "Pakaian sekolah dalam gambar",
-   "fakta": "Lencana dan nama pada pakaian sekolah boleh menunjukkan sekolah kamu.",
+   "fakta": "Lencana dan nama pada pakaian sekolah boleh menunjukkan sekolah anda.",
    "nasihat": "Elakkan memuat naik gambar berpakaian sekolah.",
    "dialog_baba": [
-    "Wah, baju sekolah kamu kemas!",
-    "Tapi lencana itu boleh beritahu orang yang tidak kamu kenal di mana kamu belajar."
+    "Wah, baju sekolah anda kemas!",
+    "Tapi lencana itu boleh beritahu orang yang tidak anda kenal di mana anda belajar."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Lencana dan nama pada pakaian sekolah boleh menunjukkan sekolah anda.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Elakkan memuat naik gambar berpakaian sekolah.",
+     "ilu": "sekolah"
+    }
    ]
   },
   {
@@ -94,6 +178,18 @@
    "dialog_baba": [
     "Baba suka main \"cari benda tersembunyi\" dalam gambar.",
     "Orang jahat pun main permainan yang sama. Semak dulu sebelum kongsi!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Papan tanda, nombor rumah atau kereta dalam gambar boleh mendedahkan lokasi.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Semak latar belakang sebelum berkongsi gambar.",
+     "ilu": "cari"
+    }
    ]
   },
   {
@@ -101,11 +197,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "jam",
    "tajuk": "Jadual harian",
-   "fakta": "Berkongsi bila kamu ke sekolah atau seorang diri boleh membahayakan kamu.",
+   "fakta": "Berkongsi bila anda ke sekolah atau seorang diri boleh membahayakan anda.",
    "nasihat": "Jangan kongsi rutin harian dengan orang tidak dikenali.",
    "dialog_baba": [
-    "Bila kamu bangun, pergi tuisyen, balik rumah...",
-    "Itu semua rahsia keluarga. Jangan cerita kepada orang yang tidak kamu kenal!"
+    "Bila anda bangun, pergi tuisyen, balik rumah...",
+    "Itu semua rahsia keluarga. Jangan cerita kepada orang yang tidak anda kenal!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Berkongsi bila anda ke sekolah atau seorang diri boleh membahayakan anda.",
+     "ilu": "sekolah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan kongsi rutin harian dengan orang tidak dikenali.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -118,6 +226,18 @@
    "dialog_baba": [
     "Keluarga meerkat saling menjaga.",
     "Kita jaga keluarga dengan tidak berkongsi maklumat mereka dalam talian."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Nama dan kerja ibu bapa juga ialah maklumat peribadi.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan kongsi maklumat keluarga dengan orang yang tidak dikenali.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -128,8 +248,20 @@
    "fakta": "Kad dan dokumen mengandungi banyak maklumat peribadi.",
    "nasihat": "Jangan ambil gambar kad atau dokumen untuk dikongsi.",
    "dialog_baba": [
-    "Kad pelajar kamu ada nama, gambar dan sekolah.",
-    "Itu terlalu banyak maklumat untuk orang yang tidak kamu kenal!"
+    "Kad pelajar anda ada nama, gambar dan sekolah.",
+    "Itu terlalu banyak maklumat untuk orang yang tidak anda kenal!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kad dan dokumen mengandungi banyak maklumat peribadi.",
+     "ilu": "kunci"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan ambil gambar kad atau dokumen untuk dikongsi.",
+     "ilu": "gambar"
+    }
    ]
   },
   {
@@ -138,10 +270,27 @@
    "ikon": "e-mel",
    "tajuk": "Alamat e-mel",
    "fakta": "Alamat e-mel boleh digunakan untuk menghantar penipuan atau mencuba log masuk.",
-   "nasihat": "Gunakan e-mel keluarga dan jangan kongsi dengan orang yang tidak kamu kenal.",
+   "nasihat": "Gunakan e-mel keluarga dan jangan kongsi dengan orang yang tidak anda kenal.",
    "dialog_baba": [
-    "Peti surat digital kamu perlu dijaga.",
+    "Peti surat digital anda perlu dijaga.",
     "Kalau ada mesej pelik, tunjuk kepada ibu bapa ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Alamat e-mel boleh digunakan untuk menghantar penipuan atau mencuba log masuk.",
+     "ilu": "rumah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan e-mel keluarga.",
+     "ilu": "emel"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan kongsi dengan orang yang tidak anda kenal.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -149,11 +298,23 @@
    "kategori": "Maklumat peribadi",
    "ikon": "kaca pembesar",
    "tajuk": "Maklumat yang dicantumkan",
-   "fakta": "Maklumat kecil yang dikumpulkan boleh membentuk gambaran lengkap tentang kamu.",
+   "fakta": "Maklumat kecil yang dikumpulkan boleh membentuk gambaran lengkap tentang anda.",
    "nasihat": "Fikir dua kali walaupun maklumat itu nampak kecil.",
    "dialog_baba": [
     "Satu kepingan puzzle tak nampak apa-apa...",
-    "Tapi bila banyak dikumpul, orang boleh tahu siapa kamu!"
+    "Tapi bila banyak dikumpul, orang boleh tahu siapa anda!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Maklumat kecil yang dikumpulkan boleh membentuk gambaran lengkap tentang anda.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir dua kali walaupun maklumat itu nampak kecil.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -166,6 +327,18 @@
    "dialog_baba": [
     "Kuiz seronok, tapi ada yang licik!",
     "Kalau soalan terlalu peribadi, tutup sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kuiz dalam talian seperti \"nama haiwan pertama kamu\" boleh mendedahkan jawapan keselamatan akaun.",
+     "ilu": "soalan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Elakkan menjawab kuiz yang meminta maklumat peribadi.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -174,10 +347,22 @@
    "ikon": "perisai",
    "tajuk": "Profil yang selamat",
    "fakta": "Profil yang selamat menggunakan avatar, nama samaran dan tetapan peribadi.",
-   "nasihat": "Minta ibu bapa membantu menyemak profil kamu.",
+   "nasihat": "Minta ibu bapa membantu menyemak profil anda.",
    "dialog_baba": [
     "Profil Baba? Avatar meerkat, nama samaran, akaun peribadi!",
-    "Jom buat profil kamu sehebat perisai!"
+    "Jom buat profil anda sehebat perisai!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Profil yang selamat menggunakan avatar, nama samaran dan tetapan peribadi.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta ibu bapa membantu menyemak profil anda.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -190,6 +375,18 @@
    "dialog_baba": [
     "Jejak kaki di pasir hilang dibawa angin...",
     "Tapi jejak digital boleh kekal lama. Melangkah dengan sentiasa berjaga-jaga!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Apa yang dikongsi di internet boleh kekal lama, walaupun dipadam.",
+     "ilu": "padam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir sebelum kongsi: adakah aku selesa jika semua orang melihatnya?",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -202,6 +399,18 @@
    "dialog_baba": [
     "Contoh kata laluan kuat: Meerkat!Lompat27.",
     "Tapi jangan guna contoh ini ya, cipta sendiri!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata laluan kuat menggabungkan huruf besar, huruf kecil, nombor dan simbol.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan sekurang-kurangnya 8 aksara.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -214,6 +423,18 @@
    "dialog_baba": [
     "1-2-3-4-5-6? Alamak, itu kunci yang paling mudah dibuka!",
     "Jom buat yang lebih sukar diteka."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata laluan seperti 123456 atau \"kata laluan\" mudah diteka.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan guna nama, tarikh lahir atau nombor berturutan.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -221,11 +442,23 @@
    "kategori": "Kata laluan",
    "ikon": "rahsia",
    "tajuk": "Kata laluan ialah rahsia",
-   "fakta": "Kata laluan hanya untuk kamu dan ibu bapa atau penjaga.",
+   "fakta": "Kata laluan hanya untuk anda dan ibu bapa atau penjaga.",
    "nasihat": "Jangan kongsi kata laluan, walaupun dengan kawan baik.",
    "dialog_baba": [
     "Kawan baik Baba pun tak tahu kata laluan Baba!",
     "Itu bukan tak percaya, itu bijak."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata laluan hanya untuk anda dan ibu bapa atau penjaga.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan kongsi kata laluan, walaupun dengan kawan baik.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -238,6 +471,18 @@
    "dialog_baba": [
     "Satu kunci untuk semua pintu? Bahaya!",
     "Setiap pintu perlukan kuncinya sendiri."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika satu kata laluan dicuri, akaun lain yang guna kata laluan sama juga dalam bahaya.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan kata laluan berbeza untuk setiap akaun.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -245,11 +490,23 @@
    "kategori": "Kata laluan",
    "ikon": "telefon kod",
    "tajuk": "Kod OTP",
-   "fakta": "Kod OTP ialah kod rahsia sekali guna untuk mengesahkan diri kamu.",
+   "fakta": "Kod OTP ialah kod rahsia sekali guna untuk mengesahkan diri anda.",
    "nasihat": "Jangan beri kod OTP kepada sesiapa.",
    "dialog_baba": [
     "Ding! Kod OTP sampai.",
-    "Kod itu untuk kamu seorang. Sesiapa yang minta ialah penipu!"
+    "Kod itu untuk anda seorang. Sesiapa yang minta ialah penipu!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kod OTP ialah kod rahsia sekali guna untuk mengesahkan diri anda.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan beri kod OTP kepada sesiapa.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -262,6 +519,18 @@
    "dialog_baba": [
     "Dua lapis perisai lebih kuat daripada satu!",
     "Macam meerkat yang ada dua pengawal."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pengesahan dua langkah menambah satu lagi lapisan keselamatan pada akaun.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta ibu bapa membantu menghidupkannya.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -274,6 +543,18 @@
    "dialog_baba": [
     "Dah habis guna komputer sekolah?",
     "Jangan lupa log keluar. Klik, klik, selamat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Akaun yang tidak dilog keluar di komputer awam boleh digunakan orang lain.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sentiasa log keluar selepas menggunakan komputer sekolah atau awam.",
+     "ilu": "sekolah"
+    }
    ]
   },
   {
@@ -281,11 +562,28 @@
    "kategori": "Kata laluan",
    "ikon": "telefon kunci",
    "tajuk": "Kunci skrin",
-   "fakta": "PIN atau corak menghalang orang lain membuka telefon kamu.",
+   "fakta": "PIN atau corak menghalang orang lain membuka telefon anda.",
    "nasihat": "Tetapkan kunci skrin dan kongsi dengan ibu bapa sahaja.",
    "dialog_baba": [
     "Telefon tanpa kunci skrin macam rumah tanpa pintu!",
-    "Jom pasang \"pintu\" untuk telefon kamu."
+    "Jom pasang \"pintu\" untuk telefon anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "PIN atau corak menghalang orang lain membuka telefon anda.",
+     "ilu": "kunci"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tetapkan kunci skrin.",
+     "ilu": "telefon"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kongsi dengan ibu bapa sahaja.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -293,11 +591,28 @@
    "kategori": "Kata laluan",
    "ikon": "amaran",
    "tajuk": "Akaun dicuri",
-   "fakta": "Tanda akaun dicuri termasuk mesej yang kamu tidak hantar atau kata laluan yang berubah.",
+   "fakta": "Tanda akaun dicuri termasuk mesej yang anda tidak hantar atau kata laluan yang berubah.",
    "nasihat": "Beritahu ibu bapa dan tukar kata laluan segera.",
    "dialog_baba": [
-    "Eh? Ada mesej yang kamu tak pernah hantar?",
+    "Eh? Ada mesej yang anda tak pernah hantar?",
     "Cepat beritahu ibu bapa. Kita selamatkan akaun bersama!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tanda akaun dicuri termasuk mesej yang anda tidak hantar atau kata laluan yang berubah.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tukar kata laluan segera.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -305,11 +620,23 @@
    "kategori": "Kata laluan",
    "ikon": "admin",
    "tajuk": "Pentadbir palsu",
-   "fakta": "Pentadbir atau staf permainan sebenar tidak akan meminta kata laluan kamu.",
+   "fakta": "Pentadbir atau staf permainan sebenar tidak akan meminta kata laluan anda.",
    "nasihat": "Laporkan sesiapa yang menyamar sebagai pentadbir.",
    "dialog_baba": [
     "\"Saya pentadbir, bagi kata laluan.\" Hmm, mencurigakan!",
-    "Pentadbir sebenar tak perlukan kata laluan kamu."
+    "Pentadbir sebenar tak perlukan kata laluan anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pentadbir atau staf permainan sebenar tidak akan meminta kata laluan anda.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Laporkan sesiapa yang menyamar sebagai pentadbir.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -322,6 +649,18 @@
    "dialog_baba": [
     "Nota kata laluan di skrin? Semua orang boleh nampak!",
     "Simpan di tempat rahsia bersama ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata laluan yang ditampal pada komputer mudah dilihat orang lain.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Simpan kata laluan di tempat selamat yang ibu bapa tahu.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -334,6 +673,18 @@
    "dialog_baba": [
     "Wi-Fi percuma memang menyeronokkan...",
     "Tapi jangan buka akaun penting di situ ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Wi-Fi percuma di tempat awam kurang selamat untuk log masuk akaun penting.",
+     "ilu": "wifi"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan log masuk atau membeli barang menggunakan Wi-Fi awam.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -346,18 +697,42 @@
    "dialog_baba": [
     "Aplikasi ini nak guna kamera? Kenapa ya?",
     "Tanya ibu bapa dulu sebelum tekan butang itu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesetengah aplikasi meminta akses kepada kamera, mikrofon atau lokasi.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya ibu bapa sebelum menekan \"Benarkan\".",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
    "id": "IG030",
    "kategori": "Kata laluan",
    "ikon": "virus",
-   "tajuk": "Fail daripada orang yang tidak kamu kenal",
-   "fakta": "Fail atau aplikasi daripada orang yang tidak kamu kenal boleh mengandungi virus.",
+   "tajuk": "Fail daripada orang yang tidak anda kenal",
+   "fakta": "Fail atau aplikasi daripada orang yang tidak anda kenal boleh mengandungi virus.",
    "nasihat": "Jangan buka fail yang dihantar oleh orang tidak dikenali.",
    "dialog_baba": [
     "Hadiah misteri dalam fail? Jangan buka!",
     "Ia mungkin virus yang menyamar."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Fail atau aplikasi daripada orang yang tidak anda kenal boleh mengandungi virus.",
+     "ilu": "virus"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan buka fail yang dihantar oleh orang tidak dikenali.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -370,6 +745,18 @@
    "dialog_baba": [
     "Nak aplikasi baharu?",
     "Jom tanya ibu bapa dulu, kemudian muat turun dari tempat rasmi."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Aplikasi daripada sumber tidak rasmi boleh mencuri maklumat.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Muat turun aplikasi dari kedai aplikasi rasmi dengan izin ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -377,11 +764,23 @@
    "kategori": "Kata laluan",
    "ikon": "tetapan",
    "tajuk": "Tetapan privasi",
-   "fakta": "Tetapan privasi mengawal siapa boleh melihat dan menghubungi kamu.",
+   "fakta": "Tetapan privasi mengawal siapa boleh melihat dan menghubungi anda.",
    "nasihat": "Semak tetapan privasi bersama ibu bapa.",
    "dialog_baba": [
     "Tetapan privasi ibarat pagar rumah.",
     "Kita pilih siapa yang boleh masuk!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tetapan privasi mengawal siapa boleh melihat dan menghubungi anda.",
+     "ilu": "tetapan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Semak tetapan privasi bersama ibu bapa.",
+     "ilu": "kunci"
+    }
    ]
   },
   {
@@ -394,6 +793,23 @@
    "dialog_baba": [
     "Grooming bukan sikat bulu meerkat ya!",
     "Ia taktik orang jahat yang berpura-pura baik."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Grooming berlaku apabila seseorang membina kepercayaan kanak-kanak untuk mengambil kesempatan.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kenal tanda-tandanya.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa jika ada yang pelik.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -406,6 +822,18 @@
    "dialog_baba": [
     "Pemangsa tak semestinya nampak jahat.",
     "Ada yang sangat peramah. Sebab itu kita sentiasa berjaga-jaga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa boleh jadi sesiapa sahaja: lelaki, perempuan, muda atau tua.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan nilai seseorang selamat hanya kerana dia nampak baik.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -418,6 +846,18 @@
    "dialog_baba": [
     "\"Saya pun 12 tahun!\" Betul ke?",
     "Di internet, sesiapa sahaja boleh memakai topeng."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa boleh berpura-pura menjadi kanak-kanak atau remaja.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anggap semua kawan dalam talian sebagai orang yang belum dikenali.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -430,6 +870,18 @@
    "dialog_baba": [
     "Satu anak tangga, dua anak tangga...",
     "Pemangsa naik perlahan-lahan. Kita boleh berhenti di anak tangga pertama!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Grooming biasanya berlaku sedikit demi sedikit dalam beberapa langkah.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Perhatikan jika perbualan berubah menjadi lebih peribadi.",
+     "ilu": "hati"
+    }
    ]
   },
   {
@@ -442,6 +894,18 @@
    "dialog_baba": [
     "Permainan memang seronok!",
     "Tapi sembang dalam permainan kadang-kadang ada orang yang berniat jahat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa menggunakan sembang dalam permainan kerana ramai kanak-kanak bermain di situ.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tetapkan sembang dalam permainan kepada \"kawan sahaja\".",
+     "ilu": "sembang"
+    }
    ]
   },
   {
@@ -449,11 +913,23 @@
    "kategori": "Kenali grooming",
    "ikon": "bintang",
    "tajuk": "Pujian berlebihan",
-   "fakta": "Pemangsa memuji berlebihan supaya kamu rasa istimewa.",
-   "nasihat": "Berhati-hati dengan pujian yang terlalu banyak daripada orang yang tidak kamu kenal.",
+   "fakta": "Pemangsa memuji berlebihan supaya anda rasa istimewa.",
+   "nasihat": "Berhati-hati dengan pujian yang terlalu banyak daripada orang yang tidak anda kenal.",
    "dialog_baba": [
     "\"Kamu paling hebat di dunia!\" Wah, bunyinya manis...",
     "Tapi kalau terlalu manis, kita kena sentiasa berjaga-jaga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa memuji berlebihan supaya anda rasa istimewa.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berhati-hati dengan pujian yang terlalu banyak daripada orang yang tidak anda kenal.",
+     "ilu": "hati"
+    }
    ]
   },
   {
@@ -462,10 +938,27 @@
    "ikon": "hati",
    "tajuk": "\"Kamu matang\"",
    "fakta": "Kata-kata \"kamu lebih matang daripada umur kamu\" ialah taktik grooming yang biasa.",
-   "nasihat": "Ingat, kamu masih kanak-kanak dan berhak dilindungi.",
+   "nasihat": "Ingat, anda masih kanak-kanak dan berhak dilindungi.",
    "dialog_baba": [
     "Baba pun suka dipuji pandai.",
     "Tapi pujian \"matang\" daripada orang dewasa asing ialah loceng amaran!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata-kata \"kamu lebih matang daripada umur kamu\" ialah taktik grooming yang biasa.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ingat, anda masih kanak-kanak.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berhak dilindungi.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -473,11 +966,23 @@
    "kategori": "Kenali grooming",
    "ikon": "telinga",
    "tajuk": "\"Saya faham kamu\"",
-   "fakta": "Pemangsa cuba menjadi satu-satunya orang yang \"faham\" kamu.",
+   "fakta": "Pemangsa cuba menjadi satu-satunya orang yang \"faham\" anda.",
    "nasihat": "Kekal rapat dengan keluarga dan kawan dalam kehidupan sebenar.",
    "dialog_baba": [
     "\"Hanya saya yang faham kamu.\" Hmm...",
-    "Sebenarnya, ramai orang yang sayang dan faham kamu!"
+    "Sebenarnya, ramai orang yang sayang dan faham anda!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa cuba menjadi satu-satunya orang yang \"faham\" anda.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kekal rapat dengan keluarga dan kawan dalam kehidupan sebenar.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -485,11 +990,28 @@
    "kategori": "Kenali grooming",
    "ikon": "tembok",
    "tajuk": "Pengasingan",
-   "fakta": "Pemangsa cuba memisahkan kamu daripada keluarga dan kawan.",
-   "nasihat": "Jika seseorang menyuruh kamu menjauhi keluarga, beritahu orang dewasa.",
+   "fakta": "Pemangsa cuba memisahkan anda daripada keluarga dan kawan.",
+   "nasihat": "Jika seseorang menyuruh anda menjauhi keluarga, beritahu orang dewasa.",
    "dialog_baba": [
     "Meerkat selamat bila bersama kumpulan.",
-    "Orang jahat mahu kamu bersendirian. Jangan biarkan!"
+    "Orang jahat mahu anda bersendirian. Jangan biarkan!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa cuba memisahkan anda daripada keluarga dan kawan.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Jika seseorang menyuruh anda menjauhi keluarga.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -502,6 +1024,18 @@
    "dialog_baba": [
     "\"Jom sembang di aplikasi lain.\" Kenapa ya?",
     "Kalau perlu disorok, itu tanda bahaya!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa sering mengajak berpindah ke aplikasi yang lebih tersembunyi.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kekal di tempat yang ibu bapa boleh nampak.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -514,6 +1048,18 @@
    "dialog_baba": [
     "Mata Baba dah mengantuk...",
     "Malam untuk tidur, bukan untuk sembang rahsia!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mesej rahsia lewat malam ialah salah satu tanda grooming.",
+     "ilu": "tidur"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Letakkan telefon jauh dari katil pada waktu malam.",
+     "ilu": "telefon"
+    }
    ]
   },
   {
@@ -522,10 +1068,22 @@
    "ikon": "soalan",
    "tajuk": "Soalan semakin peribadi",
    "fakta": "Perbualan yang beralih daripada permainan kepada hal peribadi ialah tanda amaran.",
-   "nasihat": "Berhenti jika soalan membuat kamu tidak selesa.",
+   "nasihat": "Berhenti jika soalan membuat anda tidak selesa.",
    "dialog_baba": [
     "Mula-mula tanya pasal permainan...",
     "Lepas itu tanya pasal badan dan keluarga? Stop!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Perbualan yang beralih daripada permainan kepada hal peribadi ialah tanda amaran.",
+     "ilu": "soalan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Berhenti jika soalan membuat anda tidak selesa.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -538,6 +1096,18 @@
    "dialog_baba": [
     "Hari ini minta benda kecil, esok minta benda besar.",
     "Kita boleh berkata tidak dari awal!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa menguji dengan permintaan kecil sebelum meminta lebih.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kata tidak walaupun permintaan itu nampak kecil.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -548,20 +1118,44 @@
    "fakta": "Di Malaysia, grooming kanak-kanak ialah jenayah di bawah Akta Kesalahan-Kesalahan Seksual Terhadap Kanak-Kanak 2017.",
    "nasihat": "Laporkan grooming kepada orang dewasa dan pihak berkuasa.",
    "dialog_baba": [
-    "Undang-undang melindungi kamu!",
+    "Undang-undang melindungi anda!",
     "Orang yang melakukan grooming boleh dihukum."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Di Malaysia, grooming kanak-kanak ialah jenayah di bawah Akta Kesalahan-Kesalahan Seksual Terhadap Kanak-Kanak 2017.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Laporkan grooming kepada orang dewasa dan pihak berkuasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
    "id": "IG047",
    "kategori": "Kenali grooming",
    "ikon": "tanda soal",
-   "tajuk": "Bukan salah kamu",
+   "tajuk": "Bukan salah anda",
    "fakta": "Jika grooming berlaku, yang bersalah ialah pemangsa, bukan kanak-kanak.",
    "nasihat": "Jangan takut atau malu untuk meminta bantuan.",
    "dialog_baba": [
     "Dengar sini baik-baik, kawan.",
-    "Kalau ada orang ambil kesempatan, itu BUKAN salah kamu."
+    "Kalau ada orang ambil kesempatan, itu BUKAN salah anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika grooming berlaku, yang bersalah ialah pemangsa, bukan kanak-kanak.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan takut atau malu untuk meminta bantuan.",
+     "ilu": "hati"
+    }
    ]
   },
   {
@@ -569,11 +1163,23 @@
    "kategori": "Kenali grooming",
    "ikon": "rumah",
    "tajuk": "Orang yang dikenali",
-   "fakta": "Grooming juga boleh dilakukan oleh orang yang dikenali, bukan hanya orang yang tidak kamu kenal.",
-   "nasihat": "Beritahu orang dewasa lain yang dipercayai jika sesiapa membuat kamu tidak selesa.",
+   "fakta": "Grooming juga boleh dilakukan oleh orang yang dikenali, bukan hanya orang yang tidak anda kenal.",
+   "nasihat": "Beritahu orang dewasa lain yang dipercayai jika sesiapa membuat anda tidak selesa.",
    "dialog_baba": [
     "Kadang-kadang orang yang kita kenal pun buat kita rasa pelik.",
-    "Perasaan kamu tetap penting. Ceritakan kepada orang yang kamu percayai."
+    "Perasaan anda tetap penting. Ceritakan kepada orang yang anda percayai."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Grooming juga boleh dilakukan oleh orang yang dikenali, bukan hanya orang yang tidak anda kenal.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa lain yang dipercayai jika sesiapa membuat anda tidak selesa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -586,6 +1192,18 @@
    "dialog_baba": [
     "Baba ada peta rahsia!",
     "Bila nampak tanda awal, kita berhenti dan minta bantuan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Peringkat biasa: berkenalan, kepercayaan, hadiah, pengasingan, rahsia, permintaan.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kenal peringkat awal supaya boleh berhenti lebih cepat.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -594,10 +1212,22 @@
    "ikon": "perisai",
    "tajuk": "Pengetahuan ialah perisai",
    "fakta": "Kanak-kanak yang tahu tanda grooming lebih bersedia untuk melindungi diri.",
-   "nasihat": "Kongsi apa yang kamu belajar dengan kawan-kawan.",
+   "nasihat": "Kongsi apa yang anda belajar dengan kawan-kawan.",
    "dialog_baba": [
-    "Kamu dah belajar banyak hari ini!",
-    "Pengetahuan kamu ialah perisai paling kuat."
+    "Anda dah belajar banyak hari ini!",
+    "Pengetahuan anda ialah perisai paling kuat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kanak-kanak yang tahu tanda grooming lebih bersedia untuk melindungi diri.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kongsi apa yang anda belajar dengan kawan-kawan.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -605,11 +1235,28 @@
    "kategori": "Kenali grooming",
    "ikon": "loceng",
    "tajuk": "Percaya gerak hati",
-   "fakta": "Rasa tidak sedap hati ialah amaran semula jadi daripada badan kamu.",
+   "fakta": "Rasa tidak sedap hati ialah amaran semula jadi daripada badan anda.",
    "nasihat": "Jika rasa pelik, berhenti dan beritahu orang dewasa.",
    "dialog_baba": [
     "Perut rasa pelik? Hati berdebar?",
-    "Itu loceng amaran dalam diri kamu. Dengarlah!"
+    "Itu loceng amaran dalam diri anda. Dengarlah!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Rasa tidak sedap hati ialah amaran semula jadi daripada badan anda.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Jika rasa pelik.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Berhenti. Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -621,7 +1268,19 @@
    "nasihat": "Gunakan langkah keselamatan yang sama di semua aplikasi.",
    "dialog_baba": [
     "Permainan, video, sembang... semuanya ada pintu masuk.",
-    "Bawa perisai keselamatan kamu ke mana-mana aplikasi!"
+    "Bawa perisai keselamatan anda ke mana-mana aplikasi!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Grooming boleh berlaku dalam permainan, media sosial, aplikasi sembang dan laman video.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan langkah keselamatan yang sama di semua aplikasi.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -630,10 +1289,22 @@
    "ikon": "merah",
    "tajuk": "Diminta merahsiakan",
    "fakta": "Permintaan untuk merahsiakan perbualan ialah tanda amaran besar.",
-   "nasihat": "Rahsia yang membuat kamu risau mesti diceritakan.",
+   "nasihat": "Rahsia yang membuat anda risau mesti diceritakan.",
    "dialog_baba": [
     "Rahsia? Bunyi lampu merah!",
     "Kita tak simpan rahsia daripada ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Permintaan untuk merahsiakan perbualan ialah tanda amaran besar.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Rahsia yang membuat anda risau mesti diceritakan.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -645,7 +1316,19 @@
    "nasihat": "Jangan hantar gambar diri kepada orang yang dikenali dalam talian.",
    "dialog_baba": [
     "\"Hantar selfie sikit?\" Tak, terima kasih!",
-    "Gambar kamu milik kamu."
+    "Gambar anda milik anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Permintaan gambar daripada orang tidak dikenali ialah tanda bahaya.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan hantar gambar diri kepada orang yang dikenali dalam talian.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -653,11 +1336,28 @@
    "kategori": "Tanda amaran",
    "ikon": "video",
    "tajuk": "Ajak panggilan video",
-   "fakta": "Ajakan panggilan video ketika kamu bersendirian ialah tanda bahaya.",
+   "fakta": "Ajakan panggilan video ketika anda bersendirian ialah tanda bahaya.",
    "nasihat": "Tolak dan beritahu ibu bapa.",
    "dialog_baba": [
-    "Panggilan video dengan orang yang tidak kamu kenal? No, no, no!",
+    "Panggilan video dengan orang yang tidak anda kenal? No, no, no!",
     "Baba geleng kepala laju-laju."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Ajakan panggilan video ketika anda bersendirian ialah tanda bahaya.",
+     "ilu": "kamera"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -670,6 +1370,23 @@
    "dialog_baba": [
     "Jumpa kawan dalam talian? Itu bahaya terbesar!",
     "Baba akan berdiri tegak dan beri amaran!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Ajakan berjumpa daripada kawan dalam talian ialah tanda bahaya besar.",
+     "ilu": "pintu"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan pergi.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa dengan segera.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -677,11 +1394,28 @@
    "kategori": "Tanda amaran",
    "ikon": "rumah sepi",
    "tajuk": "\"Kamu seorang di rumah?\"",
-   "fakta": "Soalan tentang bila kamu seorang diri ialah tanda bahaya.",
+   "fakta": "Soalan tentang bila anda seorang diri ialah tanda bahaya.",
    "nasihat": "Jangan jawab dan beritahu orang dewasa.",
    "dialog_baba": [
     "Soalan ini membuat telinga Baba berdiri!",
     "Jangan jawab. Beritahu ibu bapa sekarang."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Soalan tentang bila anda seorang diri ialah tanda bahaya.",
+     "ilu": "rumah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan jawab.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -694,6 +1428,23 @@
    "dialog_baba": [
     "Duit percuma? Kredit permainan percuma?",
     "Tak ada benda percuma yang datang dengan syarat pelik!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tawaran duit atau kredit sebagai pertukaran ialah taktik pemangsa.",
+     "ilu": "duit"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak tawaran.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -701,11 +1452,23 @@
    "kategori": "Tanda amaran",
    "ikon": "cemburu",
    "tajuk": "Cemburu dan mengawal",
-   "fakta": "Orang yang cemburu bila kamu berkawan dengan orang lain sedang cuba mengawal kamu.",
-   "nasihat": "Kamu bebas berkawan dengan sesiapa.",
+   "fakta": "Orang yang cemburu bila anda berkawan dengan orang lain sedang cuba mengawal anda.",
+   "nasihat": "Anda bebas berkawan dengan sesiapa.",
    "dialog_baba": [
     "\"Jangan main dengan orang lain!\" Hmm...",
     "Kawan sebenar tak mengawal kawannya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang yang cemburu bila anda berkawan dengan orang lain sedang cuba mengawal anda.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda bebas berkawan dengan sesiapa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -713,11 +1476,23 @@
    "kategori": "Tanda amaran",
    "ikon": "hati pecah",
    "tajuk": "Membuat rasa bersalah",
-   "fakta": "Membuat kamu rasa bersalah kerana tidak membalas ialah taktik kawalan.",
-   "nasihat": "Kamu tidak wajib membalas sesiapa.",
+   "fakta": "Membuat anda rasa bersalah kerana tidak membalas ialah taktik kawalan.",
+   "nasihat": "Anda tidak wajib membalas sesiapa.",
    "dialog_baba": [
     "\"Saya sedih kalau kamu tak balas.\" Alamak...",
-    "Kamu tak bertanggungjawab atas perasaan orang yang tidak kamu kenal."
+    "Anda tak bertanggungjawab atas perasaan orang yang tidak anda kenal."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Membuat anda rasa bersalah kerana tidak membalas ialah taktik kawalan.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda tidak wajib membalas sesiapa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -728,8 +1503,20 @@
    "fakta": "Orang dewasa yang menyatakan cinta kepada kanak-kanak dalam talian ialah tanda bahaya.",
    "nasihat": "Beritahu orang dewasa yang dipercayai.",
    "dialog_baba": [
-    "Orang dalam talian kata dia sayang kamu?",
+    "Orang dalam talian kata dia sayang anda?",
     "Itu tanda bahaya. Jom beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang dewasa yang menyatakan cinta kepada kanak-kanak dalam talian ialah tanda bahaya.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa yang dipercayai.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -737,11 +1524,28 @@
    "kategori": "Tanda amaran",
    "ikon": "badan",
    "tajuk": "Soalan tentang badan",
-   "fakta": "Soalan tentang badan atau pakaian kamu ialah tanda bahaya besar.",
+   "fakta": "Soalan tentang badan atau pakaian anda ialah tanda bahaya besar.",
    "nasihat": "Hentikan perbualan dan beritahu orang dewasa sekarang.",
    "dialog_baba": [
     "Soalan macam ini tak sesuai langsung!",
     "Tutup sembang dan beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Soalan tentang badan atau pakaian anda ialah tanda bahaya besar.",
+     "ilu": "soalan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hentikan perbualan.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa sekarang.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -754,6 +1558,18 @@
    "dialog_baba": [
     "Kenapa perlu senyap-senyap?",
     "Kalau perlu disorok, itu tanda tak selamat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Disuruh memakai fon kepala supaya orang lain tidak dengar ialah tanda bahaya.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kekal di tempat yang ibu bapa boleh dengar.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -766,6 +1582,23 @@
    "dialog_baba": [
     "\"Tutup pintu dulu.\" Eh?",
     "Baba buka pintu luas-luas dan panggil ibu bapa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Disuruh menutup pintu bilik semasa berbual ialah tanda bahaya.",
+     "ilu": "jam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kekal di ruang tamu.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -778,18 +1611,42 @@
    "dialog_baba": [
     "\"Padam sembang kita.\" Kenapa?",
     "Kita simpan dan tunjuk kepada ibu bapa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Disuruh memadam perbualan ialah cara menyembunyikan bukti.",
+     "ilu": "padam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Simpan perbualan dan tunjuk kepada orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
    "id": "IG066",
    "kategori": "Tanda amaran",
    "ikon": "keluarga retak",
-   "tajuk": "Mengutuk keluarga kamu",
-   "fakta": "Orang yang memburukkan keluarga kamu mahu kamu menjauhi mereka.",
+   "tajuk": "Mengutuk keluarga anda",
+   "fakta": "Orang yang memburukkan keluarga anda mahu anda menjauhi mereka.",
    "nasihat": "Kekal rapat dengan keluarga.",
    "dialog_baba": [
     "\"Ibu bapa kamu tak faham kamu.\" Hmm...",
-    "Keluarga ialah pengawal kamu yang paling setia."
+    "Keluarga ialah pengawal anda yang paling setia."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang yang memburukkan keluarga anda mahu anda menjauhi mereka.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kekal rapat dengan keluarga.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -802,6 +1659,23 @@
    "dialog_baba": [
     "Dia kata 12 tahun, rupanya 25 tahun?",
     "Penipu! Tamatkan perbualan sekarang."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang yang menipu tentang umurnya tidak boleh dipercayai.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hentikan perbualan.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -814,6 +1688,18 @@
    "dialog_baba": [
     "Cabaran seronok tak perlu disorok.",
     "Kalau disuruh rahsia, jangan buat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Cabaran rahsia daripada orang tidak dikenali boleh berbahaya.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan buat cabaran yang disuruh rahsiakan.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -821,11 +1707,28 @@
    "kategori": "Tanda amaran",
    "ikon": "tahu",
    "tajuk": "Dia tahu terlalu banyak",
-   "fakta": "Orang asing yang tahu banyak tentang kamu mungkin mengumpul maklumat.",
+   "fakta": "Orang asing yang tahu banyak tentang anda mungkin mengumpul maklumat.",
    "nasihat": "Beritahu orang dewasa dan semak tetapan privasi.",
    "dialog_baba": [
-    "Eh, macam mana dia tahu sekolah kamu?",
+    "Eh, macam mana dia tahu sekolah anda?",
     "Jom semak privasi dan beritahu ibu bapa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang asing yang tahu banyak tentang anda mungkin mengumpul maklumat.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Semak tetapan privasi.",
+     "ilu": "tetapan"
+    }
    ]
   },
   {
@@ -838,6 +1741,18 @@
    "dialog_baba": [
     "Aplikasi yang perlu disorok?",
     "Itu bukan aplikasi yang selamat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Diajar menyorok aplikasi daripada ibu bapa ialah tanda bahaya.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sorok apa-apa aplikasi daripada ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -850,6 +1765,18 @@
    "dialog_baba": [
     "Satu lampu merah? Berhenti.",
     "Banyak lampu merah? Berhenti dan minta bantuan sekarang!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Lebih banyak tanda amaran bermaksud lebih besar bahayanya.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Satu tanda pun cukup untuk memberitahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -857,11 +1784,23 @@
    "kategori": "Tanda amaran",
    "ikon": "kerusi kosong",
    "tajuk": "Ajak berbual ketika ibu bapa tiada",
-   "fakta": "Orang yang mahu berbual hanya ketika ibu bapa kamu tiada sedang cuba bersembunyi.",
+   "fakta": "Orang yang mahu berbual hanya ketika ibu bapa anda tiada sedang cuba bersembunyi.",
    "nasihat": "Beritahu ibu bapa tentang permintaan seperti ini.",
    "dialog_baba": [
     "\"Sembang bila mak ayah tak ada, okey?\"",
     "Kenapa perlu tunggu mereka tiada? Itu tanda bahaya!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang yang mahu berbual hanya ketika ibu bapa anda tiada sedang cuba bersembunyi.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa tentang permintaan seperti ini.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -870,10 +1809,22 @@
    "ikon": "hadiah",
    "tajuk": "Rahsia baik",
    "fakta": "Rahsia baik seperti hadiah kejutan akan diberitahu akhirnya dan menggembirakan orang.",
-   "nasihat": "Rahsia baik tidak membuat kamu risau.",
+   "nasihat": "Rahsia baik tidak membuat anda risau.",
    "dialog_baba": [
     "Kejutan hari jadi ibu? Itu rahsia yang baik!",
     "Ia akan dibuka dengan senyuman."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Rahsia baik seperti hadiah kejutan akan diberitahu akhirnya dan menggembirakan orang.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Rahsia baik tidak membuat anda risau.",
+     "ilu": "hati"
+    }
    ]
   },
   {
@@ -881,11 +1832,23 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "awan hitam",
    "tajuk": "Rahsia buruk",
-   "fakta": "Rahsia buruk membuat kamu takut, keliru atau tidak selesa.",
+   "fakta": "Rahsia buruk membuat anda takut, keliru atau tidak selesa.",
    "nasihat": "Ceritakan rahsia buruk kepada orang dewasa yang dipercayai.",
    "dialog_baba": [
     "Rahsia yang buat perut rasa sakit?",
     "Itu rahsia buruk. Kita kongsi dengan orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Rahsia buruk membuat anda takut, keliru atau tidak selesa.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ceritakan rahsia buruk kepada orang dewasa yang dipercayai.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -898,6 +1861,18 @@
    "dialog_baba": [
     "Jom main timbang rahsia!",
     "Kalau berat dan menakutkan, ia mesti diceritakan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Rahsia baik ada penghujung yang gembira; rahsia buruk tiada.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya diri: adakah rahsia ini membuat aku risau?",
+     "ilu": "soalan"
+    }
    ]
   },
   {
@@ -905,11 +1880,23 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "kotak hadiah",
    "tajuk": "Hadiah bersyarat",
-   "fakta": "Hadiah daripada orang yang tidak kamu kenal boleh digunakan supaya kamu rasa terhutang budi.",
+   "fakta": "Hadiah daripada orang yang tidak anda kenal boleh digunakan supaya anda rasa terhutang budi.",
    "nasihat": "Beritahu ibu bapa tentang hadiah daripada orang tidak dikenali.",
    "dialog_baba": [
     "Hadiah yang datang dengan \"kena tolong saya\"?",
     "Itu bukan hadiah, itu perangkap!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Hadiah daripada orang yang tidak anda kenal boleh digunakan supaya anda rasa terhutang budi.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa tentang hadiah daripada orang tidak dikenali.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -921,7 +1908,19 @@
    "nasihat": "Tolak hadiah permainan daripada orang yang tidak dikenali.",
    "dialog_baba": [
     "Diamond berkilau-kilau...",
-    "Tapi kalau daripada orang yang tidak kamu kenal, Baba kata: tak apa, terima kasih!"
+    "Tapi kalau daripada orang yang tidak anda kenal, Baba kata: tak apa, terima kasih!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kredit, diamond atau skin permainan juga boleh menjadi alat grooming.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak hadiah permainan daripada orang yang tidak dikenali.",
+     "ilu": "hadiah"
+    }
    ]
   },
   {
@@ -929,23 +1928,47 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "bungkusan",
    "tajuk": "Hantar hadiah ke rumah",
-   "fakta": "Orang yang mahu menghantar hadiah ke rumah kamu memerlukan alamat kamu.",
+   "fakta": "Orang yang mahu menghantar hadiah ke rumah anda memerlukan alamat anda.",
    "nasihat": "Jangan beri alamat untuk sebarang hadiah.",
    "dialog_baba": [
     "Nak hantar hadiah ke rumah? Perlukan alamat?",
     "Tak perlu! Alamat kita rahsia."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang yang mahu menghantar hadiah ke rumah anda memerlukan alamat anda.",
+     "ilu": "rumah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan beri alamat untuk sebarang hadiah.",
+     "ilu": "hadiah"
+    }
    ]
   },
   {
    "id": "IG079",
    "kategori": "Rahsia & hadiah",
    "ikon": "hutang",
-   "tajuk": "Kamu tidak berhutang",
-   "fakta": "Kamu tidak perlu membalas apa-apa untuk hadiah yang diberi.",
-   "nasihat": "Tolak permintaan yang membuat kamu tidak selesa.",
+   "tajuk": "Anda tidak berhutang",
+   "fakta": "Anda tidak perlu membalas apa-apa untuk hadiah yang diberi.",
+   "nasihat": "Tolak permintaan yang membuat anda tidak selesa.",
    "dialog_baba": [
     "\"Saya dah bagi hadiah, sekarang giliran kamu.\"",
-    "Salah! Kamu tak berhutang apa-apa."
+    "Salah! Anda tak berhutang apa-apa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda tidak perlu membalas apa-apa untuk hadiah yang diberi.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak permintaan yang membuat anda tidak selesa.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -956,8 +1979,20 @@
    "fakta": "Orang dewasa yang baik tidak meminta kanak-kanak menyimpan rahsia yang menakutkan.",
    "nasihat": "Ceritakan kepada orang dewasa lain jika diminta berahsia.",
    "dialog_baba": [
-    "Orang dewasa minta kamu simpan rahsia?",
-    "Kalau ia membuat kamu risau, ceritakan!"
+    "Orang dewasa minta anda simpan rahsia?",
+    "Kalau ia membuat anda risau, ceritakan!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang dewasa yang baik tidak meminta kanak-kanak menyimpan rahsia yang menakutkan.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ceritakan kepada orang dewasa lain jika diminta berahsia.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -965,11 +2000,23 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "janji",
    "tajuk": "Janji yang boleh dimungkiri",
-   "fakta": "Kamu boleh memungkiri janji untuk berahsia jika ia membuat kamu tidak selamat.",
+   "fakta": "Anda boleh memungkiri janji untuk berahsia jika ia membuat anda tidak selamat.",
    "nasihat": "Keselamatan lebih penting daripada janji.",
    "dialog_baba": [
     "Dah janji tak nak beritahu?",
-    "Tak apa. Keselamatan kamu lebih penting daripada janji itu."
+    "Tak apa. Keselamatan anda lebih penting daripada janji itu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda boleh memungkiri janji untuk berahsia jika ia membuat anda tidak selamat.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Keselamatan lebih penting daripada janji.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -982,6 +2029,23 @@
    "dialog_baba": [
     "Kejutan: \"Jangan beritahu sampai Sabtu!\"",
     "Rahsia buruk: \"Jangan beritahu sesiapa, selamanya!\""
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kejutan bersifat sementara; rahsia buruk diminta disimpan selama-lamanya.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Jika diminta merahsiakan selama-lamanya.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -994,6 +2058,18 @@
    "dialog_baba": [
     "Rahsia dengan ugutan? Lampu merah berkelip!",
     "Cepat beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika rahsia datang bersama ugutan, ia tanda bahaya besar.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa sekarang juga.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1006,6 +2082,18 @@
    "dialog_baba": [
     "Hadiah dari nenek? Boleh tunjuk semua orang!",
     "Hadiah yang baik tak perlu disorok."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Hadiah yang baik tidak perlu disorok daripada ibu bapa.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tunjukkan hadiah kepada ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1013,11 +2101,23 @@
    "kategori": "Rahsia & hadiah",
    "ikon": "lampu",
    "tajuk": "Rahsia dan perasaan",
-   "fakta": "Jika menyimpan rahsia membuat kamu sukar tidur, itu tanda ia perlu diceritakan.",
+   "fakta": "Jika menyimpan rahsia membuat anda sukar tidur, itu tanda ia perlu diceritakan.",
    "nasihat": "Ceritakan sebelum tidur kepada ibu bapa.",
    "dialog_baba": [
     "Susah nak tidur sebab satu rahsia?",
-    "Jom lepaskan beban itu. Ceritakan kepada orang yang kamu percayai."
+    "Jom lepaskan beban itu. Ceritakan kepada orang yang anda percayai."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika menyimpan rahsia membuat anda sukar tidur, itu tanda ia perlu diceritakan.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ceritakan sebelum tidur kepada ibu bapa.",
+     "ilu": "tidur"
+    }
    ]
   },
   {
@@ -1028,8 +2128,20 @@
    "fakta": "Jika rahsia kawan menunjukkan dia tidak selamat, beritahu orang dewasa.",
    "nasihat": "Membantu kawan lebih penting daripada menyimpan rahsia.",
    "dialog_baba": [
-    "Kawan kamu dalam bahaya tapi minta rahsia?",
+    "Kawan anda dalam bahaya tapi minta rahsia?",
     "Kawan sejati akan minta bantuan untuknya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika rahsia kawan menunjukkan dia tidak selamat, beritahu orang dewasa.",
+     "ilu": "rahsia"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Membantu kawan lebih penting daripada menyimpan rahsia.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -1037,11 +2149,23 @@
    "kategori": "Gambar & kamera",
    "ikon": "gambar",
    "tajuk": "Gambar kekal lama",
-   "fakta": "Gambar yang dihantar boleh disimpan dan dikongsi tanpa izin kamu.",
+   "fakta": "Gambar yang dihantar boleh disimpan dan dikongsi tanpa izin anda.",
    "nasihat": "Fikir sebelum menghantar sebarang gambar.",
    "dialog_baba": [
     "Klik! Gambar terbang ke internet...",
     "Ia susah untuk ditangkap balik!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Gambar yang dihantar boleh disimpan dan dikongsi tanpa izin anda.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir sebelum menghantar sebarang gambar.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1054,6 +2178,18 @@
    "dialog_baba": [
     "Gambar hilang dalam 10 saat?",
     "Tapi tangkap layar ambil masa 1 saat sahaja!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mesej atau gambar yang \"hilang sendiri\" masih boleh di-tangkap layar.",
+     "ilu": "tangkap"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan percaya aplikasi yang kata gambar akan hilang.",
+     "ilu": "gambar"
+    }
    ]
   },
   {
@@ -1065,7 +2201,19 @@
    "nasihat": "Tutup kamera apabila tidak digunakan.",
    "dialog_baba": [
     "Kamera Baba sentiasa bertutup bila tak guna.",
-    "Kamu pun boleh tampal pelekat comel di kamera!"
+    "Anda pun boleh tampal pelekat comel di kamera!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kamera yang tidak ditutup boleh digunakan tanpa izin.",
+     "ilu": "kamera"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tutup kamera apabila tidak digunakan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1073,11 +2221,23 @@
    "kategori": "Gambar & kamera",
    "ikon": "avatar",
    "tajuk": "Avatar sebagai profil",
-   "fakta": "Avatar melindungi wajah kamu daripada orang yang tidak kamu kenal.",
+   "fakta": "Avatar melindungi wajah anda daripada orang yang tidak anda kenal.",
    "nasihat": "Gunakan avatar atau kartun sebagai gambar profil.",
    "dialog_baba": [
     "Gambar profil Baba ialah avatar meerkat!",
     "Selamat dan comel."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Avatar melindungi wajah anda daripada orang yang tidak anda kenal.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan avatar atau kartun sebagai gambar profil.",
+     "ilu": "gambar"
+    }
    ]
   },
   {
@@ -1090,6 +2250,18 @@
    "dialog_baba": [
     "Nak post gambar kawan?",
     "Tanya dia dulu: \"Boleh saya kongsi?\""
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kita perlu izin sebelum berkongsi gambar orang lain.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya dahulu sebelum memuat naik gambar kawan.",
+     "ilu": "kawan"
+    }
    ]
   },
   {
@@ -1100,8 +2272,20 @@
    "fakta": "Gambar dalam bilik boleh mendedahkan banyak maklumat peribadi.",
    "nasihat": "Jangan hantar gambar bilik kepada orang tidak dikenali.",
    "dialog_baba": [
-    "Bilik kamu tempat peribadi.",
+    "Bilik anda tempat peribadi.",
     "Orang asing tak perlu melihatnya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Gambar dalam bilik boleh mendedahkan banyak maklumat peribadi.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan hantar gambar bilik kepada orang tidak dikenali.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1114,6 +2298,18 @@
    "dialog_baba": [
     "Gambar boleh diedit menjadi apa sahaja.",
     "Sebab itu kita jaga gambar kita baik-baik."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Gambar boleh diubah suai dan digunakan untuk tujuan jahat.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kongsi gambar dengan keluarga dan kawan yang dikenali sahaja.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1126,6 +2322,18 @@
    "dialog_baba": [
     "Gambar boleh simpan rahsia lokasi!",
     "Matikan tetapan lokasi kamera dengan bantuan ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesetengah gambar menyimpan maklumat lokasi di mana ia diambil.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta ibu bapa matikan lokasi pada kamera.",
+     "ilu": "kamera"
+    }
    ]
   },
   {
@@ -1133,11 +2341,23 @@
    "kategori": "Gambar & kamera",
    "ikon": "live",
    "tajuk": "Siaran langsung",
-   "fakta": "Siaran langsung boleh menunjukkan wajah, rumah dan lokasi kamu kepada orang yang tidak kamu kenal.",
+   "fakta": "Siaran langsung boleh menunjukkan wajah, rumah dan lokasi anda kepada orang yang tidak anda kenal.",
    "nasihat": "Bincang dengan ibu bapa sebelum membuat siaran langsung.",
    "dialog_baba": [
     "Live? Semua orang di dunia boleh tengok!",
     "Tanya ibu bapa dulu ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Siaran langsung boleh menunjukkan wajah, rumah dan lokasi anda kepada orang yang tidak anda kenal.",
+     "ilu": "kamera"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Bincang dengan ibu bapa sebelum membuat siaran langsung.",
+     "ilu": "sembang"
+    }
    ]
   },
   {
@@ -1145,11 +2365,23 @@
    "kategori": "Gambar & kamera",
    "ikon": "mikrofon",
    "tajuk": "Mikrofon",
-   "fakta": "Suara kamu boleh mendedahkan umur dan maklumat lain.",
+   "fakta": "Suara anda boleh mendedahkan umur dan maklumat lain.",
    "nasihat": "Gunakan sembang teks dengan orang yang tidak dikenali.",
    "dialog_baba": [
-    "Suara comel kamu boleh beritahu umur kamu.",
-    "Dengan orang yang tidak kamu kenal, guna teks sahaja."
+    "Suara comel anda boleh beritahu umur anda.",
+    "Dengan orang yang tidak anda kenal, guna teks sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Suara anda boleh mendedahkan umur dan maklumat lain.",
+     "ilu": "kamera"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan sembang teks dengan orang yang tidak dikenali.",
+     "ilu": "sembang"
+    }
    ]
   },
   {
@@ -1157,11 +2389,23 @@
    "kategori": "Gambar & kamera",
    "ikon": "tukar",
    "tajuk": "\"Saya dah hantar, giliran kamu\"",
-   "fakta": "Pemangsa menghantar gambar dahulu supaya kamu rasa perlu membalas.",
-   "nasihat": "Kamu tidak perlu menghantar apa-apa.",
+   "fakta": "Pemangsa menghantar gambar dahulu supaya anda rasa perlu membalas.",
+   "nasihat": "Anda tidak perlu menghantar apa-apa.",
    "dialog_baba": [
     "\"Adil kan? Giliran kamu pula.\"",
-    "Tak adil langsung! Kamu tak perlu balas."
+    "Tak adil langsung! Anda tak perlu balas."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa menghantar gambar dahulu supaya anda rasa perlu membalas.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda tidak perlu menghantar apa-apa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1169,11 +2413,28 @@
    "kategori": "Gambar & kamera",
    "ikon": "terlanjur",
    "tajuk": "Terlanjur menghantar",
-   "fakta": "Jika gambar sudah dihantar, kamu masih boleh mendapatkan bantuan.",
+   "fakta": "Jika gambar sudah dihantar, anda masih boleh mendapatkan bantuan.",
    "nasihat": "Jangan hantar lagi dan beritahu orang dewasa segera.",
    "dialog_baba": [
     "Alamak, gambar dah terhantar?",
-    "Jangan panik. Kamu tak salah. Jom beritahu orang dewasa."
+    "Jangan panik. Anda tak salah. Jom beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika gambar sudah dihantar, anda masih boleh mendapatkan bantuan.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan hantar lagi.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa segera.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1186,6 +2447,18 @@
    "dialog_baba": [
     "Gambar boleh jadi meme dalam sekelip mata!",
     "Fikir dulu sebelum kongsi."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Gambar boleh dijadikan meme dan tersebar luas.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir: adakah aku selesa jika gambar ini tersebar?",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1198,6 +2471,18 @@
    "dialog_baba": [
     "Dapat gambar pelik?",
     "Jangan padam dulu. Tunjuk kepada orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Gambar yang tidak sesuai yang diterima ialah bukti.",
+     "ilu": "bukti"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan padam; tunjukkan kepada orang dewasa.",
+     "ilu": "padam"
+    }
    ]
   },
   {
@@ -1210,18 +2495,47 @@
    "dialog_baba": [
     "Lampu kamera menyala sendiri?",
     "Tutup dan beritahu ibu bapa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Lampu kamera menyala tanpa sebab boleh menjadi tanda masalah.",
+     "ilu": "kamera"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tutup kamera.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
    "id": "IG102",
    "kategori": "Gambar & kamera",
    "ikon": "bintang",
-   "tajuk": "Gambar milik kamu",
-   "fakta": "Kamu berhak menentukan siapa melihat gambar kamu.",
-   "nasihat": "Kamu boleh menolak sebarang permintaan gambar.",
+   "tajuk": "Gambar milik anda",
+   "fakta": "Anda berhak menentukan siapa melihat gambar anda.",
+   "nasihat": "Anda boleh menolak sebarang permintaan gambar.",
    "dialog_baba": [
-    "Gambar kamu, keputusan kamu!",
-    "Baba sokong bila kamu kata \"Tidak\"."
+    "Gambar anda, keputusan anda!",
+    "Baba sokong bila anda kata \"Tidak\"."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda berhak menentukan siapa melihat gambar anda.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda boleh menolak sebarang permintaan gambar.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1234,6 +2548,18 @@
    "dialog_baba": [
     "Baba ada satu peraturan emas!",
     "Jangan berjumpa kawan dalam talian. Titik."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Berjumpa kawan dalam talian ialah antara situasi paling berbahaya bagi kanak-kanak.",
+     "ilu": "pintu"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sesekali berjumpa orang yang hanya dikenali dalam talian.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1246,6 +2572,18 @@
    "dialog_baba": [
     "\"Saya bawa kawan, jadi selamat kan?\"",
     "Tidak! Kita beritahu ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Membawa kawan sebaya tidak menjadikan pertemuan itu selamat.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa jika diajak berjumpa.",
+     "ilu": "pintu"
+    }
    ]
   },
   {
@@ -1253,11 +2591,23 @@
    "kategori": "Berjumpa & lokasi",
    "ikon": "matahari",
    "tajuk": "Siang pun tidak selamat",
-   "fakta": "Waktu siang atau tempat ramai tidak menjadikan pertemuan dengan orang yang tidak kamu kenal selamat.",
+   "fakta": "Waktu siang atau tempat ramai tidak menjadikan pertemuan dengan orang yang tidak anda kenal selamat.",
    "nasihat": "Tolak semua ajakan berjumpa.",
    "dialog_baba": [
     "Siang hari, tempat ramai...",
     "Masih tak selamat! Jangan pergi."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Waktu siang atau tempat ramai tidak menjadikan pertemuan dengan orang yang tidak anda kenal selamat.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak semua ajakan berjumpa.",
+     "ilu": "pintu"
+    }
    ]
   },
   {
@@ -1268,8 +2618,20 @@
    "fakta": "Jangan naik kenderaan yang dihantar oleh orang yang dikenali dalam talian.",
    "nasihat": "Beritahu ibu bapa dengan segera.",
    "dialog_baba": [
-    "Dia nak hantar kereta untuk ambil kamu?",
+    "Dia nak hantar kereta untuk ambil anda?",
     "Jangan naik! Beritahu ibu bapa sekarang!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jangan naik kenderaan yang dihantar oleh orang yang dikenali dalam talian.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa dengan segera.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1277,11 +2639,23 @@
    "kategori": "Berjumpa & lokasi",
    "ikon": "lokasi",
    "tajuk": "Kongsi lokasi",
-   "fakta": "Perkongsian lokasi secara langsung menunjukkan di mana kamu berada setiap masa.",
-   "nasihat": "Matikan perkongsian lokasi untuk orang yang tidak kamu kenal.",
+   "fakta": "Perkongsian lokasi secara langsung menunjukkan di mana anda berada setiap masa.",
+   "nasihat": "Matikan perkongsian lokasi untuk orang yang tidak anda kenal.",
    "dialog_baba": [
-    "Titik biru di peta itu ialah kamu!",
+    "Titik biru di peta itu ialah anda!",
     "Hanya keluarga boleh melihatnya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Perkongsian lokasi secara langsung menunjukkan di mana anda berada setiap masa.",
+     "ilu": "lokasi"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Matikan perkongsian lokasi untuk orang yang tidak anda kenal.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1289,11 +2663,23 @@
    "kategori": "Berjumpa & lokasi",
    "ikon": "tag",
    "tajuk": "Tag lokasi",
-   "fakta": "Menanda lokasi dalam siaran memberitahu orang di mana kamu berada.",
+   "fakta": "Menanda lokasi dalam siaran memberitahu orang di mana anda berada.",
    "nasihat": "Jangan tag lokasi rumah, sekolah atau tempat kegemaran.",
    "dialog_baba": [
-    "Tag lokasi = beritahu dunia kamu di mana.",
+    "Tag lokasi = beritahu dunia anda di mana.",
     "Kongsi selepas pulang, kalau perlu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Menanda lokasi dalam siaran memberitahu orang di mana anda berada.",
+     "ilu": "lokasi"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan tag lokasi rumah, sekolah atau tempat kegemaran.",
+     "ilu": "rumah"
+    }
    ]
   },
   {
@@ -1306,6 +2692,18 @@
    "dialog_baba": [
     "\"Kebetulan! Saya tinggal dekat kamu!\"",
     "Kebetulan yang sangat mencurigakan..."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa mungkin berbohong tinggal berdekatan untuk mengajak berjumpa.",
+     "ilu": "pintu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa tentang mesej seperti ini.",
+     "ilu": "sembang"
+    }
    ]
   },
   {
@@ -1317,7 +2715,19 @@
    "nasihat": "Jangan pergi bersamanya.",
    "dialog_baba": [
     "Dia datang ke sekolah?",
-    "Cepat cari guru! Kamu selamat untuk minta bantuan."
+    "Cepat cari guru! Anda selamat untuk minta bantuan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika orang yang dikenali dalam talian muncul di sekolah, beritahu guru segera.",
+     "ilu": "sekolah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan pergi bersamanya.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1330,6 +2740,18 @@
    "dialog_baba": [
     "Rasa diekori?",
     "Pergi ke kedai atau tempat ramai dan cari orang dewasa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika diekori, pergi ke tempat ramai orang dan minta tolong.",
+     "ilu": "lokasi"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hubungi 999 jika dalam bahaya.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -1342,6 +2764,23 @@
    "dialog_baba": [
     "Keluar senyap-senyap waktu malam?",
     "Jangan sesekali! Beritahu ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Diajak keluar rumah pada waktu malam ialah tanda bahaya besar.",
+     "ilu": "tidur"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan keluar.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1349,11 +2788,23 @@
    "kategori": "Berjumpa & lokasi",
    "ikon": "pelan",
    "tajuk": "Pelan keselamatan",
-   "fakta": "Pelan keselamatan keluarga membantu kamu tahu apa perlu dibuat dalam kecemasan.",
+   "fakta": "Pelan keselamatan keluarga membantu anda tahu apa perlu dibuat dalam kecemasan.",
    "nasihat": "Buat pelan bersama ibu bapa, termasuk nombor penting.",
    "dialog_baba": [
     "Meerkat ada pelan kecemasan!",
-    "Jom buat pelan keluarga kamu juga."
+    "Jom buat pelan keluarga anda juga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pelan keselamatan keluarga membantu anda tahu apa perlu dibuat dalam kecemasan.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Buat pelan bersama ibu bapa, termasuk nombor penting.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1366,6 +2817,18 @@
    "dialog_baba": [
     "Ada orang kata \"ibu suruh saya ambil kamu\"?",
     "Tanya kata kod! Kalau salah, jangan ikut."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesetengah keluarga ada kata kod rahsia untuk orang yang dibenarkan mengambil anak.",
+     "ilu": "katalaluan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Bincang kata kod dengan ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1373,11 +2836,23 @@
    "kategori": "Ugutan",
    "ikon": "petir",
    "tajuk": "Apa itu ugutan?",
-   "fakta": "Ugutan ialah ancaman untuk membuat kamu menurut kata.",
+   "fakta": "Ugutan ialah ancaman untuk membuat anda menurut kata.",
    "nasihat": "Jangan ikut ugutan; beritahu orang dewasa.",
    "dialog_baba": [
     "Ugutan ibarat petir yang menakutkan.",
-    "Tapi petir tak boleh mengalahkan keberanian kamu!"
+    "Tapi petir tak boleh mengalahkan keberanian anda!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Ugutan ialah ancaman untuk membuat anda menurut kata.",
+     "ilu": "ugut"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan ikut ugutan; beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1389,7 +2864,19 @@
    "nasihat": "Laporkan ugutan kepada orang dewasa dan polis.",
    "dialog_baba": [
     "Orang yang mengugut sedang melakukan jenayah.",
-    "Kamu boleh melaporkannya!"
+    "Anda boleh melaporkannya!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mengugut kanak-kanak ialah jenayah.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Laporkan ugutan kepada orang dewasa dan polis.",
+     "ilu": "ugut"
+    }
    ]
   },
   {
@@ -1397,11 +2884,28 @@
    "kategori": "Ugutan",
    "ikon": "gambar",
    "tajuk": "Ugutan sebar gambar",
-   "fakta": "Pemangsa mungkin mengugut untuk menyebarkan gambar supaya kamu menghantar lebih banyak.",
+   "fakta": "Pemangsa mungkin mengugut untuk menyebarkan gambar supaya anda menghantar lebih banyak.",
    "nasihat": "Jangan hantar apa-apa lagi dan beritahu orang dewasa.",
    "dialog_baba": [
     "Dia ugut nak sebar gambar?",
     "Jangan ikut! Orang dewasa boleh membantu menghentikannya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa mungkin mengugut untuk menyebarkan gambar supaya anda menghantar lebih banyak.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan hantar apa-apa lagi.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1409,11 +2913,23 @@
    "kategori": "Ugutan",
    "ikon": "marah",
    "tajuk": "\"Kamu akan dimarahi\"",
-   "fakta": "Pemangsa menakutkan kamu dengan berkata kamu akan dimarahi.",
-   "nasihat": "Kamu tidak akan dihukum kerana meminta bantuan.",
+   "fakta": "Pemangsa menakutkan anda dengan berkata anda akan dimarahi.",
+   "nasihat": "Anda tidak akan dihukum kerana meminta bantuan.",
    "dialog_baba": [
     "\"Nanti ibu bapa kamu marah!\"",
-    "Itu helah. Ibu bapa mahu kamu selamat."
+    "Itu helah. Ibu bapa mahu anda selamat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pemangsa menakutkan anda dengan berkata anda akan dimarahi.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda tidak akan dihukum kerana meminta bantuan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1426,6 +2942,23 @@
    "dialog_baba": [
     "Ugutan? Ambil tangkap layar dulu!",
     "Bukti itu senjata kita."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Bukti ugutan membantu orang dewasa dan polis mengambil tindakan.",
+     "ilu": "bukti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ambil tangkap layar.",
+     "ilu": "tangkap"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan balas.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1438,6 +2971,18 @@
    "dialog_baba": [
     "Bayar supaya dia diam?",
     "Tidak berkesan. Beritahu orang dewasa sekarang."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Membayar pengugut biasanya tidak menghentikan ugutan.",
+     "ilu": "duit"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan beri duit; beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1448,8 +2993,25 @@
    "fakta": "Ugutan untuk mencederakan keluarga ialah serius dan perlu dilaporkan segera.",
    "nasihat": "Beritahu orang dewasa dan hubungi 999 jika dalam bahaya.",
    "dialog_baba": [
-    "Dia ugut keluarga kamu?",
+    "Dia ugut keluarga anda?",
     "Ini serius. Beritahu orang dewasa sekarang juga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Ugutan untuk mencederakan keluarga ialah serius dan perlu dilaporkan segera.",
+     "ilu": "ugut"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hubungi 999 jika dalam bahaya.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -1457,11 +3019,23 @@
    "kategori": "Ugutan",
    "ikon": "tidak bersalah",
    "tajuk": "Mangsa, bukan pesalah",
-   "fakta": "Jika kamu diugut, kamu ialah mangsa, bukan pesalah.",
+   "fakta": "Jika anda diugut, anda ialah mangsa, bukan pesalah.",
    "nasihat": "Minta bantuan tanpa rasa malu.",
    "dialog_baba": [
-    "Dengar sini: kamu tidak bersalah.",
+    "Dengar sini: anda tidak bersalah.",
     "Yang salah ialah orang yang mengugut."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika anda diugut, anda ialah mangsa, bukan pesalah.",
+     "ilu": "ugut"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta bantuan tanpa rasa malu.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1474,6 +3048,18 @@
    "dialog_baba": [
     "Lepas lapor, apa jadi?",
     "Orang dewasa akan bantu, dan akaun dia boleh disekat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Selepas melapor, akaun pengugut boleh disekat dan disiasat.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ikut nasihat orang dewasa selepas melapor.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1482,10 +3068,22 @@
    "ikon": "berani",
    "tajuk": "Keberanian",
    "fakta": "Memberitahu orang dewasa ialah tindakan paling berani.",
-   "nasihat": "Kamu boleh mula dengan berkata, \"Saya perlukan bantuan.\"",
+   "nasihat": "Anda boleh mula dengan berkata, \"Saya perlukan bantuan.\"",
    "dialog_baba": [
-    "Baba bangga dengan kamu!",
+    "Baba bangga dengan anda!",
     "Bercakap tentang ugutan memerlukan keberanian besar."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Memberitahu orang dewasa ialah tindakan paling berani.",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda boleh mula dengan berkata, \"Saya perlukan bantuan.\".",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1493,11 +3091,23 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "orang dewasa",
    "tajuk": "Orang dewasa dipercayai",
-   "fakta": "Orang dewasa dipercayai ialah ibu bapa, penjaga, guru, kaunselor atau saudara yang melindungi kamu.",
-   "nasihat": "Senaraikan sekurang-kurangnya tiga orang dewasa yang kamu percayai.",
+   "fakta": "Orang dewasa dipercayai ialah ibu bapa, penjaga, guru, kaunselor atau saudara yang melindungi anda.",
+   "nasihat": "Senaraikan sekurang-kurangnya tiga orang dewasa yang anda percayai.",
    "dialog_baba": [
-    "Siapa pasukan pelindung kamu?",
-    "Jom kira! Satu, dua, tiga orang dewasa yang kamu percayai."
+    "Siapa pasukan pelindung anda?",
+    "Jom kira! Satu, dua, tiga orang dewasa yang anda percayai."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang dewasa dipercayai ialah ibu bapa, penjaga, guru, kaunselor atau saudara yang melindungi anda.",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Senaraikan sekurang-kurangnya tiga orang dewasa yang anda percayai.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1509,7 +3119,19 @@
    "nasihat": "Simpan nombor 15999 dalam ingatan.",
    "dialog_baba": [
     "Satu-lima-sembilan-sembilan-sembilan!",
-    "Talian Kasih sedia membantu kamu."
+    "Talian Kasih sedia membantu anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Talian Kasih 15999 menyediakan bantuan untuk kanak-kanak dan keluarga.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Simpan nombor 15999 dalam ingatan.",
+     "ilu": "talian"
+    }
    ]
   },
   {
@@ -1521,7 +3143,19 @@
    "nasihat": "Gunakan WhatsApp jika sukar bercakap.",
    "dialog_baba": [
     "Takut nak bercakap?",
-    "Kamu boleh menaip mesej kepada Talian Kasih."
+    "Anda boleh menaip mesej kepada Talian Kasih."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Talian Kasih juga boleh dihubungi melalui WhatsApp di 019-261 5999.",
+     "ilu": "talian"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Gunakan WhatsApp jika sukar bercakap.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1530,10 +3164,22 @@
    "ikon": "siren",
    "tajuk": "Kecemasan 999",
    "fakta": "999 ialah nombor kecemasan di Malaysia.",
-   "nasihat": "Hubungi 999 jika kamu atau orang lain dalam bahaya.",
+   "nasihat": "Hubungi 999 jika anda atau orang lain dalam bahaya.",
    "dialog_baba": [
     "Bahaya sekarang? Jangan tunggu!",
     "Telefon 999 atau minta tolong orang dewasa berdekatan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "999 ialah nombor kecemasan di Malaysia.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hubungi 999 jika anda atau orang lain dalam bahaya.",
+     "ilu": "amaran"
+    }
    ]
   },
   {
@@ -1546,6 +3192,18 @@
    "dialog_baba": [
     "Langkah pertama: tangkap bukti!",
     "Klik tangkap layar, kemudian sekat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tangkap layar yang menunjukkan nama akaun, mesej dan tarikh sangat berguna.",
+     "ilu": "bukti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ambil tangkap layar sebelum sekat.",
+     "ilu": "tangkap"
+    }
    ]
   },
   {
@@ -1553,11 +3211,23 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "block",
    "tajuk": "Sekat",
-   "fakta": "Sekat menghalang orang itu menghubungi kamu.",
-   "nasihat": "Sekat orang yang membuat kamu tidak selesa.",
+   "fakta": "Sekat menghalang orang itu menghubungi anda.",
+   "nasihat": "Sekat orang yang membuat anda tidak selesa.",
    "dialog_baba": [
     "Tekan sekat, dan dia tak boleh hantar mesej lagi!",
     "Mudah dan berkesan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sekat menghalang orang itu menghubungi anda.",
+     "ilu": "sekat"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat orang yang membuat anda tidak selesa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1569,7 +3239,19 @@
    "nasihat": "Laporkan akaun yang mencurigakan.",
    "dialog_baba": [
     "Lapor membantu melindungi kanak-kanak lain juga.",
-    "Kamu wira keselamatan!"
+    "Anda wira keselamatan!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Lapor memberitahu pihak aplikasi tentang tingkah laku yang salah.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Laporkan akaun yang mencurigakan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1582,6 +3264,23 @@
    "dialog_baba": [
     "Baba ajar mantera keselamatan!",
     "Simpan. Sekat. Cerita!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Simpan bukti, sekat, dan beritahu orang dewasa.",
+     "ilu": "bukti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ingat: Simpan.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat. Cerita.",
+     "ilu": "sekat"
+    }
    ]
   },
   {
@@ -1589,11 +3288,23 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "ayat",
    "tajuk": "Cara mula bercerita",
-   "fakta": "Kamu boleh mula dengan ayat mudah seperti \"Ada sesuatu yang buat saya risau.\"",
+   "fakta": "Anda boleh mula dengan ayat mudah seperti \"Ada sesuatu yang buat saya risau.\"",
    "nasihat": "Latih ayat itu supaya mudah diucapkan.",
    "dialog_baba": [
     "Tak tahu nak mula macam mana?",
     "Cuba ini: \"Ibu, saya nak cerita sesuatu yang buat saya risau.\""
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda boleh mula dengan ayat mudah seperti \"Ada sesuatu yang buat saya risau.\"",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Latih ayat itu supaya mudah diucapkan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1606,6 +3317,18 @@
    "dialog_baba": [
     "Orang pertama tak faham?",
     "Jangan putus asa! Cari orang dewasa lain."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika orang dewasa pertama tidak membantu, beritahu orang dewasa lain.",
+     "ilu": "beritahu"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Teruskan sehingga ada yang membantu.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1617,7 +3340,19 @@
    "nasihat": "Jumpa kaunselor jika sukar bercerita di rumah.",
    "dialog_baba": [
     "Kaunselor sekolah pandai mendengar.",
-    "Pintu bilik kaunseling sentiasa terbuka untuk kamu."
+    "Pintu bilik kaunseling sentiasa terbuka untuk anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kaunselor sekolah dilatih untuk mendengar dan membantu murid.",
+     "ilu": "talian"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Jumpa kaunselor jika sukar bercerita di rumah.",
+     "ilu": "rumah"
+    }
    ]
   },
   {
@@ -1626,10 +3361,22 @@
    "ikon": "guru",
    "tajuk": "Guru",
    "fakta": "Guru ialah orang dewasa yang boleh dipercayai di sekolah.",
-   "nasihat": "Beritahu guru kelas atau guru kegemaran kamu.",
+   "nasihat": "Beritahu guru kelas atau guru kegemaran anda.",
    "dialog_baba": [
-    "Cikgu kamu sayang anak muridnya!",
+    "Cikgu anda sayang anak muridnya!",
     "Ceritakan kepadanya jika ada masalah."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Guru ialah orang dewasa yang boleh dipercayai di sekolah.",
+     "ilu": "sekolah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu guru kelas atau guru kegemaran anda.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1638,10 +3385,22 @@
    "ikon": "polis",
    "tajuk": "Polis melindungi kanak-kanak",
    "fakta": "Polis membantu melindungi kanak-kanak yang menjadi mangsa.",
-   "nasihat": "Kamu tidak akan ditangkap kerana menjadi mangsa.",
+   "nasihat": "Anda tidak akan ditangkap kerana menjadi mangsa.",
    "dialog_baba": [
     "Topi polis Baba ada di sini!",
-    "Polis bertugas melindungi kamu."
+    "Polis bertugas melindungi anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Polis membantu melindungi kanak-kanak yang menjadi mangsa.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda tidak akan ditangkap kerana menjadi mangsa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1649,11 +3408,23 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "tidak dihukum",
    "tajuk": "Tidak dihukum kerana meminta bantuan",
-   "fakta": "Meminta bantuan tidak akan menyebabkan kamu dihukum.",
-   "nasihat": "Jangan biarkan rasa takut menghalang kamu.",
+   "fakta": "Meminta bantuan tidak akan menyebabkan anda dihukum.",
+   "nasihat": "Jangan biarkan rasa takut menghalang anda.",
    "dialog_baba": [
     "Takut kena marah?",
-    "Orang dewasa lebih mahu kamu selamat."
+    "Orang dewasa lebih mahu anda selamat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Meminta bantuan tidak akan menyebabkan anda dihukum.",
+     "ilu": "talian"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan biarkan rasa takut menghalang anda.",
+     "ilu": "hati"
+    }
    ]
   },
   {
@@ -1661,11 +3432,28 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "kawan",
    "tajuk": "Membantu kawan",
-   "fakta": "Kamu boleh membantu kawan dengan menemaninya berjumpa orang dewasa.",
+   "fakta": "Anda boleh membantu kawan dengan menemaninya berjumpa orang dewasa.",
    "nasihat": "Dengar, sokong dan bawa kawan mendapatkan bantuan.",
    "dialog_baba": [
-    "Kawan kamu takut?",
+    "Kawan anda takut?",
     "Pegang tangannya dan pergi bersama berjumpa orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda boleh membantu kawan dengan menemaninya berjumpa orang dewasa.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Dengar.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sokong. Bawa kawan mendapatkan bantuan.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -1673,11 +3461,23 @@
    "kategori": "Dapatkan bantuan",
    "ikon": "analisis",
    "tajuk": "Analisis Baba",
-   "fakta": "Analisis Baba membantu kamu memahami apa yang berlaku dan langkah seterusnya.",
-   "nasihat": "Cuba Analisis Baba jika kamu tidak pasti.",
+   "fakta": "Analisis Baba membantu anda memahami apa yang berlaku dan langkah seterusnya.",
+   "nasihat": "Cuba Analisis Baba jika anda tidak pasti.",
    "dialog_baba": [
     "Detektif Baba sedia menyiasat!",
     "Jawab beberapa soalan dan Baba akan bantu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Analisis Baba membantu anda memahami apa yang berlaku dan langkah seterusnya.",
+     "ilu": "cari"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Cuba Analisis Baba jika anda tidak pasti.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1690,6 +3490,23 @@
    "dialog_baba": [
     "Kata-kata di internet pun boleh melukakan hati.",
     "Jom guna kata-kata yang baik."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Buli siber ialah menyakiti atau memalukan orang lain melalui internet.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sertai buli.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sokong mangsa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1700,8 +3517,25 @@
    "fakta": "Membalas pembuli boleh memburukkan keadaan.",
    "nasihat": "Simpan bukti, sekat dan beritahu orang dewasa.",
    "dialog_baba": [
-    "Pembuli mahu reaksi kamu.",
+    "Pembuli mahu reaksi anda.",
     "Jangan beri! Simpan bukti dan beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Membalas pembuli boleh memburukkan keadaan.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Simpan bukti.",
+     "ilu": "bukti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat. Beritahu orang dewasa.",
+     "ilu": "sekat"
+    }
    ]
   },
   {
@@ -1712,8 +3546,20 @@
    "fakta": "Dibuli tidak pernah menjadi salah mangsa.",
    "nasihat": "Ceritakan kepada orang dewasa.",
    "dialog_baba": [
-    "Kamu tak layak dibuli.",
-    "Kamu berharga, apa pun yang mereka kata."
+    "Anda tak layak dibuli.",
+    "Anda berharga, apa pun yang mereka kata."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Dibuli tidak pernah menjadi salah mangsa.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ceritakan kepada orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1725,7 +3571,19 @@
    "nasihat": "Beritahu orang dewasa atau hantar mesej sokongan kepada mangsa.",
    "dialog_baba": [
     "Nampak orang dibuli?",
-    "Kamu boleh jadi wira dengan memberitahu orang dewasa!"
+    "Anda boleh jadi wira dengan memberitahu orang dewasa!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Saksi yang bertindak boleh membantu menghentikan buli.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa atau hantar mesej sokongan kepada mangsa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1738,6 +3596,18 @@
    "dialog_baba": [
     "Dapat gambar memalukan kawan?",
     "Jangan kongsi! Laporkan dan padam."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Berkongsi mesej atau gambar buli menyebarkan kesakitan mangsa.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan kongsi; laporkan.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -1750,6 +3620,23 @@
    "dialog_baba": [
     "Group untuk kutuk orang?",
     "Baba keluar dari group itu dan beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Group yang dibuat untuk mengejek seseorang ialah buli siber.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Keluar dari group itu.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1762,6 +3649,18 @@
    "dialog_baba": [
     "Gosip terbang laju macam angin savana!",
     "Kita hentikan di sini. Jangan sebarkan."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Menyebarkan khabar angin tentang seseorang ialah buli.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan sebarkan cerita yang tidak pasti benar.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1772,8 +3671,20 @@
    "fakta": "Troll sengaja menulis perkara menyakitkan untuk mendapatkan reaksi.",
    "nasihat": "Jangan layan; sekat sahaja.",
    "dialog_baba": [
-    "Troll lapar reaksi kamu.",
+    "Troll lapar reaksi anda.",
     "Jangan beri makan troll! Sekat sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Troll sengaja menulis perkara menyakitkan untuk mendapatkan reaksi.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan layan; sekat sahaja.",
+     "ilu": "sekat"
+    }
    ]
   },
   {
@@ -1786,6 +3697,23 @@
    "dialog_baba": [
     "Pernah tersilap kata?",
     "Kita boleh minta maaf dan jadi lebih baik!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesiapa yang pernah membuli boleh berubah.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta maaf.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berbuat baik selepas ini.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -1798,6 +3726,23 @@
    "dialog_baba": [
     "Rasa penat dengan internet?",
     "Rehat sekejap, keluar main di luar!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Berehat seketika daripada media sosial boleh membantu ketika dibuli.",
+     "ilu": "jam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berehat.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ceritakan kepada orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1808,8 +3753,20 @@
    "fakta": "Membuat akaun palsu menggunakan nama orang lain ialah buli.",
    "nasihat": "Laporkan akaun palsu kepada aplikasi.",
    "dialog_baba": [
-    "Ada akaun menyamar jadi kamu?",
+    "Ada akaun menyamar jadi anda?",
     "Tangkap layar, laporkan dan beritahu ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Membuat akaun palsu menggunakan nama orang lain ialah buli.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Laporkan akaun palsu kepada aplikasi.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -1822,6 +3779,18 @@
    "dialog_baba": [
     "Satu komen baik boleh buat orang tersenyum!",
     "Jom tabur kebaikan di internet."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata-kata baik di internet boleh menggembirakan hari seseorang.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir sebelum menaip: adakah ini baik?",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1834,6 +3803,23 @@
    "dialog_baba": [
     "Ada orang maki dalam permainan?",
     "Mute dia dan teruskan main dengan gembira!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kata kasar dalam permainan juga ialah buli.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Mute.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat. Laporkan pemain tersebut.",
+     "ilu": "polis"
+    }
    ]
   },
   {
@@ -1846,6 +3832,18 @@
    "dialog_baba": [
     "Buli yang ada ugutan?",
     "Itu serius. Beritahu orang dewasa sekarang juga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Buli yang mengancam untuk mencederakan perlu dilaporkan segera.",
+     "ilu": "polis"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa sekarang.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -1856,8 +3854,20 @@
    "fakta": "Mesej \"kamu menang hadiah\" tanpa menyertai apa-apa biasanya penipuan.",
    "nasihat": "Jangan klik atau beri maklumat.",
    "dialog_baba": [
-    "Tahniah, kamu menang?",
-    "Hmm, kamu tak sertai apa-apa pun. Itu penipuan!"
+    "Tahniah, anda menang?",
+    "Hmm, anda tak sertai apa-apa pun. Itu penipuan!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mesej \"kamu menang hadiah\" tanpa menyertai apa-apa biasanya penipuan.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan klik atau beri maklumat.",
+     "ilu": "pautan"
+    }
    ]
   },
   {
@@ -1870,6 +3880,18 @@
    "dialog_baba": [
     "Pautan berkilat yang menarik?",
     "Jangan klik! Tunjuk kepada orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pautan palsu boleh mencuri maklumat atau memasang virus.",
+     "ilu": "pautan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan klik pautan daripada orang yang tidak dikenali.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1882,6 +3904,18 @@
    "dialog_baba": [
     "Diamond percuma, cuma perlu kata laluan?",
     "Itu perangkap! Jangan beri."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tawaran diamond atau item percuma yang meminta kata laluan ialah penipuan.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan beri kata laluan untuk apa-apa tawaran.",
+     "ilu": "katalaluan"
+    }
    ]
   },
   {
@@ -1894,6 +3928,18 @@
    "dialog_baba": [
     "Murah sangat? Pelik sangat!",
     "Tanya ibu bapa dulu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tawaran yang terlalu murah biasanya penipuan.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya ibu bapa sebelum membeli.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1901,11 +3947,28 @@
    "kategori": "Penipuan",
    "ikon": "amaran",
    "tajuk": "Amaran virus palsu",
-   "fakta": "Mesej yang menyatakan telefon kamu ada virus selalunya palsu.",
+   "fakta": "Mesej yang menyatakan telefon anda ada virus selalunya palsu.",
    "nasihat": "Tutup halaman dan jangan muat turun apa-apa.",
    "dialog_baba": [
     "\"Telefon kamu kena virus!\" Alamak?",
     "Tenang. Itu biasanya palsu. Tutup sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mesej yang menyatakan telefon anda ada virus selalunya palsu.",
+     "ilu": "virus"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tutup halaman.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan muat turun apa-apa.",
+     "ilu": "muatturun"
+    }
    ]
   },
   {
@@ -1916,8 +3979,20 @@
    "fakta": "Akaun yang menyamar sebagai orang terkenal sering digunakan untuk menipu.",
    "nasihat": "Jangan beri maklumat kepada akaun yang mendakwa terkenal.",
    "dialog_baba": [
-    "YouTuber terkenal mesej kamu?",
+    "YouTuber terkenal mesej anda?",
     "Mungkin akaun palsu. Berhati-hati!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Akaun yang menyamar sebagai orang terkenal sering digunakan untuk menipu.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan beri maklumat kepada akaun yang mendakwa terkenal.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1930,6 +4005,18 @@
    "dialog_baba": [
     "Borang panjang untuk hadiah?",
     "Tunggu! Tanya ibu bapa dulu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Borang yang meminta maklumat peribadi untuk hadiah boleh menjadi penipuan.",
+     "ilu": "hadiah"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Isi borang hanya dengan izin ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -1942,6 +4029,18 @@
    "dialog_baba": [
     "Minta gambar kad bank ibu?",
     "Tidak sama sekali! Beritahu ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesiapa yang meminta maklumat kad bank melalui sembang ialah penipu.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan hantar maklumat kad atau bank.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1949,11 +4048,23 @@
    "kategori": "Penipuan",
    "ikon": "tukar",
    "tajuk": "Tukar akaun",
-   "fakta": "Menukar atau menjual akaun permainan boleh menyebabkan kamu hilang akaun.",
+   "fakta": "Menukar atau menjual akaun permainan boleh menyebabkan anda hilang akaun.",
    "nasihat": "Jangan tukar akaun dengan sesiapa.",
    "dialog_baba": [
-    "Tukar akaun dengan orang yang tidak kamu kenal?",
-    "Nanti akaun kamu hilang! Jangan ya."
+    "Tukar akaun dengan orang yang tidak anda kenal?",
+    "Nanti akaun anda hilang! Jangan ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Menukar atau menjual akaun permainan boleh menyebabkan anda hilang akaun.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan tukar akaun dengan sesiapa.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -1966,6 +4077,18 @@
    "dialog_baba": [
     "Kawan hantar pautan pelik?",
     "Mungkin akaunnya dicuri. Tanya dia secara bersemuka."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mesej pelik daripada akaun kawan mungkin datang daripada pencuri akaun.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sahkan dengan kawan secara bersemuka.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1978,6 +4101,18 @@
    "dialog_baba": [
     "Iklan melompat-lompat di skrin!",
     "Tutup dengan butang X sahaja."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Iklan pop-up boleh membawa kepada laman berbahaya.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tutup iklan tanpa menekannya.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -1990,6 +4125,23 @@
    "dialog_baba": [
     "Peraturan emas Baba!",
     "Terlalu bagus? Mungkin tipu!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Jika sesuatu terlalu bagus untuk jadi kenyataan, ia mungkin penipuan.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Fikir.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -2001,7 +4153,24 @@
    "nasihat": "Ikut had umur dan berbincang dengan ibu bapa.",
    "dialog_baba": [
     "Ada sebab had umur wujud.",
-    "Ia untuk melindungi kanak-kanak seperti kamu."
+    "Ia untuk melindungi kanak-kanak seperti anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kebanyakan aplikasi media sosial menetapkan umur minimum 13 tahun.",
+     "ilu": "muatturun"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Ikut had umur.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berbincang dengan ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2010,10 +4179,22 @@
    "ikon": "game",
    "tajuk": "Had umur permainan",
    "fakta": "Setiap permainan ada had umur yang menunjukkan kesesuaian kandungannya.",
-   "nasihat": "Pilih permainan yang sesuai dengan umur kamu.",
+   "nasihat": "Pilih permainan yang sesuai dengan umur anda.",
    "dialog_baba": [
     "Semak label umur permainan sebelum main.",
     "Permainan yang sesuai lebih seronok dan selamat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Setiap permainan ada had umur yang menunjukkan kesesuaian kandungannya.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Pilih permainan yang sesuai dengan umur anda.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2021,11 +4202,23 @@
    "kategori": "Permainan & media sosial",
    "ikon": "kawan sahaja",
    "tajuk": "Sembang \"kawan sahaja\"",
-   "fakta": "Tetapan sembang \"kawan sahaja\" menghalang orang yang tidak kamu kenal menghantar mesej.",
+   "fakta": "Tetapan sembang \"kawan sahaja\" menghalang orang yang tidak anda kenal menghantar mesej.",
    "nasihat": "Hidupkan tetapan ini dengan bantuan ibu bapa.",
    "dialog_baba": [
     "Satu tetapan kecil, satu perlindungan besar!",
     "Pilih \"kawan sahaja\"."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tetapan sembang \"kawan sahaja\" menghalang orang yang tidak anda kenal menghantar mesej.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hidupkan tetapan ini dengan bantuan ibu bapa.",
+     "ilu": "tetapan"
+    }
    ]
   },
   {
@@ -2033,11 +4226,23 @@
    "kategori": "Permainan & media sosial",
    "ikon": "kunci",
    "tajuk": "Akaun peribadi",
-   "fakta": "Akaun peribadi menghadkan siapa yang boleh melihat siaran kamu.",
+   "fakta": "Akaun peribadi menghadkan siapa yang boleh melihat siaran anda.",
    "nasihat": "Tetapkan akaun kepada peribadi.",
    "dialog_baba": [
     "Akaun peribadi ibarat taman berpagar.",
-    "Hanya kawan yang kamu pilih boleh masuk."
+    "Hanya kawan yang anda pilih boleh masuk."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Akaun peribadi menghadkan siapa yang boleh melihat siaran anda.",
+     "ilu": "kunci"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tetapkan akaun kepada peribadi.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2045,11 +4250,23 @@
    "kategori": "Permainan & media sosial",
    "ikon": "follow",
    "tajuk": "Pengikut asing",
-   "fakta": "Orang asing yang mengikut akaun kamu boleh melihat siaran kamu jika akaun awam.",
+   "fakta": "Orang asing yang mengikut akaun anda boleh melihat siaran anda jika akaun awam.",
    "nasihat": "Buang pengikut yang tidak dikenali.",
    "dialog_baba": [
     "Ramai pengikut tak bermaksud ramai kawan.",
-    "Kawan sebenar ialah yang kamu kenal."
+    "Kawan sebenar ialah yang anda kenal."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Orang asing yang mengikut akaun anda boleh melihat siaran anda jika akaun awam.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Buang pengikut yang tidak dikenali.",
+     "ilu": "padam"
+    }
    ]
   },
   {
@@ -2061,7 +4278,19 @@
    "nasihat": "Jangan cuba cabaran hanya kerana ia popular.",
    "dialog_baba": [
     "Cabaran viral nampak seronok...",
-    "Tapi keselamatan kamu lebih penting daripada viral!"
+    "Tapi keselamatan anda lebih penting daripada viral!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sesetengah cabaran viral boleh menyebabkan kecederaan.",
+     "ilu": "amaran"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan cuba cabaran hanya kerana ia popular.",
+     "ilu": "berhenti"
+    }
    ]
   },
   {
@@ -2074,6 +4303,18 @@
    "dialog_baba": [
     "Benar ke berita ini?",
     "Jom semak dengan orang dewasa dulu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Tidak semua yang dikongsi di internet adalah benar.",
+     "ilu": "topeng"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Semak dengan orang dewasa sebelum percaya atau berkongsi.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -2081,11 +4322,28 @@
    "kategori": "Permainan & media sosial",
    "ikon": "komen",
    "tajuk": "Komen pelik",
-   "fakta": "Komen yang tidak sesuai pada siaran kamu boleh dipadam dan dilaporkan.",
+   "fakta": "Komen yang tidak sesuai pada siaran anda boleh dipadam dan dilaporkan.",
    "nasihat": "Padam, sekat dan beritahu orang dewasa.",
    "dialog_baba": [
-    "Komen pelik di video kamu?",
+    "Komen pelik di video anda?",
     "Padam, sekat, beritahu. Selesai!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Komen yang tidak sesuai pada siaran anda boleh dipadam dan dilaporkan.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Padam.",
+     "ilu": "padam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat. Beritahu orang dewasa.",
+     "ilu": "sekat"
+    }
    ]
   },
   {
@@ -2093,23 +4351,52 @@
    "kategori": "Permainan & media sosial",
    "ikon": "kahwin",
    "tajuk": "\"Kahwin\" dalam permainan",
-   "fakta": "Permintaan berpasangan atau \"kahwin\" daripada orang yang tidak kamu kenal dalam permainan boleh menjadi permulaan grooming.",
+   "fakta": "Permintaan berpasangan atau \"kahwin\" daripada orang yang tidak anda kenal dalam permainan boleh menjadi permulaan grooming.",
    "nasihat": "Tolak dan beritahu orang dewasa.",
    "dialog_baba": [
     "Kahwin dalam permainan? Hmm...",
-    "Dengan orang yang tidak kamu kenal, Baba kata tak perlu!"
+    "Dengan orang yang tidak anda kenal, Baba kata tak perlu!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Permintaan berpasangan atau \"kahwin\" daripada orang yang tidak anda kenal dalam permainan boleh menjadi permulaan grooming.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Tolak.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
    "id": "IG176",
    "kategori": "Permainan & media sosial",
    "ikon": "server",
-   "tajuk": "Pelayan permainan orang yang tidak kamu kenal",
+   "tajuk": "Pelayan permainan orang yang tidak anda kenal",
    "fakta": "Pelayan permainan atau group besar mungkin mempunyai orang dewasa yang tidak dikenali.",
    "nasihat": "Tanya ibu bapa sebelum menyertai.",
    "dialog_baba": [
     "Jemputan ke pelayan permainan misteri?",
     "Tanya ibu bapa dulu ya."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pelayan permainan atau group besar mungkin mempunyai orang dewasa yang tidak dikenali.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya ibu bapa sebelum menyertai.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2117,11 +4404,23 @@
    "kategori": "Permainan & media sosial",
    "ikon": "streaming",
    "tajuk": "Streaming permainan",
-   "fakta": "Streaming boleh mendedahkan wajah, suara dan rumah kamu.",
+   "fakta": "Streaming boleh mendedahkan wajah, suara dan rumah anda.",
    "nasihat": "Jangan tunjuk muka atau maklumat peribadi semasa streaming.",
    "dialog_baba": [
     "Nak jadi streamer?",
     "Bincang dengan ibu bapa dan jaga maklumat peribadi."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Streaming boleh mendedahkan wajah, suara dan rumah anda.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan tunjuk muka atau maklumat peribadi semasa streaming.",
+     "ilu": "jam"
+    }
    ]
   },
   {
@@ -2134,6 +4433,18 @@
    "dialog_baba": [
     "Item berkilat dalam permainan itu guna duit betul!",
     "Tanya ibu bapa dulu."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pembelian dalam permainan menggunakan wang sebenar.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta izin ibu bapa sebelum membeli.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2146,6 +4457,18 @@
    "dialog_baba": [
     "Iklan pelik dalam permainan?",
     "Jangan tekan. Tunjuk kepada ibu bapa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Iklan dalam permainan boleh membawa ke laman yang tidak sesuai.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Jangan tekan iklan; tunjuk kepada ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2158,18 +4481,47 @@
    "dialog_baba": [
     "Satu lagi pusingan... satu lagi...",
     "Eh, dah lewat! Jom rehat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Bermain terlalu lama boleh menjejaskan tidur, belajar dan kesihatan.",
+     "ilu": "jam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tetapkan masa bermain bersama ibu bapa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
    "id": "IG181",
    "kategori": "Permainan & media sosial",
    "ikon": "dm",
-   "tajuk": "Mesej peribadi daripada orang yang tidak kamu kenal",
-   "fakta": "Kamu tidak wajib membalas mesej peribadi daripada orang yang tidak kamu kenal.",
+   "tajuk": "Mesej peribadi daripada orang yang tidak anda kenal",
+   "fakta": "Anda tidak wajib membalas mesej peribadi daripada orang yang tidak anda kenal.",
    "nasihat": "Abaikan, sekat atau beritahu orang dewasa.",
    "dialog_baba": [
-    "Mesej peribadi daripada orang yang tidak kamu kenal?",
+    "Mesej peribadi daripada orang yang tidak anda kenal?",
     "Tak perlu balas. Baba tak balas mesej misteri!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda tidak wajib membalas mesej peribadi daripada orang yang tidak anda kenal.",
+     "ilu": "sembang"
+    },
+    {
+     "jenis": "jangan",
+     "teks": "Abaikan.",
+     "ilu": "berhenti"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Sekat atau beritahu orang dewasa.",
+     "ilu": "sekat"
+    }
    ]
   },
   {
@@ -2177,11 +4529,23 @@
    "kategori": "Permainan & media sosial",
    "ikon": "suka",
    "tajuk": "Like bukan nilai diri",
-   "fakta": "Bilangan like tidak menentukan nilai diri kamu.",
-   "nasihat": "Hargai diri kamu tanpa bergantung pada like.",
+   "fakta": "Bilangan like tidak menentukan nilai diri anda.",
+   "nasihat": "Hargai diri anda tanpa bergantung pada like.",
    "dialog_baba": [
     "Like sedikit? Tak apa!",
-    "Kamu tetap hebat di mata Baba."
+    "Anda tetap hebat di mata Baba."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Bilangan like tidak menentukan nilai diri anda.",
+     "ilu": "permainan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Hargai diri anda tanpa bergantung pada like.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2189,11 +4553,23 @@
    "kategori": "Sempadan diri",
    "ikon": "pagar",
    "tajuk": "Apa itu sempadan diri?",
-   "fakta": "Sempadan diri ialah had tentang apa yang membuat kamu selesa.",
-   "nasihat": "Kamu berhak menetapkan sempadan.",
+   "fakta": "Sempadan diri ialah had tentang apa yang membuat anda selesa.",
+   "nasihat": "Anda berhak menetapkan sempadan.",
    "dialog_baba": [
     "Setiap meerkat ada ruang peribadinya.",
-    "Kamu pun ada!"
+    "Anda pun ada!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sempadan diri ialah had tentang apa yang membuat anda selesa.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Anda berhak menetapkan sempadan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2201,11 +4577,23 @@
    "kategori": "Sempadan diri",
    "ikon": "tangan",
    "tajuk": "Berkata tidak",
-   "fakta": "Kamu berhak berkata tidak kepada sesiapa yang membuat kamu tidak selesa.",
+   "fakta": "Anda berhak berkata tidak kepada sesiapa yang membuat anda tidak selesa.",
    "nasihat": "Katakan \"Tidak\" dengan jelas, kemudian beritahu orang dewasa.",
    "dialog_baba": [
     "Tak perlu beri alasan panjang.",
     "Cukup kata \"Tidak, saya tak mahu.\""
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda berhak berkata tidak kepada sesiapa yang membuat anda tidak selesa.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Katakan \"Tidak\" dengan jelas, kemudian beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -2216,8 +4604,25 @@
    "fakta": "Bahagian badan peribadi ialah yang ditutup oleh pakaian dalam.",
    "nasihat": "Tiada sesiapa boleh menyentuh, melihat atau mengambil gambarnya.",
    "dialog_baba": [
-    "Badan kamu milik kamu.",
+    "Badan anda milik anda.",
     "Bahagian peribadi mesti dihormati semua orang."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Bahagian badan peribadi ialah yang ditutup oleh pakaian dalam.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tiada sesiapa boleh menyentuh.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Melihat atau mengambil gambarnya.",
+     "ilu": "gambar"
+    }
    ]
   },
   {
@@ -2225,11 +4630,23 @@
    "kategori": "Sempadan diri",
    "ikon": "pelukan",
    "tajuk": "Sentuhan selamat",
-   "fakta": "Sentuhan selamat membuat kamu rasa disayangi dan tidak perlu dirahsiakan.",
-   "nasihat": "Kenal pasti sentuhan yang membuat kamu selesa.",
+   "fakta": "Sentuhan selamat membuat anda rasa disayangi dan tidak perlu dirahsiakan.",
+   "nasihat": "Kenal pasti sentuhan yang membuat anda selesa.",
    "dialog_baba": [
     "Pelukan ibu, tepukan bahu cikgu...",
     "Itu sentuhan selamat yang hangat."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sentuhan selamat membuat anda rasa disayangi dan tidak perlu dirahsiakan.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Kenal pasti sentuhan yang membuat anda selesa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2237,11 +4654,28 @@
    "kategori": "Sempadan diri",
    "ikon": "tanda silang",
    "tajuk": "Sentuhan tidak selamat",
-   "fakta": "Sentuhan tidak selamat membuat kamu takut, keliru atau disuruh berahsia.",
+   "fakta": "Sentuhan tidak selamat membuat anda takut, keliru atau disuruh berahsia.",
    "nasihat": "Katakan tidak, pergi, dan beritahu orang dewasa.",
    "dialog_baba": [
-    "Sentuhan yang buat kamu takut?",
+    "Sentuhan yang buat anda takut?",
     "Jerit \"Jangan!\", lari, dan beritahu orang dewasa."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Sentuhan tidak selamat membuat anda takut, keliru atau disuruh berahsia.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Katakan tidak.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Pergi. Beritahu orang dewasa.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -2250,10 +4684,22 @@
    "ikon": "doktor",
    "tajuk": "Pemeriksaan doktor",
    "fakta": "Doktor boleh memeriksa badan dengan ibu bapa atau penjaga ada bersama.",
-   "nasihat": "Tanya soalan jika kamu tidak faham.",
+   "nasihat": "Tanya soalan jika anda tidak faham.",
    "dialog_baba": [
-    "Pemeriksaan doktor dibuat untuk kesihatan kamu.",
-    "Ibu bapa ada di sisi kamu."
+    "Pemeriksaan doktor dibuat untuk kesihatan anda.",
+    "Ibu bapa ada di sisi anda."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Doktor boleh memeriksa badan dengan ibu bapa atau penjaga ada bersama.",
+     "ilu": "keluarga"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya soalan jika anda tidak faham.",
+     "ilu": "soalan"
+    }
    ]
   },
   {
@@ -2266,6 +4712,18 @@
    "dialog_baba": [
     "Boleh saya peluk? Boleh saya ambil gambar?",
     "Bertanya itu tanda hormat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Izin bermaksud bertanya dahulu dan menghormati jawapan.",
+     "ilu": "soalan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tanya sebelum menyentuh atau mengambil gambar orang lain.",
+     "ilu": "gambar"
+    }
    ]
   },
   {
@@ -2273,11 +4731,23 @@
    "kategori": "Sempadan diri",
    "ikon": "salam",
    "tajuk": "Tidak mahu dipeluk",
-   "fakta": "Kamu boleh menunjukkan hormat dengan cara lain seperti bersalam atau melambai.",
-   "nasihat": "Bincang dengan ibu bapa jika kamu tidak selesa.",
+   "fakta": "Anda boleh menunjukkan hormat dengan cara lain seperti bersalam atau melambai.",
+   "nasihat": "Bincang dengan ibu bapa jika anda tidak selesa.",
    "dialog_baba": [
     "Tak selesa dipeluk?",
     "Lambaian dan senyuman pun tanda hormat!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda boleh menunjukkan hormat dengan cara lain seperti bersalam atau melambai.",
+     "ilu": "perisai"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Bincang dengan ibu bapa jika anda tidak selesa.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2285,11 +4755,23 @@
    "kategori": "Sempadan diri",
    "ikon": "pintu",
    "tajuk": "Privasi badan",
-   "fakta": "Kamu berhak mendapat privasi semasa menukar pakaian dan di bilik air.",
+   "fakta": "Anda berhak mendapat privasi semasa menukar pakaian dan di bilik air.",
    "nasihat": "Minta privasi dengan sopan.",
    "dialog_baba": [
     "Bilik air dan bilik tukar baju ialah ruang privasi.",
-    "Kamu berhak dihormati."
+    "Anda berhak dihormati."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Anda berhak mendapat privasi semasa menukar pakaian dan di bilik air.",
+     "ilu": "kunci"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta privasi dengan sopan.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2297,11 +4779,23 @@
    "kategori": "Sempadan diri",
    "ikon": "kawan",
    "tajuk": "Kawan yang menghormati",
-   "fakta": "Kawan yang baik menghormati apabila kamu berkata tidak.",
+   "fakta": "Kawan yang baik menghormati apabila anda berkata tidak.",
    "nasihat": "Jauhkan diri daripada kawan yang terus memaksa.",
    "dialog_baba": [
-    "Kawan sejati faham bila kamu kata tidak.",
+    "Kawan sejati faham bila anda kata tidak.",
     "Kalau dia terus paksa, itu bukan kawan yang baik."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Kawan yang baik menghormati apabila anda berkata tidak.",
+     "ilu": "kawan"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Jauhkan diri daripada kawan yang terus memaksa.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2312,8 +4806,25 @@
    "fakta": "Mengambil gambar seseorang tanpa izin melanggar sempadan mereka.",
    "nasihat": "Minta gambar dipadam dan beritahu orang dewasa jika perlu.",
    "dialog_baba": [
-    "Ada orang ambil gambar kamu senyap-senyap?",
-    "Kamu boleh minta dia padam."
+    "Ada orang ambil gambar anda senyap-senyap?",
+    "Anda boleh minta dia padam."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Mengambil gambar seseorang tanpa izin melanggar sempadan mereka.",
+     "ilu": "gambar"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Minta gambar dipadam.",
+     "ilu": "padam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Beritahu orang dewasa jika perlu.",
+     "ilu": "beritahu"
+    }
    ]
   },
   {
@@ -2321,11 +4832,28 @@
    "kategori": "Sempadan diri",
    "ikon": "hati",
    "tajuk": "Perasaan sebagai panduan",
-   "fakta": "Perasaan kamu membantu menunjukkan bila sempadan dilanggar.",
-   "nasihat": "Dengar perasaan kamu dan bertindak.",
+   "fakta": "Perasaan anda membantu menunjukkan bila sempadan dilanggar.",
+   "nasihat": "Dengar perasaan anda dan bertindak.",
    "dialog_baba": [
     "Hati rasa tak sedap?",
-    "Itu tandanya sempadan kamu perlu dijaga."
+    "Itu tandanya sempadan anda perlu dijaga."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Perasaan anda membantu menunjukkan bila sempadan dilanggar.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Dengar perasaan anda.",
+     "ilu": "betul"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Bertindak.",
+     "ilu": "perisai"
+    }
    ]
   },
   {
@@ -2338,6 +4866,18 @@
    "dialog_baba": [
     "Baba letak telefon jauh dari katil.",
     "Tidur nyenyak, bangun ceria!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Menggunakan skrin sebelum tidur boleh mengganggu tidur.",
+     "ilu": "tidur"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Simpan telefon di luar bilik tidur pada waktu malam.",
+     "ilu": "telefon"
+    }
    ]
   },
   {
@@ -2350,6 +4890,18 @@
    "dialog_baba": [
     "Mata pun perlu rehat!",
     "Jom pandang ke luar tingkap sekejap."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Melihat skrin terlalu lama boleh memenatkan mata.",
+     "ilu": "mata"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Setiap 20 minit, lihat sesuatu yang jauh selama 20 saat.",
+     "ilu": "jam"
+    }
    ]
   },
   {
@@ -2362,6 +4914,18 @@
    "dialog_baba": [
     "Meerkat suka berlari di savana!",
     "Jom keluar dan bergerak!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Bergerak dan bermain di luar baik untuk badan dan minda.",
+     "ilu": "jam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Seimbangkan masa skrin dengan aktiviti fizikal.",
+     "ilu": "telefon"
+    }
    ]
   },
   {
@@ -2374,6 +4938,18 @@
    "dialog_baba": [
     "Jom bernafas bersama Baba!",
     "Tarik... tahan... hembus... Bagus!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Pernafasan perlahan membantu menenangkan diri ketika risau.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Tarik nafas 4 saat, tahan 4 saat, hembus 4 saat.",
+     "ilu": "betul"
+    }
    ]
   },
   {
@@ -2386,6 +4962,18 @@
    "dialog_baba": [
     "Makan malam tanpa telefon?",
     "Jom berbual dan ketawa bersama keluarga!"
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Masa bersama keluarga tanpa skrin menguatkan hubungan.",
+     "ilu": "jam"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Buat aktiviti tanpa skrin bersama keluarga.",
+     "ilu": "keluarga"
+    }
    ]
   },
   {
@@ -2394,10 +4982,22 @@
    "ikon": "senyum",
    "tajuk": "Perasaan dalam talian",
    "fakta": "Apa yang kita lihat di internet boleh mempengaruhi perasaan.",
-   "nasihat": "Berehat jika internet membuat kamu sedih atau risau.",
+   "nasihat": "Berehat jika internet membuat anda sedih atau risau.",
    "dialog_baba": [
-    "Internet buat kamu rasa tak seronok?",
-    "Rehat sekejap. Perasaan kamu penting."
+    "Internet buat anda rasa tak seronok?",
+    "Rehat sekejap. Perasaan anda penting."
+   ],
+   "langkah": [
+    {
+     "jenis": "tahu",
+     "teks": "Apa yang kita lihat di internet boleh mempengaruhi perasaan.",
+     "ilu": "hati"
+    },
+    {
+     "jenis": "buat",
+     "teks": "Berehat jika internet membuat anda sedih atau risau.",
+     "ilu": "jam"
+    }
    ]
   }
  ]

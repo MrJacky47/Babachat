@@ -1,5 +1,5 @@
 /* Baba Chat · service worker: simpan fail supaya aplikasi boleh dibuka tanpa internet */
-const CACHE = 'babachat-v5';
+const CACHE = 'babachat-v12';
 const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'manifest.json',
   'data/qna-sembang.json', 'data/qna-permainan.json', 'data/qna-infografik.json', 'data/qna-analisis.json', 'data/audio.json',
   'assets/images/logo-babachat-512.png', 'assets/images/logo-unisza.png', 'data/baba-animasi.json'];

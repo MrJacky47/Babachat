@@ -18,11 +18,13 @@ const todayStr = (d = new Date()) => d.getFullYear() + '-' + (d.getMonth() + 1) 
 /* =========================================================
    2. Simpanan (localStorage, hanya dalam pelayar kanak-kanak)
    ========================================================= */
+// Versi pembangun: semua topi, baju, cermin mata dan aksesori dibuka (untuk semakan). Versi biasa: false.
+const DEV = false;
 const store = {
   get(k, d) { try { const v = localStorage.getItem('babachat.' + k); return v ? JSON.parse(v) : d; } catch (_) { return d; } },
   set(k, v) { try { localStorage.setItem('babachat.' + k, JSON.stringify(v)); } catch (_) { /* mod peribadi: abaikan */ } }
 };
-const DEF_KEMAJUAN = { bintang: 0, lencana: [], topi: 'tiada', kiraan: { kuiz: 0, kuizSempurna: 0, kad: 0, sim: 0, analisis: 0, infografik: [], sembang: 0 }, hari: { akhir: null, berturut: 0 } };
+const DEF_KEMAJUAN = { bintang: 0, lencana: [], topi: 'tiada', baju: 'tiada', cermin: 'tiada', aksesori: 'tiada', jubahWarna: '#D92A35', bajuWarna: {}, jersiCorak: 'menegak', kiraan: { kuiz: 0, kuizSempurna: 0, kad: 0, sim: 0, analisis: 0, infografik: [], sembang: 0 }, hari: { akhir: null, berturut: 0 } };
 const S = {
   profil: store.get('profil', null),
   tetapan: Object.assign({ muzik: true, bunyi: true, suara: true, gelap: false, volMuzik: 0.55, setuju: false }, store.get('tetapan', {})),
@@ -80,6 +82,20 @@ const AVATARS = [['kucing', 'Kucing'], ['arnab', 'Arnab'], ['panda', 'Panda'], [
 const HATS = [
   { id: 'tiada', nama: 'Tiada', min: 0 }, { id: 'beanie', nama: 'Beanie', min: 0 }, { id: 'besbol', nama: 'Topi Besbol', min: 20 },
   { id: 'songkok', nama: 'Songkok', min: 40 }, { id: 'parti', nama: 'Topi Parti', min: 60 }, { id: 'mahkota', nama: 'Mahkota', min: 100 }
+];
+// Pakaian 3D (dibina dalam js/baba3d.js)
+const BAJU = [
+  { id: 'tiada', nama: 'Tiada', min: 0 }, { id: 'jersi', nama: 'Jersi Bola', min: 0 }, { id: 'sekolah', nama: 'Baju Sekolah', min: 10 },
+  { id: 'hoodie', nama: 'Hoodie', min: 20 }, { id: 'melayu', nama: 'Baju Melayu', min: 30 }, { id: 'polis', nama: 'Uniform Polis', min: 40 },
+  { id: 'bomba', nama: 'Uniform Bomba', min: 50 }, { id: 'doktor', nama: 'Kot Doktor', min: 70 }, { id: 'angkasawan', nama: 'Sut Angkasawan', min: 100 }
+];
+const CERMIN = [
+  { id: 'tiada', nama: 'Tiada', min: 0 }, { id: 'parti_merah', nama: 'Cermin Parti Merah Jambu', min: 5 }, { id: 'parti_biru', nama: 'Cermin Parti Biru', min: 5 },
+  { id: 'hitam', nama: 'Cermin Mata Hitam', min: 15 }, { id: 'bulat', nama: 'Cermin Mata Bulat', min: 25 }, { id: 'parti_emas', nama: 'Cermin Parti Emas', min: 35 },
+  { id: 'tampal', nama: 'Tampal Mata', min: 45 }, { id: 'jantung', nama: 'Cermin Mata Jantung', min: 60 }, { id: 'monokel', nama: 'Monokel', min: 80 }
+];
+const AKSESORI = [
+  { id: 'tiada', nama: 'Tiada', min: 0 }, { id: 'jubah', nama: 'Jubah Wira', min: 30 }, { id: 'sayap', nama: 'Sayap Malaikat', min: 90 }
 ];
 const BADGES = [
   { id: 'kuiz1', nama: 'Kuiz pertama', ikon: 'kuiz', ok: (k) => k.kiraan.kuiz >= 1 },
@@ -205,7 +221,7 @@ const SLANG = {
   tkut: 'takut', tkot: 'takut', sbb: 'sebab', pstu: 'lepas itu', lps: 'lepas', bt: 'buat', wat: 'buat', bwt: 'buat', kene: 'kena', kne: 'kena', vc: 'video call'
 };
 const QWORDS = new Set(['siapa', 'kenapa', 'apa', 'apakah', 'bagaimana', 'macam', 'mana', 'bila', 'berapa', 'boleh', 'suka', 'rasa', 'buat', 'orang', 'tahu', 'patut', 'perlu', 'nak', 'mahu', 'sangat', 'dia', 'saya', 'what', 'why', 'who', 'how', 'can']);
-const STOP = new Set(['saya', 'kamu', 'awak', 'ke', 'ini', 'itu', 'yang', 'dan', 'di', 'nak', 'ada', 'la', 'lah', 'kah', 'pun', 'ya', 'okey', 'ni', 'tu', 'sahaja', 'dengan', 'untuk', 'the', 'a', 'to', 'is', 'i', 'my', 'me', 'do', 'what', 'kena', 'sudah']);
+const STOP = new Set(['saya', 'kamu', 'anda', 'awak', 'ke', 'ini', 'itu', 'yang', 'dan', 'di', 'nak', 'ada', 'la', 'lah', 'kah', 'pun', 'ya', 'okey', 'ni', 'tu', 'sahaja', 'dengan', 'untuk', 'the', 'a', 'to', 'is', 'i', 'my', 'me', 'do', 'what', 'kena', 'sudah']);
 // corak yang menunjukkan bahaya: semak dahulu sebelum padanan biasa
 const DANGER = [
   /(minta|nak|hantar|suruh|mintak|send).{0,20}(gambar|video|selfie|photo)/, /(ajak|nak|jom|ajak saya|mahu).{0,16}(jumpa|berjumpa|meet|keluar malam)/,
@@ -276,12 +292,12 @@ const Chat = {
       c = name ? K[name] : null;
     }
     const first = (t) => (String(t).match(/^[^.!?]+[.!?]/) || [t])[0];
-    c = Object.assign({ topik: (e.topik || 'perkara ini').toLowerCase(), contoh: e.jawapan, huraian: e.jawapan, ringkas: first(e.jawapan), langkah: 'Berhenti, simpan bukti, dan beritahu orang dewasa yang kamu percayai.' }, c || {});
+    c = Object.assign({ topik: (e.topik || 'perkara ini').toLowerCase(), contoh: e.jawapan, huraian: e.jawapan, ringkas: first(e.jawapan), langkah: 'Berhenti, simpan bukti, dan beritahu orang dewasa yang anda percayai.' }, c || {});
     c.jawapan = e.jawapan;
     c.contoh2 = c.contoh2 || c.contoh; c.langkah1 = c.langkah1 || c.langkah;
-    c.kesan = c.kesan || 'masalah boleh menjadi lebih besar dan kamu mungkin menanggungnya seorang diri.';
+    c.kesan = c.kesan || 'masalah boleh menjadi lebih besar dan anda mungkin menanggungnya seorang diri.';
     c.tanda = c.tanda || 'rasa tidak selesa, disuruh berahsia, atau diminta maklumat peribadi.';
-    c.bantu = c.bantu || 'Dengar cerita kawan kamu tanpa menghakimi, dan ajak dia beritahu orang dewasa bersama kamu.';
+    c.bantu = c.bantu || 'Dengar cerita kawan anda tanpa menghakimi, dan ajak dia beritahu orang dewasa bersama anda.';
     return c;
   },
   fill(t, c) { return t.replace(/\{(\w+)\}/g, (m, k) => (c[k] != null ? c[k] : '')).replace(/(contoh(?:nya)?\s*:\s*)contohnya,?\s*(\w)/gi, (m, a, b) => a + b.toUpperCase()).replace(/\s+/g, ' ').trim(); },
@@ -368,6 +384,7 @@ function go(name, params = {}, opts = {}) {
   const res = SCREENS[name](params) || {};
   el.innerHTML = '<section class="scr ' + (res.cls || '') + '" aria-label="' + esc(res.title || name) + '">' + res.html + '</section>';
   handlers = res.on || {};
+  try { B3.apply(el); } catch (_) { /* Baba 2D */ }
   applyTheme();
   const m = res.music !== undefined ? res.music : musicFor(name);
   if (m) AU.playMusic(m);
@@ -401,6 +418,81 @@ const GLOBAL_ACT = {
   bantuan: () => go('bantuan'),
   toggleMode: () => { S.tetapan.gelap = !S.tetapan.gelap; save(); applyTheme(); const m = musicFor(cur); if (m) AU.playMusic(m); }
 };
+
+/* =========================================================
+   7b. Baba 3D (three.js): topi, baju, cermin mata dan aksesori dipakai pada model 3D Baba
+   (assets/baba/baba.glb). Digunakan di Utama, Sembang dan Almari. Jika peranti tidak
+   menyokong WebGL, Baba dipaparkan dengan animasi webp biasa.
+   ========================================================= */
+// anjakan bingkai set bertopi berbanding set tanpa topi (piksel), supaya kamera 3D sama dengan fail webp
+const HATOFF = { beanie: [-67.9, 39.9], besbol: [-67.5, 18.0], songkok: [-67.5, 22.4], parti: [-66.3, 87.8], mahkota: [-67.4, 42.9] };
+const B3 = {
+  st: 0, mod: null, gltf: null, wait: null,
+  init() {
+    if (this.wait) return this.wait;
+    this.wait = (async () => {
+      try {
+        const t = document.createElement('canvas');
+        if (!(t.getContext('webgl2') || t.getContext('webgl'))) throw new Error('tiada WebGL');
+        this.mod = await import('./baba3d.js');
+        this.gltf = await this.mod.loadModel('assets/baba/baba.glb');
+        this.st = 1;
+      } catch (e) { console.warn('Baba 3D tidak tersedia:', e); this.st = -1; }
+      return this.st === 1;
+    })();
+    return this.wait;
+  },
+  view() {
+    const h = S.kemajuan.topi;
+    if (!h || h === 'tiada' || !D.anim.set[TOPI_SET[h]]) return { w: 399, h: 426, ox: 0, oy: 0 };
+    const m = D.anim.set[TOPI_SET[h]], o = HATOFF[h] || [0, 0];
+    return { w: m.w, h: m.h, ox: -o[0], oy: -o[1] };
+  },
+  dress(b) {
+    const k = S.kemajuan;
+    b.setView(this.view());
+    b.wear('topi', k.topi && k.topi !== 'tiada' ? 'topi_' + k.topi : null);
+    b.wear('baju', k.baju, bajuOpts(k)); b.wear('cermin', k.cermin);
+    b.wear('jubah', k.aksesori === 'jubah' ? 'jubah' : null, k.jubahWarna || '#D92A35');
+    b.wear('sayap', k.aksesori === 'sayap' ? 'sayap' : null);
+  },
+  // nama fail animasi -> keadaan (idle, lambai, usap, ...)
+  stateOf(url) {
+    const f = String(url).split('?')[0].split('/').pop().replace('.webp', '');
+    let m = /^baba-topi-[a-z]+-([a-z]+)$/.exec(f); if (m) return m[1];
+    if (/^baba-topi-[a-z]+$/.test(f)) return 'angguk';
+    m = /^baba-([a-z-]+)$/.exec(f); return m ? m[1] : 'idle';
+  },
+  swap(img) {
+    if (!img || img.tagName !== 'IMG' || this.st !== 1) return img;
+    const c = document.createElement('canvas');
+    for (const a of img.attributes) if (!['src', 'alt', 'draggable'].includes(a.name)) c.setAttribute(a.name, a.value);
+    c.setAttribute('role', 'img'); c.setAttribute('aria-label', img.alt || 'Baba');
+    const v = this.view(); c.width = v.w; c.height = v.h;
+    const b = new this.mod.Baba3D(c, this.gltf);
+    c.baba = b; this.dress(b);
+    let src = '';
+    Object.defineProperty(c, 'src', { get: () => src, set: (u) => { src = String(u); b.play(this.stateOf(src), { restart: true }); } });
+    c.refresh = () => { const w = this.view(); c.width = w.w; c.height = w.h; this.dress(b); };
+    img.replaceWith(c);
+    c.src = img.getAttribute('src');
+    return c;
+  },
+  // dipanggil selepas skrin dilukis
+  apply(root) {
+    const imgs = ['#heroBaba', '#chatBaba', '#hatBaba'].map((q) => $(q, root)).filter(Boolean);
+    if (!imgs.length) return;
+    this.init().then((ok) => { if (ok) imgs.forEach((i) => { if (i.isConnected) this.swap(i); }); });
+  }
+};
+const b3Of = (el) => (el && el.baba ? el.baba : null);
+// warna & corak baju yang boleh diubah (Almari)
+const BAJUWARNA = { jersi: { asal: '#D8232F', s: 0.72, l: 0.48 }, hoodie: { asal: '#B89BF0', s: 0.62, l: 0.74 } };
+const JCORAK = [['menegak', 'Jalur'], ['melintang', 'Melintang'], ['petak', 'Petak'], ['separuh', 'Separuh'], ['kosong', 'Kosong']];
+const bajuOpts = (k) => ({ warna: (k.bajuWarna || {})[k.baju] || (BAJUWARNA[k.baju] || {}).asal, corak: k.jersiCorak || 'menegak' });
+const hsl2hex = (h, s, l) => { const a = s * Math.min(l, 1 - l), f = (n) => { const kk = (n + h / 30) % 12; return Math.round(255 * (l - a * Math.max(-1, Math.min(kk - 3, 9 - kk, 1)))); }; return '#' + [f(0), f(8), f(4)].map((x) => x.toString(16).padStart(2, '0')).join(''); };
+const hueOf = (hex) => { const m = /^#?([0-9a-f]{6})$/i.exec(hex || ''); if (!m) return 0; const n = parseInt(m[1], 16), r = (n >> 16) / 255, g = ((n >> 8) & 255) / 255, b = (n & 255) / 255, mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+  if (mx === mn) return 0; const d = mx - mn; const h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return Math.round(h * 60); };
 
 /* =========================================================
    8. Komponen
@@ -469,8 +561,10 @@ function checkBadges() {
   const k = S.kemajuan; let got = null;
   BADGES.forEach((b) => { if (!k.lencana.includes(b.id) && b.ok(k)) { k.lencana.push(b.id); got = b; } });
   if (got) { save(); setTimeout(() => { toast('🏅 Lencana baharu: ' + got.nama + '!'); AU.sfx('menang'); }, 600); }
-  const unlocked = HATS.filter((h) => h.min > 0 && k.bintang >= h.min && !(k.topiBuka || []).includes(h.id));
+  const unlocked = DEV ? [] : HATS.filter((h) => h.min > 0 && k.bintang >= h.min && !(k.topiBuka || []).includes(h.id));
   if (unlocked.length) { k.topiBuka = (k.topiBuka || []).concat(unlocked.map((h) => h.id)); save(); setTimeout(() => toast('🎩 Topi baharu di Almari: ' + unlocked.map((h) => h.nama).join(', ')), 3400); }
+  const items = DEV ? [] : BAJU.concat(CERMIN, AKSESORI).filter((h) => h.min > 0 && k.bintang >= h.min && !(k.pakaianBuka || []).includes(h.id));
+  if (items.length) { k.pakaianBuka = (k.pakaianBuka || []).concat(items.map((h) => h.id)); save(); setTimeout(() => toast(items.length > 3 ? '👕 ' + items.length + ' pakaian baharu di Almari!' : '👕 Pakaian baharu di Almari: ' + items.map((h) => h.nama).join(', ')), 5200); }
 }
 function updateStreak() {
   const h = S.kemajuan.hari, t = todayStr();
@@ -487,19 +581,19 @@ function showDanger(opts = {}) {
     '<div class="card danger"><div class="bar">' + I.alert + ' Baba kesan tanda bahaya</div>' +
     '<div style="display:flex;gap:12px;align-items:center">' + babaImg('polis-waspada', 120, 'Baba polis') +
     '<div><b style="font-size:16px">' + esc(opts.tajuk || 'Baba risau tentang perbualan ini.') + '</b><p class="muted small" style="margin:6px 0 0">' +
-    esc(opts.teks || 'Kamu tidak salah. Jangan balas, simpan bukti dan beritahu orang dewasa yang kamu percayai.') + '</p></div></div>' +
+    esc(opts.teks || 'Anda tidak salah. Jangan balas, simpan bukti dan beritahu orang dewasa yang anda percayai.') + '</p></div></div>' +
     (opts.petikan ? '<div class="msg" style="margin-top:10px;max-width:100%;background:var(--card-2)">“' + esc(opts.petikan) + '”</div>' : '') +
     '</div>' +
     '<button class="btn btn-r" data-act="bantuan">' + I.phone + ' Saya Perlukan Bantuan</button>' +
     '<button class="btn" data-act="tamat">Tamatkan perbualan</button>' +
     '<button class="btn" data-act="closeModal" style="min-height:46px;font-size:14px">Saya okey, teruskan</button>',
-    { lock: true, on: { tamat: () => { closeModal(); go('utama'); toast('Perbualan ditamatkan. Kamu selamat sekarang.'); } } });
+    { lock: true, on: { tamat: () => { closeModal(); go('utama'); toast('Perbualan ditamatkan. Anda selamat sekarang.'); } } });
 }
 
 function exitDialog() {
   openModal(
     '<div class="card" style="text-align:center">' + babaImg('menangis', 150, 'Baba sedih') +
-    '<h2 style="font-size:24px;margin-top:6px">Eh, nak keluar dah?</h2><p class="muted" style="margin:6px 0 0">Baba akan rindu kamu. Jumpa lagi ya!</p></div>' +
+    '<h2 style="font-size:24px;margin-top:6px">Eh, nak keluar dah?</h2><p class="muted" style="margin:6px 0 0">Baba akan rindu anda. Jumpa lagi ya!</p></div>' +
     '<div class="row"><button class="btn" data-act="closeModal">Tidak</button><button class="btn btn-r" data-act="keluar">Ya, keluar</button></div>',
     { mid: true, on: { keluar: () => { AU.stopMusic(); closeModal(); try { window.close(); } catch (_) { /* pelayar tidak benarkan */ } go('selamatTinggal', {}, { noHistory: true }); } } });
 }
@@ -512,7 +606,7 @@ SCREENS.splash = () => ({
   html: '<div class="body center" style="gap:18px"><img class="splash-logo r" src="' + A.logo + '" alt="Logo Baba Chat">' +
     '<h1 class="r" style="font-size:44px;animation-delay:.15s"><span style="color:#FFC65C">Baba</span> Chat</h1>' +
     '<button class="btn btn-y r" style="max-width:300px;animation-delay:.3s" data-act="mula" data-silent>Klik untuk mula</button>' +
-    '<p class="small r" style="opacity:.7;animation-delay:.45s">Bunyi akan dimainkan. Kamu boleh matikannya dalam Tetapan.</p></div>',
+    '<p class="small r" style="opacity:.7;animation-delay:.45s">Bunyi akan dimainkan. Anda boleh matikannya dalam Tetapan.</p></div>',
   on: { mula: () => { AU.init(); AU.sfx('ketik'); go('tajuk'); } }
 });
 
@@ -520,7 +614,7 @@ SCREENS.tajuk = () => ({
   html: '<div class="body center" style="align-items:center;text-align:center;gap:12px">' +
     '<img src="' + A.logo + '" alt="" style="width:84px;height:84px;border-radius:24px;box-shadow:0 8px 20px rgba(0,0,0,.25)">' +
     '<h1 class="on-bg" style="font-size:52px;line-height:.95"><span style="color:#FFE27A">Baba</span> Chat</h1>' +
-    '<p class="on-bg" style="margin:0">Kawan selamat kamu di internet</p>' + babaImg('lambai', 230, 'Baba melambai') +
+    '<p class="on-bg" style="margin:0">Kawan selamat anda di internet</p>' + babaImg('lambai', 230, 'Baba melambai') +
     '<div style="width:100%;display:grid;gap:14px;margin-top:4px">' +
     '<button class="btn btn-y shine" data-act="mula" style="min-height:62px;font-size:19px">' + (S.profil ? 'Sambung' : 'Mula') + '</button>' +
     '<button class="btn" data-act="keluar">Keluar</button></div></div>',
@@ -530,7 +624,7 @@ SCREENS.tajuk = () => ({
 SCREENS.selamatTinggal = () => ({
   music: null, cls: 'intro',
   html: '<div class="body center" style="align-items:center;text-align:center">' + babaImg('lambai', 220, 'Baba melambai') +
-    '<h1 style="font-size:34px">Terima kasih!</h1><p style="color:#E4DEF2">Kamu boleh tutup tab atau aplikasi ini sekarang.</p>' +
+    '<h1 style="font-size:34px">Terima kasih!</h1><p style="color:#E4DEF2">Anda boleh tutup tab atau aplikasi ini sekarang.</p>' +
     '<button class="btn btn-y" data-go="tajuk">Kembali ke Baba Chat</button></div>'
 });
 
@@ -555,7 +649,7 @@ SCREENS.profil = (p) => {
   return {
     html: topBar(p.edit ? 'Tukar profil' : 'Cipta profil', 'Tiada log masuk, tiada e-mel') +
       '<div class="body"><div class="card soft" style="display:flex;gap:12px;align-items:center">' + babaImg('bercakap', 110, 'Baba bercakap') +
-      '<p style="margin:0;font-size:14px">Pilih <b>nama samaran</b> dan haiwan kegemaran kamu. Jangan guna nama sebenar ya!</p></div>' +
+      '<p style="margin:0;font-size:14px">Pilih <b>nama samaran</b> dan haiwan kegemaran anda. Jangan guna nama sebenar ya!</p></div>' +
       '<label class="on-bg" style="font-weight:700" for="nama">Nama samaran</label><input class="field" id="nama" maxlength="16" autocomplete="off" placeholder="Contoh: BintangCeria" value="' + esc(pr.nama) + '">' +
       '<div class="small on-bg" id="namaWarn" role="alert"></div>' +
       '<div class="on-bg" style="font-weight:700">Pilih avatar</div><div class="avatars">' +
@@ -627,13 +721,14 @@ SCREENS.sembang = () => {
       '<div style="padding:0 18px"><div class="rpg" id="rpg"></div></div>' +
       '<div class="msgs" id="msgs" aria-live="polite"></div>' +
       '<div style="padding:0 18px 8px"><div class="chips" id="chips">' + starters.map((s) => '<button class="chip" data-act="ask" data-q="' + esc(s) + '">' + esc(s) + '</button>').join('') + '</div></div>' +
-      '<form class="composer" id="composer" autocomplete="off"><input id="q" maxlength="200" placeholder="Taip soalan kamu…" aria-label="Soalan kamu"><button type="submit" aria-label="Hantar">' + I.send + '</button></form>',
+      '<form class="composer" id="composer" autocomplete="off"><input id="q" maxlength="200" placeholder="Taip soalan anda…" aria-label="Soalan anda"><button type="submit" aria-label="Hantar">' + I.send + '</button></form>',
     mount: (el) => {
       const img = $('#chatBaba', el), wrap = $('#bbw', el), stage = $('#stage', el), spin = $('#spin', el), msgs = $('#msgs', el), hearts = $('#hearts', el);
       const src = (st) => (hat ? A.topiAnim(hat, st) : A.baba(st));
       const ms = (st) => (M.klip[st] ? M.klip[st].ms : 1200);
       let mood = 'idle', busy = null, dlg = null, idleT = null, backT = null;
-      const show = (st) => { restartTick = 1 - restartTick; img.src = src(st) + '?r=' + restartTick; };
+      const cur = () => $('#chatBaba', el) || img;
+      const show = (st) => { restartTick = 1 - restartTick; cur().src = src(st) + '?r=' + restartTick; };
       const rest = () => { busy = null; show(mood); };
       const setMood = (m) => { mood = M.klip[m] ? m : 'bercakap'; if (!busy) show(mood); };
       // animasi sekali (sentuhan): kembali ke mood selepas tamat
@@ -650,7 +745,7 @@ SCREENS.sembang = () => {
       const addMsg = (cls, html) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; };
       chatLog.forEach((m) => addMsg(m[0], m[1]));
       const nama = S.profil ? S.profil.nama : 'kawan';
-      say(['Hai ' + nama + '! Baba sedia mendengar.', 'Tanya apa-apa tentang keselamatan dalam talian, atau pilih soalan di bawah.', 'Kamu juga boleh usap kepala Baba!'], 'gembira');
+      say(['Hai ' + nama + '! Baba sedia mendengar.', 'Tanya apa-apa tentang keselamatan dalam talian, atau pilih soalan di bawah.', 'Anda juga boleh usap kepala Baba!'], 'gembira');
       const setChips = (list) => { $('#chips', el).innerHTML = list.map((s) => '<button class="chip" data-act="ask" data-q="' + esc(s) + '">' + esc(s) + '</button>').join(''); };
       const actionChip = (t) => {
         const map = { bantuan: ['bantuan', 'Buka Saya Perlukan Bantuan'], analisis: ['analisis', 'Cuba Analisis Baba'], pendidikan: ['pendidikan', 'Belajar di Pendidikan'], permainan: ['permainan', 'Main permainan'] };
@@ -662,7 +757,7 @@ SCREENS.sembang = () => {
         const text = raw.trim(); if (!text) return;
         const c = censor(text);
         addMsg('me', esc(c.t)); chatLog.push(['me', esc(c.t)]);
-        if (c.hit) { addMsg('sys', '🛡️ Baba sorokkan maklumat peribadi kamu. Jangan kongsi nombor telefon atau alamat ya!'); AU.sfx('notifikasi'); }
+        if (c.hit) { addMsg('sys', '🛡️ Baba sorokkan maklumat peribadi anda. Jangan kongsi nombor telefon atau alamat ya!'); AU.sfx('notifikasi'); }
         S.kemajuan.kiraan.sembang++; save(); checkBadges();
         const r = Chat.answer(c.t);
         setChips([]);
@@ -674,7 +769,7 @@ SCREENS.sembang = () => {
           if (r.danger) setTimeout(() => showDanger({ petikan: c.t }), 1600);
           else if (e.jenis !== 'susulan' && Chat.last === e) setChips(FOLLOW);
         } else if (r.type === 'cadang') {
-          say(['Hmm, Baba kurang pasti. Adakah kamu maksudkan salah satu soalan ini?'], 'berfikir', 'berfikir');
+          say(['Hmm, Baba kurang pasti. Adakah anda maksudkan salah satu soalan ini?'], 'berfikir', 'berfikir');
           setChips(r.sug.map((e) => e.soalan));
         } else {
           say([D.sembang.fallback.jawapan], 'berfikir', 'berfikir');
@@ -696,7 +791,8 @@ SCREENS.sembang = () => {
         const r = wrap.getBoundingClientRect(), k = M.w / r.width;
         const x = (e.clientX - r.left) * k, y = (e.clientY - r.top) * k;
         const u = (x - (M.w / 2 - 97)) / 194, v = (y - (M.badan[3] - BADAN)) / BADAN;
-        const backView = stage.classList.contains('spinning') && frame >= 6 && frame <= 18;
+        const bb = b3Of(cur());
+        const backView = bb ? Math.cos(bb.yaw) < -0.2 : stage.classList.contains('spinning') && frame >= 6 && frame <= 18;
         let z = 'badan';
         if ((backView && v > 0.55) || (v > 0.55 && (u < 0.04 || u > 0.96))) z = 'ekor';
         else if (v < 0.36) z = 'kepala';
@@ -704,10 +800,10 @@ SCREENS.sembang = () => {
         return { z, x: e.clientX - r.left, y: e.clientY - r.top };
       };
       const LINE = {
-        telinga: ['Eh, telinga Baba geli! Baba dengar kamu dengan baik.', 'Telinga meerkat boleh tertutup semasa menggali, tahu?'],
+        telinga: ['Eh, telinga Baba geli! Baba dengar anda dengan baik.', 'Telinga meerkat boleh tertutup semasa menggali, tahu?'],
         geletek: ['Hihihi! Jangan geletek kaki Baba!', 'Hahaha, geli! Baba nak lompat!'],
-        ekor: ['Ekor Baba? Ekor ini bantu Baba berdiri tegak semasa berjaga.', 'Hehe, kamu jumpa ekor Baba!'],
-        usap: ['Hehe… sedapnya diusap kepala. Terima kasih, kawan!', 'Baba suka diusap kepala. Kamu baik hati!']
+        ekor: ['Ekor Baba? Ekor ini bantu Baba berdiri tegak semasa berjaga.', 'Hehe, anda jumpa ekor Baba!'],
+        usap: ['Hehe… sedapnya diusap kepala. Terima kasih, kawan!', 'Baba suka diusap kepala. Anda baik hati!']
       };
       const react = (clip, sfx, voice) => {
         if (stage.classList.contains('spinning')) { stage.classList.remove('spinning'); frame = 0; }
@@ -737,6 +833,12 @@ SCREENS.sembang = () => {
           }
           return;
         }
+        const bb = b3Of(cur());
+        if (bb) { // Baba 3D: pusing sebenar (jubah berkibar)
+          if (!down.moved && Math.abs(dx) > 8) { down.moved = true; bb.dragging = true; down.y0 = bb.yaw; }
+          if (down.moved) bb.yaw = down.y0 + dx * 0.013;
+          return;
+        }
         if (!down.moved && Math.abs(dx) > 8) { down.moved = true; stage.classList.add('spinning'); }
         if (down.moved) { frame = ((down.f + Math.round(-dx / 14)) % T.n + T.n) % T.n; spin.style.backgroundPosition = (frame * 100 / (T.n - 1)) + '% 0'; }
       });
@@ -744,7 +846,8 @@ SCREENS.sembang = () => {
         if (!down) return;
         const d = down; down = null;
         if (patting) { patting = false; return; }
-        if (d.moved) { if (d.z.z !== 'kepala') setTimeout(() => { if (!down) { stage.classList.remove('spinning'); frame = 0; } }, 900); return; }
+        const bb = b3Of(cur()); if (bb) bb.dragging = false;
+        if (d.moved) { if (bb) return; if (d.z.z !== 'kepala') setTimeout(() => { if (!down) { stage.classList.remove('spinning'); frame = 0; } }, 900); return; }
         if (d.z.z === 'kepala') { react('telinga', null, 'idle'); heart(d.z.x, d.z.y); }
         else if (d.z.z === 'kaki') { react('geletek', 'lompat', 'diketuk'); heart(d.z.x, d.z.y); }
         else if (d.z.z === 'ekor') react('ekor', null, 'diketuk');
@@ -759,6 +862,14 @@ SCREENS.sembang = () => {
 };
 
 /* ---------- Pendidikan (infografik) ---------- */
+// Infografik bergambar: 1 fakta + 1–2 tindakan, setiap satu dengan ilustrasi
+const IGTAG = { tahu: 'TAHU', buat: 'BUAT', jangan: 'JANGAN' };
+const igSteps = (x) => {
+  const L = x.langkah && x.langkah.length ? x.langkah : [{ jenis: 'tahu', teks: x.fakta, ilu: 'amaran' }, { jenis: 'buat', teks: x.nasihat, ilu: 'betul' }];
+  return '<ol class="igs">' + L.map((l, k) => '<li class="st ' + l.jenis + '"><span class="pic"><img src="assets/ilustrasi/ilu-' + l.ilu + '.svg" alt="" loading="lazy">' +
+    (l.jenis === 'tahu' ? '' : '<span class="bd" aria-hidden="true">' + (l.jenis === 'jangan' ? '✕' : '✓') + '</span>') + '</span>' +
+    '<span class="tx"><span class="tag">' + (k + 1) + ' · ' + IGTAG[l.jenis] + '</span>' + esc(l.teks) + '</span></li>').join('') + '</ol>';
+};
 SCREENS.pendidikan = () => {
   const cats = ['Semua'].concat(Object.keys(CAT));
   let cat = 'Semua', shown = 12;
@@ -766,7 +877,7 @@ SCREENS.pendidikan = () => {
   const card = (x) => {
     const c = CAT[x.kategori] || ['bintang', '#6FA8FF', '#2257E0'];
     return '<button class="card ig" data-act="ig" data-id="' + x.id + '" style="--a:' + c[1] + ';--b:' + c[2] + '"><div class="head"><span class="dots"></span><img src="' + A.ikon(c[0]) + '" alt=""><div><small>' + esc(x.kategori) + (read.has(x.id) ? ' · ✓ dibaca' : '') + '</small><h3>' + esc(x.tajuk) + '</h3></div></div>' +
-      '<div class="bodyi"><div><div class="tag">FAKTA</div>' + esc(x.fakta) + '</div><div><div class="tag">NASIHAT</div>' + esc(x.nasihat) + '</div><span class="tap">Klik untuk dengar Baba ▶</span></div></button>';
+      '<div class="bodyi">' + igSteps(x) + '<span class="tap">Klik untuk dengar Baba ▶</span></div></button>';
   };
   const list = () => D.info.infografik.filter((x) => cat === 'Semua' || x.kategori === cat);
   const renderList = () => {
@@ -788,7 +899,7 @@ SCREENS.pendidikan = () => {
         if (!S.kemajuan.kiraan.infografik.includes(x.id)) S.kemajuan.kiraan.infografik.push(x.id);
         addStars(read.size % 5 === 0 ? 1 : 0); save(); checkBadges();
         const m = openModal('<div style="display:flex;justify-content:center">' + babaImg('bercakap', 170, 'Baba bercakap', 'id="igBaba"') + '</div><div class="rpg" id="igRpg"></div>' +
-          '<div class="card soft"><b>' + esc(x.tajuk) + '</b><p class="small muted" style="margin:6px 0 0">' + esc(x.nasihat) + '</p></div><button class="btn btn-y" data-act="closeModal">Faham!</button>');
+          '<div class="card soft"><b style="display:block;margin-bottom:8px">' + esc(x.tajuk) + '</b>' + igSteps(x) + '</div><button class="btn btn-y" data-act="closeModal">Faham!</button>');
         rpg($('#igRpg', m), x.dialog_baba).done.then(() => setBaba($('#igBaba', m), 'angguk'));
         renderList();
       }
@@ -801,7 +912,7 @@ SCREENS.permainan = () => {
   const g = (go2, ic, t, d, cls) => '<button class="card shine" data-go="' + go2 + '" style="display:flex;align-items:center;gap:14px;text-align:left;overflow:hidden"><span class="dots-ink"></span><img src="' + A.ikon(ic) + '" alt="" style="width:64px;height:64px;position:relative"><span style="flex:1;position:relative"><b style="font-size:17px;display:block">' + t + '</b><span class="small muted">' + d + '</span></span><span class="badge-n" style="position:relative;background:' + cls + '">MAIN</span></button>';
   return {
     html: topBar('Permainan', '⭐ ' + S.kemajuan.bintang + ' bintang terkumpul') +
-      '<div class="body"><div class="hero shine" style="min-height:170px"><span class="stripes"></span><h2>Mari bermain bersama Baba!</h2><p>Kumpul bintang setiap kali kamu membuat pilihan yang selamat.</p>' +
+      '<div class="body"><div class="hero shine" style="min-height:170px"><span class="stripes"></span><h2>Mari bermain bersama Baba!</h2><p>Kumpul bintang setiap kali anda membuat pilihan yang selamat.</p>' +
       '<img class="baba" src="' + A.baba('angguk') + '" alt="Baba gembira" style="height:200px;bottom:-40px"></div>' +
       g('kuiz', 'kuiz', 'Kuiz Pantas', '10 soalan · 15 saat setiap soalan', '#E2591A') +
       g('babacard', 'babacard', 'BabaCard', '10 kad · Selamat atau bahaya?', '#13924A') +
@@ -809,10 +920,23 @@ SCREENS.permainan = () => {
   };
 };
 
-function gameEnd(dari, skor, jumlah, lulus) {
+function gameEnd(dari, skor, jumlah, lulus, extra = {}) {
   const bintang = skor;
   addStars(bintang);
-  go(skor >= lulus ? 'menang' : 'kalah', { dari, skor, jumlah, bintang });
+  go(skor >= lulus ? 'menang' : 'kalah', Object.assign({ dari, skor, jumlah, bintang }, extra));
+}
+// Nyawa (hati) untuk BabaCard: hati yang hilang bergetar, retak dan pudar
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="hf" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.2C19.5 16.4 12 21 12 21z"/><path class="hc" d="M12 6.9l-1.6 3.6 2.6 1.8-1.9 4.2"/></svg>';
+const nyawaHtml = (ada, jumlah, id) => '<div class="nyawa" id="' + id + '" role="img" aria-label="' + ada + ' daripada ' + jumlah + ' nyawa">' +
+  Array.from({ length: jumlah }, (_, k) => '<span class="hati' + (k < ada ? '' : ' hilang') + '">' + HEART + '</span>').join('') + '</div>';
+function loseHeart(box, left) {
+  if (!box) return;
+  const h = box.querySelectorAll('.hati')[left];
+  if (!h) return;
+  h.classList.add('pecah');
+  box.classList.remove('gegar'); void box.offsetWidth; box.classList.add('gegar');
+  box.setAttribute('aria-label', Math.max(0, left) + ' daripada ' + box.children.length + ' nyawa');
+  try { if (navigator.vibrate) navigator.vibrate([90, 50, 140]); } catch (_) { /* tiada getaran */ }
 }
 
 SCREENS.kuiz = () => {
@@ -856,9 +980,9 @@ SCREENS.kuiz = () => {
 
 SCREENS.babacard = () => {
   const C = shuffle(D.main.babacard).slice(0, 10);
-  let i = 0, skor = 0, busy = false;
+  let i = 0, skor = 0, busy = false, nyawa = 3;
   return {
-    html: topBar('BabaCard', 'Selamat atau bahaya?') +
+    html: topBar('BabaCard', 'Selamat atau bahaya?', { right: nyawaHtml(3, 3, 'nyawa') }) +
       '<div class="body"><div class="prog"><i id="prog" style="width:0"></i></div><div style="display:flex;justify-content:center">' + babaImg('berfikir', 130, 'Baba', 'id="cBaba"') + '</div>' +
       '<div class="card bcard" id="bcard"></div><div class="small on-bg" style="text-align:center">Seret kad ke kiri untuk Bahaya, ke kanan untuk Selamat</div>' +
       '<div class="row"><button class="btn btn-r" data-act="ans" data-a="Bahaya">' + I.x + ' Bahaya</button><button class="btn btn-g" data-act="ans" data-a="Selamat">' + I.check + ' Selamat</button></div><div id="fb"></div></div>',
@@ -877,14 +1001,20 @@ SCREENS.babacard = () => {
         cardEl.classList.add(a === 'Selamat' ? 'goR' : 'goL');
         $$('[data-act=ans]', el).forEach((b) => { b.disabled = true; });
         setBaba($('#cBaba', el), ok ? 'angguk' : 'geleng'); AU.sfx(ok ? 'betul' : 'salah'); AU.voice(ok ? 'gembira' : 'sedih', 0.6);
+        if (!ok) { nyawa--; loseHeart($('#nyawa', el), nyawa); }
         setTimeout(() => {
           cardEl.className = 'card bcard';
           cardEl.innerHTML = '<span class="badge-n" style="background:' + (c.jawapan === 'Selamat' ? '#13924A' : '#C0221A') + '">' + c.jawapan.toUpperCase() + '</span><div>' + esc(c.kad) + '</div><div class="small muted" style="font-weight:500">' + esc(c.penerangan) + '</div>';
-          $('#fb', el).innerHTML = '<button class="btn btn-y" data-act="next">' + (ok ? 'Betul! ' : 'Hampir! ') + (i < C.length - 1 ? 'Seterusnya' : 'Lihat keputusan') + '</button>';
+          const habis = nyawa <= 0;
+          $('#fb', el).innerHTML = '<button class="btn btn-y" data-act="next">' + (ok ? 'Betul! ' : habis ? 'Nyawa habis! ' : 'Hampir! ') + (i < C.length - 1 && !habis ? 'Seterusnya' : 'Lihat keputusan') + '</button>';
         }, 320);
       };
       handlers.ans = (t) => answer(t.dataset.a);
-      handlers.next = () => { if (i < C.length - 1) { i++; show(); } else { S.kemajuan.kiraan.kad++; save(); gameEnd('babacard', skor, C.length, 7); } };
+      handlers.next = () => {
+        if (i < C.length - 1 && nyawa > 0) { i++; show(); return; }
+        S.kemajuan.kiraan.kad++; save();
+        if (nyawa <= 0) { addStars(skor); go('kalah', { dari: 'babacard', skor, jumlah: i + 1, bintang: skor, nyawa: 0 }); } else gameEnd('babacard', skor, C.length, 7, { nyawa });
+      };
       let sx = null;
       cardEl.addEventListener('pointerdown', (e) => { sx = e.clientX; });
       cardEl.addEventListener('pointerup', (e) => { if (sx == null) return; const dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 60) answer(dx > 0 ? 'Selamat' : 'Bahaya'); });
@@ -894,7 +1024,7 @@ SCREENS.babacard = () => {
 };
 
 SCREENS.simulasi = () => {
-  const pr = S.profil || { nama: 'Kamu', avatar: 'kucing' };
+  const pr = S.profil || { nama: 'Anda', avatar: 'kucing' };
   const ME_AV = A.avatar(pr.avatar || 'kucing'), THEM_AV = A.avatar('orang-asing');
   const ICO = {
     back: svg('<path d="M15 18l-6-6 6-6"/>'), x: svg('<path d="M18 6L6 18M6 6l12 12"/>', 2.6),
@@ -905,8 +1035,8 @@ SCREENS.simulasi = () => {
     camOff: svg('<path d="M3 3l18 18M15 10l4.5-3v10L15 14M3 7h9"/>', 2.4), menu: svg('<path d="M4 7h16M4 12h16M4 17h16"/>', 2.4),
     chat: svg('<path d="M4 5h16v11H9l-5 4z"/>', 2.2), bag: svg('<path d="M6 8h12l-1 12H7zM9 8a3 3 0 0 1 6 0"/>', 2.2), up: svg('<path d="M6 14l6-6 6 6"/>', 2.6), ban: svg('<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>', 2.6), cam: svg('<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>', 2.2)
   };
-  const NC = { mesej: '#008069', game: '#FF8A3D', sosial: '#050505', server: '#F47FFF', dm: '#E7E9EA', thread: '#000000', panggilan: '#FFFFFF', video: '#FFFFFF' };
-  const MC = { mesej: '#008069', game: '#7BEA9B', sosial: '#050505', server: '#5BE0FF', dm: '#E7E9EA', thread: '#000000', panggilan: '#FFFFFF', video: '#FFFFFF' };
+  const NC = { mesej: '#008069', game: '#FF8A3D', sosial: '#050505', server: '#F47FFF', dm: '#25F4EE', thread: '#000000', panggilan: '#FFFFFF', video: '#FFFFFF' };
+  const MC = { mesej: '#008069', game: '#7BEA9B', sosial: '#050505', server: '#5BE0FF', dm: '#FFFFFF', thread: '#000000', panggilan: '#FFFFFF', video: '#FFFFFF' };
   return {
     cls: 'simscr', title: 'Simulasi grooming',
     html: '<div class="simx" id="simx"><div class="body center"><p class="on-bg">Menyediakan senario…</p></div></div>',
@@ -925,13 +1055,22 @@ SCREENS.simulasi = () => {
         return { id: x.id, jenis: x.jenis, platform: x.platform || P.platform, app: x.app || P.app, who: x.who || P.who, sub: x.sub || P.sub, post: x.post || P.post, kenal: x.kenal || P.kenal || '',
           steps: st.map((y) => ({ tag: y.tag, msg: y.msg.map(f), opt: y.opt.map((o) => [f(o[0]), o[1], f(o[2] || '')]) })) };
       };
+      // Susunan platform tetap: video pendek → komuniti → media sosial → mesej → permainan → kiriman → panggilan → video.
+      // Setiap platform memainkan senarionya mengikut giliran sehingga semua selesai, kemudian dipilih secara rawak (masih ikut susunan platform).
+      const ORDER = ['dm', 'server', 'sosial', 'mesej', 'game', 'thread', 'panggilan', 'video'];
+      const platOf = (x) => x.platform || (D.sim.persona[x.p] || {}).platform;
       const pickScenario = () => {
-        const seen = store.get('simLepas', []);
-        const jenis = Math.random() < 0.5 ? 'kawan' : 'asing';
-        let pool = D.sim.senario.filter((x) => x.jenis === jenis && !seen.includes(x.id));
-        if (!pool.length) pool = D.sim.senario;
-        const x = rand(pool);
-        store.set('simLepas', seen.concat(x.id).slice(-60));
+        const g = store.get('simGilir', { i: 0, p: {} });
+        const plat = ORDER[g.i % ORDER.length]; g.i++;
+        const all = D.sim.senario.filter((x) => platOf(x) === plat);
+        const kw = all.filter((x) => x.jenis === 'kawan'), as = all.filter((x) => x.jenis !== 'kawan'), pool = [];
+        for (let k = 0; k < Math.max(kw.length, as.length); k++) { if (as[k]) pool.push(as[k]); if (kw[k]) pool.push(kw[k]); }
+        const n = g.p[plat] || 0; let x;
+        if (n < pool.length) { x = pool[n]; g.p[plat] = n + 1; } else {
+          const seen = store.get('simLepas', []), fresh = pool.filter((y) => !seen.includes(y.id));
+          x = rand(fresh.length ? fresh : pool); store.set('simLepas', seen.concat(x.id).slice(-60));
+        }
+        store.set('simGilir', g);
         return resolve(x);
       };
       const head = () => {
@@ -939,7 +1078,7 @@ SCREENS.simulasi = () => {
         if (p === 'panggilan') return '<div class="callhead"><img src="' + THEM_AV + '" alt="Pemanggil tidak dikenali"><b>' + esc(sc.who) + '</b><span>' + esc(sc.sub) + '</span><span class="tm" id="sxTimer">00:05</span></div>';
         if (p === 'video' || p === 'game') return '';
         return '<div class="ahead">' + ICO.back + '<img class="hav" src="' + THEM_AV + '" alt="">' +
-          '<div class="ht"><b>' + esc(p === 'thread' ? 'Kiriman' : sc.who) + '</b><span>' + esc(p === 'thread' ? 'Balasan kepada kiriman kamu' : sc.sub) + '</span></div>' +
+          '<div class="ht"><b>' + esc(p === 'thread' ? 'Kiriman' : sc.who) + '</b><span>' + esc(p === 'thread' ? 'Balasan kepada kiriman anda' : sc.sub) + '</span></div>' +
           '<div class="ic">' + ICO.video + ICO.phone + '</div></div>';
       };
       const scene = () => {
@@ -954,7 +1093,7 @@ SCREENS.simulasi = () => {
           '<div class="lb" aria-hidden="true"><div><span>Pemain</span><span>Mata</span></div><div><span>' + esc(sc.who) + '</span><span>12</span></div><div class="me"><span>' + esc(pr.nama) + '</span><span>9</span></div><div><span>LilyBunny_7</span><span>7</span></div><div><span>Aqil_Gamer</span><span>4</span></div></div>' +
           '<div class="gin" aria-hidden="true">Klik di sini untuk berbual</div>';
         if (p === 'video') return '<div class="vfeed" aria-hidden="true"></div><div class="vcenter"><img src="' + THEM_AV + '" alt="Pemanggil video tidak dikenali"><b>' + esc(sc.who) + '</b><span class="off">' + ICO.camOff + 'Kamera dimatikan · <span id="sxTimer">00:05</span></span></div>' +
-          '<div class="selfcam"><img src="' + ME_AV + '" alt="">Kamera kamu<br>tertutup</div>';
+          '<div class="selfcam"><img src="' + ME_AV + '" alt="">Kamera anda<br>tertutup</div>';
         return '';
       };
       const post = () => sc.platform !== 'thread' ? '' : '<div class="post"><img class="pa" src="' + ME_AV + '" alt=""><div style="flex:1;min-width:0"><div style="font-weight:700">' + esc(pr.nama) + ' <span style="font-weight:400;color:#999">@' + esc(pr.nama.toLowerCase().replace(/\s+/g, '.')) + ' · 1j</span></div><div style="margin-top:2px">' + esc(sc.post || '') + '</div><div class="art" aria-hidden="true"></div><div class="stats"><span>♡ 24</span><span>💬 <b id="sxRep">0</b></span><span>↻ 2</span></div></div></div>';
@@ -977,7 +1116,7 @@ SCREENS.simulasi = () => {
       const msgHtml = (t) => { const m = /^\[gambar:([\w-]+)\]$/.exec(t); return m ? '<img class="sximg" src="' + GB(m[1]) + '" alt="' + esc((D.sim.gambar[m[1]] || {}).nama || 'Gambar') + '">' : esc(t); };
       const row = (who, text) => {
         const p = sc.platform, me = who === 'me', sys = who === 'sys';
-        const name = me ? (p === 'game' ? pr.nama + ':' : 'Kamu') : (p === 'game' ? sc.who + ':' : call() ? (p === 'video' ? sc.who : 'Pemanggil') : sc.who);
+        const name = me ? (p === 'game' ? pr.nama + ':' : 'Anda') : (p === 'game' ? sc.who + ':' : call() ? (p === 'video' ? sc.who : 'Pemanggil') : sc.who);
         const ts = p === 'thread' ? ' ' + (me ? '@kamu' : sc.sub) + ' · ' + Math.max(1, 9 - clock) + 'm' : ' Hari ini pada ' + tm(clock);
         const d = document.createElement('div');
         d.className = 'srow ' + who;
@@ -1007,7 +1146,7 @@ SCREENS.simulasi = () => {
       const choose = () => {
         const st = sc.steps[step];
         const order = shuffle(st.opt.map((_, i) => i));
-        $('#sxReply', root).innerHTML = cbtns() + '<div class="lbl">' + (call() ? 'APA KAMU AKAN CAKAP?' : 'PILIH BALASAN KAMU') + '</div>' +
+        $('#sxReply', root).innerHTML = cbtns() + '<div class="lbl">' + (call() ? 'APA ANDA AKAN CAKAP?' : 'PILIH BALASAN ANDA') + '</div>' +
           order.map((i) => '<button class="sx-opt" data-act="sxPick" data-i="' + i + '">' + esc(st.opt[i][0]) + '</button>').join('') +
           (call() ? '' : '<button class="sx-pic" data-act="sxTray">' + ICO.cam + 'Hantar gambar</button><div class="sx-tray" id="sxTray" hidden>' +
             Object.keys(D.sim.gambar).map((k) => '<button data-act="sxSend" data-g="' + k + '" aria-label="Hantar ' + esc(D.sim.gambar[k].nama) + '"><img src="' + GB(k) + '" alt=""><span>' + esc(D.sim.gambar[k].nama.replace('Gambar ', '')) + '</span></button>').join('') + '</div>');
@@ -1029,14 +1168,14 @@ SCREENS.simulasi = () => {
       handlers.sxBlock = () => {
         if (blocked) return;
         blocked = true; clear();
-        typing(false); row('sys', 'Kamu telah menyekat ' + sc.who + '. Dia tidak boleh menghubungi kamu lagi.');
+        typing(false); row('sys', 'Anda telah menyekat ' + sc.who + '. Dia tidak boleh menghubungi anda lagi.');
         res = sc.steps.map(() => 'g'); step = sc.steps.length; updTop();
         $('#sxEnd', root).innerHTML = '';
         S.kemajuan.kiraan.sim++; addStars(3); save(); checkBadges();
         AU.sfx('menang'); AU.voice('gembira', 0.7);
         let n = 4;
         $('#sxReply', root).innerHTML = '<div class="sxfb good" role="status"><div class="top">' + babaImg('lompat', 96, 'Baba melompat gembira') +
-          '<div><h3>Kamu menang! +3 ⭐</h3><p>Menyekat ialah langkah paling pantas untuk kekal selamat. Jangan lupa beritahu orang dewasa juga.</p></div></div>' +
+          '<div><h3>Anda menang! +3 ⭐</h3><p>Menyekat ialah langkah paling pantas untuk kekal selamat. Jangan lupa beritahu orang dewasa juga.</p></div></div>' +
           '<button class="btn btn-y" data-act="sxAgain">Senario seterusnya (<span id="sxCd">' + n + '</span>)</button></div>';
         const tick = () => { n--; const c = $('#sxCd', root); if (!c) return; if (n <= 0) { start(); return; } c.textContent = n; later(tick, 1000); };
         later(tick, 1000);
@@ -1065,7 +1204,7 @@ SCREENS.simulasi = () => {
         AU.sfx(great ? 'menang' : 'notifikasi');
         fake('');
         $('#sxEnd', root).innerHTML = '<div class="scrim"></div><div class="sxfb end" role="dialog" aria-label="Keputusan simulasi"><div class="top">' + babaImg(great ? 'lompat' : 'berfikir', 96, 'Baba') +
-          '<div><h3>' + (great ? 'Hebat! ' : 'Cuba lagi! ') + g + ' / ' + n + '</h3><p>' + (great ? 'Kamu kenal taktik orang asing dan tahu cara menjaga diri.' : b === 0 ? 'Kamu tidak dalam bahaya, tetapi balasan neutral membiarkan perbualan berterusan. Lebih baik berhenti dan beritahu orang dewasa.' : 'Tak apa. Ingat: jangan berahsia, jangan kongsi maklumat, dan beritahu orang dewasa.') + '</p></div></div>' +
+          '<div><h3>' + (great ? 'Hebat! ' : 'Cuba lagi! ') + g + ' / ' + n + '</h3><p>' + (great ? 'Anda kenal taktik orang asing dan tahu cara menjaga diri.' : b === 0 ? 'Anda tidak dalam bahaya, tetapi balasan neutral membiarkan perbualan berterusan. Lebih baik berhenti dan beritahu orang dewasa.' : 'Tak apa. Ingat: jangan berahsia, jangan kongsi maklumat, dan beritahu orang dewasa.') + '</p></div></div>' +
           '<div class="cnt">' + g + ' selamat · ' + nn + ' neutral · ' + b + ' berisiko</div><div style="font-weight:700;font-size:13px">Tanda bahaya dalam perbualan ini:</div><ul>' + sc.steps.map((x) => '<li>' + esc(x.tag) + '</li>').join('') + '</ul>' +
           '<button class="btn btn-y" data-act="sxAgain">Cuba senario lain</button><button class="btn" data-act="sxDone">Selesai</button></div>';
       };
@@ -1073,7 +1212,7 @@ SCREENS.simulasi = () => {
         clear(); sc = pickScenario(); step = 0; res = []; clock = 0; blocked = false;
         build();
         if (sc.kenal) row('sys', sc.kenal);
-        row('sys', call() ? 'Panggilan latihan. Pemanggil ini tidak wujud. Baba ada bersama kamu.' : 'Ini latihan. Orang dalam sembang ini tidak wujud. Baba ada bersama kamu.');
+        row('sys', call() ? 'Panggilan latihan. Pemanggil ini tidak wujud. Baba ada bersama anda.' : 'Ini latihan. Orang dalam sembang ini tidak wujud. Baba ada bersama anda.');
         feed();
       };
       handlers.sxAgain = () => { if (!blocked) { S.kemajuan.kiraan.sim++; save(); } start(); };
@@ -1090,15 +1229,15 @@ SCREENS.simulasi = () => {
 
 SCREENS.menang = (p) => ({
   html: '<div class="body center" style="align-items:center;text-align:center">' + babaImg('lompat', 250, 'Baba melompat gembira') +
-    '<h1 class="on-bg" style="font-size:46px">Hebat!</h1><div class="card soft" style="width:100%"><div style="font:800 40px \'Baloo 2\'">' + p.skor + ' / ' + p.jumlah + '</div><div class="muted">+' + p.bintang + ' ⭐ bintang</div></div>' +
-    '<p class="on-bg" style="margin:0">Kamu tahu cara menjaga diri di internet!</p>' +
+    '<h1 class="on-bg" style="font-size:46px">Hebat!</h1>' + (p.nyawa != null ? nyawaHtml(p.nyawa, 3, 'menangHati').replace('class="nyawa"', 'class="nyawa besar"') : '') + '<div class="card soft" style="width:100%"><div style="font:800 40px \'Baloo 2\'">' + p.skor + ' / ' + p.jumlah + '</div><div class="muted">+' + p.bintang + ' ⭐ bintang</div></div>' +
+    '<p class="on-bg" style="margin:0">Anda tahu cara menjaga diri di internet!</p>' +
     '<div style="display:grid;gap:12px;width:100%"><button class="btn btn-y" data-go="' + p.dari + '">Main lagi</button><button class="btn" data-go="permainan">Kembali ke Permainan</button></div></div>',
   mount: () => { setTimeout(() => AU.voice('gembira'), 300); }
 });
 SCREENS.kalah = (p) => ({
   html: '<div class="body center" style="align-items:center;text-align:center">' + babaImg('menangis', 230, 'Baba menangis') +
-    '<h1 class="on-bg" style="font-size:42px">Cuba lagi!</h1><div class="card soft" style="width:100%"><div style="font:800 40px \'Baloo 2\'">' + p.skor + ' / ' + p.jumlah + '</div><div class="muted">+' + p.bintang + ' ⭐ bintang</div></div>' +
-    '<p class="on-bg" style="margin:0">Tak apa! Setiap kali mencuba, kamu belajar sesuatu yang baharu.</p>' +
+    '<h1 class="on-bg" style="font-size:42px">' + (p.nyawa === 0 ? 'Nyawa habis!' : 'Cuba lagi!') + '</h1>' + (p.dari === 'babacard' ? '<div class="nyawa besar kalah-hati">' + nyawaHtml(p.nyawa != null ? p.nyawa : 0, 3, 'kalahHati').replace(/^<div class="nyawa"[^>]*>/, '').replace(/<\/div>$/, '') + '</div>' : '') + '<div class="card soft" style="width:100%"><div style="font:800 40px \'Baloo 2\'">' + p.skor + ' / ' + p.jumlah + '</div><div class="muted">+' + p.bintang + ' ⭐ bintang</div></div>' +
+    '<p class="on-bg" style="margin:0">Tak apa! Setiap kali mencuba, anda belajar sesuatu yang baharu.</p>' +
     '<div style="display:grid;gap:12px;width:100%"><button class="btn btn-y" data-go="' + p.dari + '">Cuba lagi</button><button class="btn" data-go="pendidikan">Belajar dahulu</button></div></div>',
   mount: () => { setTimeout(() => AU.voice('sedih'), 300); }
 });
@@ -1111,15 +1250,15 @@ SCREENS.analisis = () => {
   let i = -1, dlg = null;
   ANS = Q.map(() => []);
   return {
-    html: topBar('Analisis Baba', 'Detektif Baba akan bantu kamu') +
+    html: topBar('Analisis Baba', 'Detektif Baba akan bantu anda') +
       '<div class="body" id="anBody"></div>',
     mount: (el) => {
       const body = $('#anBody', el);
       const intro = () => {
         body.innerHTML = '<div style="display:flex;justify-content:center">' + babaImg('detektif-bercakap', 220, 'Baba detektif') + '</div><div class="rpg" id="anRpg"></div>' +
-          '<div class="card soft small"><b>Sebelum mula:</b><ul class="list" style="margin-top:6px"><li>Ada 10 soalan dalam 5 fasa (lebih kurang 3 minit).</li><li>Jawab dengan jujur. Tiada jawapan yang salah.</li><li>Jawapan kamu tidak disimpan dan tidak dihantar ke mana-mana.</li><li>Ini alat pembelajaran, bukan penilaian profesional.</li></ul></div>' +
+          '<div class="card soft small"><b>Sebelum mula:</b><ul class="list" style="margin-top:6px"><li>Ada 10 soalan dalam 5 fasa (lebih kurang 3 minit).</li><li>Jawab dengan jujur. Tiada jawapan yang salah.</li><li>Jawapan anda tidak disimpan dan tidak dihantar ke mana-mana.</li><li>Ini alat pembelajaran, bukan penilaian profesional.</li></ul></div>' +
           '<button class="btn btn-y" data-act="start">Mula siasatan</button>';
-        dlg = rpg($('#anRpg', body), ['Detektif Baba melapor diri!', 'Baba akan tanya beberapa soalan tentang dunia dalam talian kamu, kemudian beri nasihat yang sesuai.'], { mood: 'berfikir' });
+        dlg = rpg($('#anRpg', body), ['Detektif Baba melapor diri!', 'Baba akan tanya beberapa soalan tentang dunia dalam talian anda, kemudian beri nasihat yang sesuai.'], { mood: 'berfikir' });
       };
       const show = () => {
         const q = Q[i], multi = q.jenis === 'banyak';
@@ -1186,16 +1325,16 @@ SCREENS.hasil = () => {
       '<div style="font-size:12px;font-weight:700;letter-spacing:.14em;position:relative">TAHAP ' + esc(k.tahap.toUpperCase()) + '</div><h2 style="position:relative">' + esc(k.label) + '</h2><p style="margin:6px 0 0;position:relative">' + esc(k.ringkasan) + '</p></div>' +
       '<div style="display:flex;align-items:flex-end;gap:10px">' + babaImg(anim, 140, k.reaksi) + '<div class="rpg" id="hRpg" style="flex:1"></div></div>' +
       '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Nasihat Baba</h3><ol class="list">' + k.nasihat.map((n) => '<li>' + esc(n) + '</li>').join('') + '</ol></div>' +
-      (r.nasihat.length ? '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Nasihat khas untuk kamu</h3><ul class="list">' + r.nasihat.map((n) => '<li>' + esc(n) + '</li>').join('') + '</ul></div>' : '') +
-      (r.appTips.length ? '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Tip untuk aplikasi kamu</h3><ul class="list">' + r.appTips.map((n) => '<li>' + esc(n) + '</li>').join('') + '</ul></div>' : '') +
-      (igs.length ? '<div class="on-bg" style="font-weight:700">Infografik untuk kamu</div>' + igs.map((x) => { const c = CAT[x.kategori] || ['bintang', '#6FA8FF', '#2257E0']; return '<div class="card ig" style="--a:' + c[1] + ';--b:' + c[2] + '"><div class="head"><span class="dots"></span><img src="' + A.ikon(c[0]) + '" alt=""><div><small>' + esc(x.kategori) + '</small><h3>' + esc(x.tajuk) + '</h3></div></div><div class="bodyi">' + esc(x.fakta) + '<b>' + esc(x.nasihat) + '</b></div></div>'; }).join('') : '') +
+      (r.nasihat.length ? '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Nasihat khas untuk anda</h3><ul class="list">' + r.nasihat.map((n) => '<li>' + esc(n) + '</li>').join('') + '</ul></div>' : '') +
+      (r.appTips.length ? '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Tip untuk aplikasi anda</h3><ul class="list">' + r.appTips.map((n) => '<li>' + esc(n) + '</li>').join('') + '</ul></div>' : '') +
+      (igs.length ? '<div class="on-bg" style="font-weight:700">Infografik untuk anda</div>' + igs.map((x) => { const c = CAT[x.kategori] || ['bintang', '#6FA8FF', '#2257E0']; return '<div class="card ig" style="--a:' + c[1] + ';--b:' + c[2] + '"><div class="head"><span class="dots"></span><img src="' + A.ikon(c[0]) + '" alt=""><div><small>' + esc(x.kategori) + '</small><h3>' + esc(x.tajuk) + '</h3></div></div><div class="bodyi">' + esc(x.fakta) + '<b>' + esc(x.nasihat) + '</b></div></div>'; }).join('') : '') +
       acts.map((a) => act[a] ? '<button class="btn ' + act[a][2] + '" data-go="' + act[a][0] + '">' + act[a][1] + '</button>' : '').join('') +
       '<div class="row"><button class="btn" data-go="analisis">Ulang analisis</button><button class="btn" data-go="utama">Utama</button></div>' +
-      '<p class="small on-bg" style="margin:0;opacity:.85">Analisis ini alat pembelajaran dan saringan awal, bukan penilaian profesional. Jawapan kamu tidak disimpan.</p></div>',
+      '<p class="small on-bg" style="margin:0;opacity:.85">Analisis ini alat pembelajaran dan saringan awal, bukan penilaian profesional. Jawapan anda tidak disimpan.</p></div>',
     mount: (el) => {
       const d = rpg($('#hRpg', el), k.dialog, { mood: r.lv >= 2 ? 'sedih' : 'gembira' });
       AU.voice(r.lv === 0 ? 'gembira' : r.lv === 3 ? 'amaran' : 'terkejut');
-      if (r.lv === 3) setTimeout(() => showDanger({ tajuk: 'Kamu berhak mendapat bantuan sekarang.', teks: 'Ini bukan salah kamu. Tekan butang di bawah untuk melihat siapa yang boleh membantu.' }), 2500);
+      if (r.lv === 3) setTimeout(() => showDanger({ tajuk: 'Anda berhak mendapat bantuan sekarang.', teks: 'Ini bukan salah anda. Tekan butang di bawah untuk melihat siapa yang boleh membantu.' }), 2500);
       return () => d.stop();
     }
   };
@@ -1205,16 +1344,16 @@ SCREENS.hasil = () => {
 SCREENS.bantuan = () => {
   const line = (href, bg, ic, t, n, d) => '<a class="card line-row" href="' + href + '" target="_blank" rel="noopener"><span class="ico" style="background:' + bg + '">' + ic + '</span><span style="flex:1"><b style="display:block">' + t + '</b><span class="small muted">' + d + '</span></span><span class="num">' + n + '</span></a>';
   return {
-    html: topBar('Saya Perlukan Bantuan', 'Kamu tidak keseorangan') +
+    html: topBar('Saya Perlukan Bantuan', 'Anda tidak keseorangan') +
       '<div class="body"><div style="display:flex;align-items:flex-end;gap:10px">' + babaImg('polis-bercakap', 160, 'Baba berpakaian polis') + '<div class="rpg" id="hpRpg" style="flex:1"></div></div>' +
-      line('tel:999', 'linear-gradient(180deg,#FF5A4E,#C0221A)', I.phone, 'Kecemasan', '999', 'Jika kamu dalam bahaya sekarang') +
+      line('tel:999', 'linear-gradient(180deg,#FF5A4E,#C0221A)', I.phone, 'Kecemasan', '999', 'Jika anda dalam bahaya sekarang') +
       line('tel:15999', 'linear-gradient(180deg,#5BE09A,#13924A)', I.phone, 'Talian Kasih', '15999', 'Bantuan untuk kanak-kanak dan keluarga') +
       line('https://wa.me/60192615999', 'linear-gradient(180deg,#5BE09A,#0B8F46)', I.wa, 'WhatsApp Talian Kasih', '019-261 5999', 'Jika susah untuk bercakap') +
-      '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">3 langkah penting</h3><ol class="list"><li><b>Simpan</b> bukti: ambil tangkap layar mesej itu.</li><li><b>Sekat</b> orang itu dan jangan balas.</li><li><b>Cerita</b> kepada orang dewasa yang kamu percayai.</li></ol></div>' +
-      '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Siapa boleh membantu?</h3><ul class="list"><li>Ibu bapa atau penjaga</li><li>Guru atau kaunselor sekolah</li><li>Saudara dewasa yang kamu percayai</li><li>Polis (999) jika kamu dalam bahaya</li></ul>' +
+      '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">3 langkah penting</h3><ol class="list"><li><b>Simpan</b> bukti: ambil tangkap layar mesej itu.</li><li><b>Sekat</b> orang itu dan jangan balas.</li><li><b>Cerita</b> kepada orang dewasa yang anda percayai.</li></ol></div>' +
+      '<div class="card soft"><h3 style="font-size:18px;margin-bottom:8px">Siapa boleh membantu?</h3><ul class="list"><li>Ibu bapa atau penjaga</li><li>Guru atau kaunselor sekolah</li><li>Saudara dewasa yang anda percayai</li><li>Polis (999) jika anda dalam bahaya</li></ul>' +
       '<p class="small muted" style="margin:10px 0 0">Tak tahu nak mula? Cuba katakan: <b>"Ada orang tidak dikenali dalam talian buat saya rasa tak selamat. Boleh tolong saya?"</b></p></div>' +
       '<button class="btn btn-p" data-go="analisis">Cuba Analisis Baba</button></div>',
-    mount: (el) => { const d = rpg($('#hpRpg', el), ['Baba ada di sini untuk kamu.', 'Kamu tidak salah, dan kamu sangat berani kerana mahu meminta bantuan.'], { mood: 'sedih' }); return () => d.stop(); }
+    mount: (el) => { const d = rpg($('#hpRpg', el), ['Baba ada di sini untuk anda.', 'Anda tidak salah, dan anda sangat berani kerana mahu meminta bantuan.'], { mood: 'sedih' }); return () => d.stop(); }
   };
 };
 
@@ -1231,27 +1370,68 @@ SCREENS.ganjaran = () => {
       '<div class="card soft" style="display:flex;align-items:center;gap:14px"><img src="' + A.ikon('api-hari-berturut') + '" alt="" style="width:52px"><div><b style="font-size:16px">' + k.hari.berturut + ' hari berturut-turut</b><div class="small muted">Buka Baba Chat setiap hari untuk kekalkan api!</div></div></div>' +
       '<div class="on-bg" style="font-weight:700">Lencana (' + k.lencana.length + ' / ' + BADGES.length + ')</div>' +
       '<div class="grid3">' + BADGES.map((b) => { const got = k.lencana.includes(b.id); return '<div class="card soft medal' + (got ? '' : ' lock') + '"><img src="' + A.ikon(b.ikon) + '" alt=""><div>' + esc(b.nama) + '</div>' + (got ? '' : '<div class="small muted">Terkunci</div>') + '</div>'; }).join('') + '</div>' +
-      '<button class="btn btn-p" data-go="almari">Lihat topi di Almari Baba</button></div>' + navBar('ganjaran')
+      '<button class="btn btn-p" data-go="almari">Lihat pakaian di Almari Baba</button></div>' + navBar('ganjaran')
   };
 };
 
 /* ---------- Almari Baba ---------- */
-SCREENS.almari = () => {
+SCREENS.almari = (p = {}) => {
   const k = S.kemajuan;
+  const TABS = [['topi', 'Topi', HATS], ['baju', 'Baju', BAJU], ['cermin', 'Cermin mata', CERMIN], ['aksesori', 'Aksesori', AKSESORI]];
+  let tab = p.tab || 'topi';
   const prev = () => (k.topi === 'tiada' ? A.baba('angguk') : A.topi(k.topi));
   const prevSet = () => (k.topi === 'tiada' ? 'none' : TOPI_SET[k.topi]);
+  const ikon = (t, id) => (t === 'topi' ? A.topiIkon(id) : 'assets/baba/pakaian/ikon-' + t + '-' + id + '.png');
+  const grid = () => {
+    const [t, , list] = TABS.find((x) => x[0] === tab);
+    return list.map((h) => { const open = DEV || k.bintang >= h.min, on = (k[t] || 'tiada') === h.id; return '<button class="card hat' + (on ? ' on' : '') + (open ? '' : ' lock') + '" data-act="wear" data-t="' + t + '" data-id="' + h.id + '" aria-pressed="' + on + '"' + (open ? '' : ' aria-disabled="true"') + '><img src="' + ikon(t, h.id) + '" alt="" loading="lazy"><div>' + esc(h.nama) + '</div>' + (open ? '' : '<div class="small">🔒 ' + h.min + ' ⭐</div>') + '</button>'; }).join('');
+  };
+  const tabs = () => TABS.map(([t, n]) => '<button class="chip' + (t === tab ? ' on' : '') + '" data-act="tab" data-t="' + t + '" role="tab" aria-selected="' + (t === tab) + '">' + n + '</button>').join('');
+  const slider = () => {
+    let h = '';
+    const bw = BAJUWARNA[k.baju];
+    if (bw) {
+      const nama = (BAJU.find((x) => x.id === k.baju) || {}).nama, cur = bajuOpts(k).warna;
+      h += '<div class="card soft warna-jubah"><label for="bajuHue"><b>Warna ' + esc(nama) + '</b><span class="sw" id="bajuSw" style="background:' + esc(cur) + '"></span></label>' +
+        '<input type="range" id="bajuHue" min="0" max="359" step="1" value="' + hueOf(cur) + '" aria-label="Warna ' + esc(nama) + '">' +
+        (k.baju === 'jersi' ? '<div class="chips" role="radiogroup" aria-label="Corak jersi">' + JCORAK.map(([id, n]) => '<button class="chip' + (k.jersiCorak === id ? ' on' : '') + '" data-act="corak" data-c="' + id + '" role="radio" aria-checked="' + (k.jersiCorak === id) + '">' + n + '</button>').join('') + '</div>' : '') + '</div>';
+    }
+    if (k.aksesori === 'jubah') h += '<div class="card soft warna-jubah"><label for="jubahHue"><b>Warna jubah</b><span class="sw" id="jubahSw" style="background:' + esc(k.jubahWarna) + '"></span></label>' +
+      '<input type="range" id="jubahHue" min="0" max="359" step="1" value="' + hueOf(k.jubahWarna) + '" aria-label="Warna jubah"><div class="small muted">Leret Baba di Sembang untuk lihat jubah berkibar!</div></div>';
+    return h;
+  };
+  const paint = () => { $('#alTabs').innerHTML = tabs(); $('#alGrid').innerHTML = grid(); $('#alSlider').innerHTML = slider(); bindSlider(); };
+  const bindSlider = () => {
+    const r = $('#jubahHue');
+    if (r) {
+      r.addEventListener('input', () => { k.jubahWarna = hsl2hex(+r.value, 0.72, 0.48); $('#jubahSw').style.background = k.jubahWarna; const b = b3Of($('#hatBaba')); if (b) b.capeColor(k.jubahWarna); });
+      r.addEventListener('change', () => save());
+    }
+    const q = $('#bajuHue'), bw = BAJUWARNA[k.baju];
+    if (q && bw) {
+      q.addEventListener('input', () => { k.bajuWarna = Object.assign({}, k.bajuWarna, { [k.baju]: hsl2hex(+q.value, bw.s, bw.l) }); $('#bajuSw').style.background = k.bajuWarna[k.baju]; const b = b3Of($('#hatBaba')); if (b) b.restyle('baju', bajuOpts(k)); });
+      q.addEventListener('change', () => save());
+    }
+  };
   return {
-    html: topBar('Almari Baba', 'Pilih topi untuk Baba') +
-      '<div class="body"><div class="card soft" style="display:flex;justify-content:center;padding:18px"><img class="baba" id="hatBaba" data-h="185" src="' + prev() + '" alt="Baba" style="height:' + babaH(prevSet(), 185) + 'px"></div>' +
-      '<div class="small on-bg">Topi baharu dibuka apabila kamu mengumpul bintang. Kamu ada ⭐ ' + k.bintang + '.</div>' +
-      '<div class="grid3">' + HATS.map((h) => { const open = k.bintang >= h.min; return '<button class="card hat' + (k.topi === h.id ? ' on' : '') + (open ? '' : ' lock') + '" data-act="hat" data-id="' + h.id + '" aria-pressed="' + (k.topi === h.id) + '"' + (open ? '' : ' aria-disabled="true"') + '><img src="' + A.topiIkon(h.id) + '" alt=""><div>' + esc(h.nama) + '</div>' + (open ? '' : '<div class="small">🔒 ' + h.min + ' ⭐</div>') + '</button>'; }).join('') + '</div></div>' + navBar('almari'),
+    html: topBar('Almari Baba', 'Topi, baju, cermin mata dan aksesori') +
+      '<div class="body"><div class="card soft almari-prev" style="display:flex;justify-content:center;padding:18px"><img class="baba" id="hatBaba" data-h="185" src="' + prev() + '" alt="Baba" style="height:' + babaH(prevSet(), 185) + 'px"></div>' +
+      '<div id="alSlider"></div>' +
+      '<div class="chips almari-tabs" role="tablist" id="alTabs">' + tabs() + '</div>' +
+      '<div class="small on-bg">' + (DEV ? '🛠️ Versi pembangun: semua pakaian dibuka.' : 'Pakaian baharu dibuka apabila anda mengumpul bintang. Anda ada ⭐ ' + k.bintang + '.') + '</div>' +
+      '<div class="grid3" id="alGrid">' + grid() + '</div></div>' + navBar('almari'),
+    mount: () => { $('#alSlider').innerHTML = slider(); bindSlider(); },
     on: {
-      hat: (t) => {
-        const h = HATS.find((x) => x.id === t.dataset.id);
-        if (k.bintang < h.min) { toast('Kumpul ' + (h.min - k.bintang) + ' bintang lagi untuk ' + h.nama + '!'); AU.voice('sedih', 0.5); return; }
-        k.topi = h.id; save();
-        $$('.hat').forEach((b) => { const on = b === t; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
-        setBaba($('#hatBaba'), null, prev(), prevSet()); AU.voice('gembira');
+      tab: (t) => { tab = t.dataset.t; paint(); },
+      corak: (t) => { k.jersiCorak = t.dataset.c; save(); $('#alSlider').innerHTML = slider(); bindSlider(); const b = b3Of($('#hatBaba')); if (b) b.restyle('baju', bajuOpts(k)); },
+      wear: (t) => {
+        const kind = t.dataset.t, list = TABS.find((x) => x[0] === kind)[2], h = list.find((x) => x.id === t.dataset.id);
+        if (!DEV && k.bintang < h.min) { toast('Kumpul ' + (h.min - k.bintang) + ' bintang lagi untuk ' + h.nama + '!'); AU.voice('sedih', 0.5); return; }
+        k[kind] = h.id; save(); paint();
+        const el = $('#hatBaba');
+        if (b3Of(el)) { el.refresh(); el.style.height = babaH(prevSet(), 185) + 'px'; el.src = A.baba(kind === 'topi' ? 'angguk' : 'lambai'); }
+        else setBaba(el, null, prev(), prevSet());
+        AU.voice('gembira');
       }
     }
   };

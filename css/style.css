@@ -442,17 +442,21 @@ body.dk .chat-stage .gshadow { background: radial-gradient(closest-side, rgba(0,
 .sk-server .sx-opt { background: #383A40; border-radius: 8px; color: #DBDEE1; }
 .sk-server .fake { background: #383A40; border-radius: 8px; color: #80848E; }
 /* 5 dm */
-.sk-dm { background: #000000; }
-.sk-dm .ahead { background: rgba(0, 0, 0, 0.9); color: #E7E9EA; border-bottom: 1px solid #2F3336; }
-.sk-dm .achat { background: #000000; }
-.sk-dm .bub { background: #2F3336; color: #E7E9EA; border-radius: 22px 22px 22px 4px; }
-.sk-dm .srow.me .bub { background: #1D9BF0; color: #FFFFFF; border-radius: 22px 22px 4px 22px; }
-.sk-dm .meta { color: #71767B; opacity: 1; }
-.sk-dm .srow.sys .bub { background: none; color: #71767B; }
-.sk-dm .areply { background: #000000; border-top: 1px solid #2F3336; color: #E7E9EA; }
-.sk-dm .sx-opt { background: #16181C; border: 1px solid #2F3336; border-radius: 16px; color: #E7E9EA; }
-.sk-dm .fake { background: #202327; color: #71767B; }
-.sk-dm .lbl { color: #1D9BF0; }
+/* gaya aplikasi video pendek (mesej peribadi) */
+.sk-dm { background: #121212; }
+.sk-dm .ahead { background: #121212; color: #FFFFFF; border-bottom: 1px solid #2A2A2A; }
+.sk-dm .ahead .hav { box-shadow: 0 0 0 2px #121212, 0 0 0 4px #FE2C55; }
+.sk-dm .ahead .ic { color: #FFFFFF; }
+.sk-dm .achat { background: #121212; }
+.sk-dm .bub { background: #2B2B2B; color: #F1F1F2; border-radius: 18px 18px 18px 6px; }
+.sk-dm .srow.me .bub { background: #FE2C55; color: #FFFFFF; border-radius: 18px 18px 6px 18px; }
+.sk-dm .meta { color: #8A8B91; opacity: 1; }
+.sk-dm .srow.sys .bub { background: none; color: #8A8B91; }
+.sk-dm .areply { background: #121212; border-top: 1px solid #2A2A2A; color: #F1F1F2; }
+.sk-dm .sx-opt { background: #1E1E1E; border: 1px solid #333; border-radius: 14px; color: #F1F1F2; }
+.sk-dm .sx-opt:hover, .sk-dm .sx-opt:focus-visible { border-color: #25F4EE; }
+.sk-dm .fake { background: #242424; color: #8A8B91; }
+.sk-dm .lbl { color: #25F4EE; }
 /* 6 kiriman & balasan */
 .sk-thread { background: #FFFFFF; }
 .sk-thread .ahead { background: #FFFFFF; color: #000000; border-bottom: 1px solid #E5E5E5; }
@@ -530,3 +534,82 @@ body.dk .chat-stage .gshadow { background: radial-gradient(closest-side, rgba(0,
 .chat-stage .bb-wrap.jumping .gshadow { animation: jshadow 1s ease-in-out; }
 @keyframes jshadow { 0% { transform: translateX(-50%) scale(1); opacity: 1; } 15% { transform: translateX(-50%) scale(1.08); } 45% { transform: translateX(-50%) scale(0.55); opacity: 0.45; } 75% { transform: translateX(-50%) scale(1.05); opacity: 1; } 100% { transform: translateX(-50%) scale(1); } }
 body.dk .chat-stage .gshadow { background: radial-gradient(closest-side, rgba(0, 0, 25, 0.6), rgba(0, 0, 25, 0)); }
+
+/* ---------- Nyawa (hati) BabaCard ---------- */
+.nyawa { display: flex; gap: 3px; align-items: center; flex-shrink: 0; }
+.nyawa .hati { display: inline-flex; transition: transform .3s, opacity .3s; }
+.nyawa .hati svg { width: 27px; height: 27px; overflow: visible; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .25)); }
+.nyawa .hf { fill: #FF4D6D; stroke: #8E0D2A; stroke-width: 1.6; stroke-linejoin: round; transition: fill .3s; }
+.nyawa .hc { fill: none; stroke: transparent; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nyawa .hati.hilang { opacity: .55; transform: scale(.86); }
+.nyawa .hati.hilang .hf { fill: #A3A8B6; stroke: #5B6070; }
+.nyawa .hati.hilang .hc { stroke: #353946; }
+.nyawa .hati.pecah { animation: hatiPecah .95s ease-out forwards; }
+.nyawa .hati.pecah .hf { animation: hatiKelabu .95s forwards; }
+.nyawa .hati.pecah .hc { animation: hatiRetak .95s forwards; }
+.nyawa.gegar { animation: gegar .5s ease-in-out; }
+.nyawa.besar { justify-content: center; gap: 8px; }
+.nyawa.besar .hati svg { width: 46px; height: 46px; }
+.kalah-hati .hati.hilang { animation: gegarHati .5s ease-in-out 4 .35s; }
+@keyframes hatiPecah {
+  0% { transform: scale(1); }
+  12% { transform: scale(1.35) rotate(-12deg) translateX(-3px); }
+  24% { transform: scale(1.35) rotate(12deg) translateX(3px); }
+  36% { transform: scale(1.3) rotate(-10deg) translateX(-3px); }
+  48% { transform: scale(1.25) rotate(8deg) translateX(2px); }
+  60% { transform: scale(1.15) rotate(-4deg); }
+  100% { transform: scale(.86) translateY(2px); opacity: .55; }
+}
+@keyframes hatiKelabu { 0%, 45% { fill: #FF4D6D; stroke: #8E0D2A; } 100% { fill: #A3A8B6; stroke: #5B6070; } }
+@keyframes hatiRetak { 0%, 40% { stroke: transparent; } 55%, 100% { stroke: #353946; } }
+@keyframes gegar { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-5px); } 40% { transform: translateX(5px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(3px); } }
+@keyframes gegarHati { 0%, 100% { transform: scale(.86) rotate(0); } 25% { transform: scale(.9) rotate(-10deg) translateX(-3px); } 75% { transform: scale(.9) rotate(10deg) translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .nyawa .hati.pecah, .nyawa.gegar, .kalah-hati .hati.hilang { animation-duration: .01s; animation-iteration-count: 1; } }
+
+/* ---------- Almari: tab ---------- */
+.almari-tabs { justify-content: center; }
+.almari-tabs .chip { min-width: 92px; justify-content: center; }
+
+/* ---------- Infografik bergambar ---------- */
+.igs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; position: relative; }
+.igs .st { display: grid; grid-template-columns: 60px 1fr; gap: 12px; align-items: center; position: relative; }
+.igs .st + .st::before { content: ''; position: absolute; left: 29px; top: -12px; height: 12px; border-left: 3px dotted var(--line); }
+.igs .pic { position: relative; width: 60px; height: 60px; border-radius: 18px 10px 18px 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--a, #6FA8FF) 16%, #FFFFFF); border: 2px solid color-mix(in srgb, var(--a, #6FA8FF) 45%, #FFFFFF); }
+.igs .pic img { width: 46px; height: 46px; }
+.igs .bd { position: absolute; right: -6px; bottom: -6px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 900 12px/1 'Lexend', sans-serif; color: #FFFFFF; border: 2px solid #FFFFFF; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2); }
+.igs .buat .bd { background: #13924A; }
+.igs .jangan .bd { background: #D62A3A; }
+.igs .tx { display: grid; gap: 2px; font-size: 13.5px; line-height: 1.4; }
+.igs .tag { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: var(--muted); }
+.igs .buat .tag { color: #13924A; }
+.igs .jangan .tag { color: #C0221A; }
+body.dk .igs .pic { background: rgba(255, 255, 255, 0.92); }
+body.dk .igs .buat .tag { color: #6EF0A0; }
+body.dk .igs .jangan .tag { color: #FF8A8A; }
+.warna-jubah { display: grid; gap: 8px; margin-bottom: 10px; }
+.warna-jubah label { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.warna-jubah .sw { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #FFFFFF; box-shadow: 0 0 0 2px var(--line); }
+.warna-jubah input[type=range] { width: 100%; height: 22px; -webkit-appearance: none; appearance: none; border-radius: 12px; background: linear-gradient(90deg, #E03A3A, #E0A23A, #C9E03A, #3AE05A, #3AE0C9, #3A8FE0, #5A3AE0, #C93AE0, #E03A8F, #E03A3A); outline: none; }
+.warna-jubah input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 30px; border-radius: 50%; background: #FFFFFF; border: 3px solid #2E2238; box-shadow: 0 2px 0 rgba(0, 0, 0, .25); }
+.warna-jubah input[type=range]::-moz-range-thumb { width: 26px; height: 26px; border-radius: 50%; background: #FFFFFF; border: 3px solid #2E2238; }
+canvas.baba { display: block; }
+
+/* ---------- Almari: pentas untuk Baba ---------- */
+.almari-prev { position: relative; overflow: hidden; min-height: 250px; align-items: flex-end; padding: 18px 18px 26px !important;
+  background:
+    radial-gradient(60% 55% at 50% 8%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 70%),
+    radial-gradient(2px 2px at 18% 22%, #FFFFFF 98%, transparent), radial-gradient(2px 2px at 82% 30%, #FFFFFF 98%, transparent),
+    radial-gradient(1.5px 1.5px at 30% 60%, #FFFFFF 98%, transparent), radial-gradient(1.5px 1.5px at 72% 55%, #FFFFFF 98%, transparent),
+    linear-gradient(180deg, #F6F0FF 0%, #E4D8FB 60%, #CDBBF3 100%); }
+.almari-prev::before { content: ''; position: absolute; left: 50%; top: -20%; width: 70%; height: 120%; transform: translateX(-50%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0)); clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%); pointer-events: none; }
+.almari-prev::after { content: ''; position: absolute; left: 50%; bottom: 12px; width: 58%; height: 34px; transform: translateX(-50%); border-radius: 50%;
+  background: radial-gradient(closest-side, #FFFFFF 0%, #EFE7FF 55%, #C6B2F2 100%); box-shadow: 0 6px 0 #9F88E0, 0 14px 22px rgba(60, 30, 120, 0.28); }
+.almari-prev > * { position: relative; z-index: 1; margin-bottom: 4px; }
+body.dk .almari-prev { background:
+    radial-gradient(60% 55% at 50% 8%, rgba(150, 130, 255, 0.35) 0%, rgba(150, 130, 255, 0) 70%),
+    radial-gradient(2px 2px at 18% 22%, #FFFFFF 98%, transparent), radial-gradient(2px 2px at 82% 30%, #FFFFFF 98%, transparent),
+    radial-gradient(1.5px 1.5px at 30% 60%, #FFFFFF 98%, transparent), radial-gradient(1.5px 1.5px at 72% 55%, #FFFFFF 98%, transparent),
+    linear-gradient(180deg, #2A2570 0%, #221E5C 60%, #1A1748 100%); }
+body.dk .almari-prev::before { background: linear-gradient(180deg, rgba(170, 150, 255, 0.28), rgba(170, 150, 255, 0)); }
+body.dk .almari-prev::after { background: radial-gradient(closest-side, #5D52B8 0%, #3F378F 60%, #2A2468 100%); box-shadow: 0 6px 0 #1C184C, 0 14px 22px rgba(0, 0, 0, 0.4); }

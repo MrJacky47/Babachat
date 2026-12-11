@@ -1,10 +1,10 @@
 {
  "fasa": {
-  "1": "Dunia dalam talian kamu",
+  "1": "Dunia dalam talian anda",
   "2": "Kawan dalam talian",
-  "3": "Pengalaman kamu",
-  "4": "Apa yang kamu buat",
-  "5": "Perasaan kamu"
+  "3": "Pengalaman anda",
+  "4": "Apa yang anda buat",
+  "5": "Perasaan anda"
  },
  "peraturan": [
   "Jumlahkan skor semua jawapan (soalan 1 tidak diberi skor; ia digunakan untuk tip aplikasi).",
@@ -19,34 +19,34 @@
   {
    "id": "AB01",
    "fasa": 1,
-   "nama_fasa": "Dunia dalam talian kamu",
+   "nama_fasa": "Dunia dalam talian anda",
    "jenis": "banyak",
-   "soalan": "Aplikasi atau permainan apa yang kamu guna?",
-   "dialog_baba": "Detektif Baba nak tahu dunia dalam talian kamu! Pilih semua yang kamu guna.",
+   "soalan": "Aplikasi atau permainan apa yang anda guna?",
+   "dialog_baba": "Detektif Baba nak tahu dunia dalam talian anda! Pilih semua yang anda guna.",
    "pilihan": [
     {
      "teks": "Roblox",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "Roblox ada tetapan privasi untuk mengehadkan siapa boleh sembang dengan kamu. Minta ibu bapa tetapkan kepada kawan sahaja."
+     "nasihat": "Roblox ada tetapan privasi untuk mengehadkan siapa boleh sembang dengan anda. Minta ibu bapa tetapkan kepada kawan sahaja."
     },
     {
      "teks": "Minecraft",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "Main di pelayan permainan bersama kawan yang kamu kenal. Berhati-hati dengan pelayan permainan awam yang ramai orang yang tidak kamu kenal."
+     "nasihat": "Main di pelayan permainan bersama kawan yang anda kenal. Berhati-hati dengan pelayan permainan awam yang ramai orang yang tidak anda kenal."
     },
     {
      "teks": "Free Fire / Mobile Legends",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "Gunakan sembang teks dengan orang yang tidak kamu kenal, jangan buka mikrofon, dan jangan tukar akaun atau beri kata laluan."
+     "nasihat": "Gunakan sembang teks dengan orang yang tidak anda kenal, jangan buka mikrofon, dan jangan tukar akaun atau beri kata laluan."
     },
     {
      "teks": "TikTok",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "TikTok untuk umur 13 tahun ke atas. Jika digunakan, tetapkan akaun peribadi dan matikan mesej daripada orang yang tidak kamu kenal."
+     "nasihat": "TikTok untuk umur 13 tahun ke atas. Jika digunakan, tetapkan akaun peribadi dan matikan mesej daripada orang yang tidak anda kenal."
     },
     {
      "teks": "YouTube",
@@ -58,7 +58,7 @@
      "teks": "WhatsApp",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "Simpan dan balas nombor yang kamu kenal sahaja. Keluar daripada group yang dimasukkan oleh orang yang tidak kamu kenal."
+     "nasihat": "Simpan dan balas nombor yang anda kenal sahaja. Keluar daripada group yang dimasukkan oleh orang yang tidak anda kenal."
     },
     {
      "teks": "Instagram",
@@ -70,7 +70,7 @@
      "teks": "Discord",
      "skor": 0,
      "kritikal": false,
-     "nasihat": "Discord untuk umur 13 tahun ke atas. Jangan sertai pelayan permainan yang dijemput oleh orang yang tidak kamu kenal."
+     "nasihat": "Discord untuk umur 13 tahun ke atas. Jangan sertai pelayan permainan yang dijemput oleh orang yang tidak anda kenal."
     },
     {
      "teks": "Lain-lain",
@@ -84,10 +84,10 @@
   {
    "id": "AB02",
    "fasa": 1,
-   "nama_fasa": "Dunia dalam talian kamu",
+   "nama_fasa": "Dunia dalam talian anda",
    "jenis": "satu",
-   "soalan": "Akaun media sosial atau permainan kamu peribadi atau awam?",
-   "dialog_baba": "Pintu akaun kamu terbuka atau berkunci?",
+   "soalan": "Akaun media sosial atau permainan anda peribadi atau awam?",
+   "dialog_baba": "Pintu akaun anda terbuka atau berkunci?",
    "pilihan": [
     {
      "teks": "Peribadi",
@@ -99,7 +99,7 @@
      "teks": "Awam",
      "skor": 2,
      "kritikal": false,
-     "nasihat": "Tukar akaun kepada peribadi supaya orang yang tidak kamu kenal tidak dapat melihat siaran kamu."
+     "nasihat": "Tukar akaun kepada peribadi supaya orang yang tidak anda kenal tidak dapat melihat siaran anda."
     },
     {
      "teks": "Tak tahu",
@@ -115,8 +115,8 @@
    "fasa": 2,
    "nama_fasa": "Kawan dalam talian",
    "jenis": "satu",
-   "soalan": "Dengan siapa kamu selalu berbual dalam talian?",
-   "dialog_baba": "Siapa kawan sembang kamu?",
+   "soalan": "Dengan siapa anda selalu berbual dalam talian?",
+   "dialog_baba": "Siapa kawan sembang anda?",
    "pilihan": [
     {
      "teks": "Kawan dan keluarga yang saya kenal",
@@ -128,13 +128,13 @@
      "teks": "Kawan yang saya kenal dalam permainan sahaja",
      "skor": 2,
      "kritikal": false,
-     "nasihat": "Kawan dalam permainan tetap orang yang belum kamu kenal. Jangan kongsi maklumat peribadi."
+     "nasihat": "Kawan dalam permainan tetap orang yang belum anda kenal. Jangan kongsi maklumat peribadi."
     },
     {
      "teks": "Orang baharu hampir setiap hari",
      "skor": 3,
      "kritikal": false,
-     "nasihat": "Berbual dengan ramai orang yang tidak kamu kenal meningkatkan risiko. Tetapkan sembang kepada kawan sahaja."
+     "nasihat": "Berbual dengan ramai orang yang tidak anda kenal meningkatkan risiko. Tetapkan sembang kepada kawan sahaja."
     }
    ],
    "id_asal": "AB11"
@@ -144,7 +144,7 @@
    "fasa": 2,
    "nama_fasa": "Kawan dalam talian",
    "jenis": "satu",
-   "soalan": "Ada orang tidak dikenali tanya tentang sekolah, rumah atau umur kamu?",
+   "soalan": "Ada orang tidak dikenali tanya tentang sekolah, rumah atau umur anda?",
    "dialog_baba": "Soalan peribadi? Mari kita siasat!",
    "pilihan": [
     {
@@ -157,13 +157,13 @@
      "teks": "Ya, tapi saya tak jawab",
      "skor": 1,
      "kritikal": false,
-     "nasihat": "Bagus! Teruskan menjaga maklumat peribadi kamu."
+     "nasihat": "Bagus! Teruskan menjaga maklumat peribadi anda."
     },
     {
      "teks": "Ya, dan saya jawab",
      "skor": 3,
      "kritikal": false,
-     "nasihat": "Maklumat itu boleh digunakan untuk mencari kamu. Beritahu ibu bapa supaya mereka boleh membantu."
+     "nasihat": "Maklumat itu boleh digunakan untuk mencari anda. Beritahu ibu bapa supaya mereka boleh membantu."
     }
    ],
    "id_asal": "AB18"
@@ -171,9 +171,9 @@
   {
    "id": "AB05",
    "fasa": 3,
-   "nama_fasa": "Pengalaman kamu",
+   "nama_fasa": "Pengalaman anda",
    "jenis": "satu",
-   "soalan": "Pernahkah orang tidak dikenali minta kamu rahsiakan perbualan?",
+   "soalan": "Pernahkah orang tidak dikenali minta anda rahsiakan perbualan?",
    "dialog_baba": "Rahsia? Lampu merah Baba berkelip!",
    "pilihan": [
     {
@@ -186,7 +186,7 @@
      "teks": "Ya",
      "skor": 3,
      "kritikal": false,
-     "nasihat": "Rahsia yang disuruh sorok daripada ibu bapa ialah tanda seseorang cuba memperdaya kamu. Ceritakan kepada orang dewasa."
+     "nasihat": "Rahsia yang disuruh sorok daripada ibu bapa ialah tanda seseorang cuba memperdaya anda. Ceritakan kepada orang dewasa."
     }
    ],
    "id_asal": "AB21"
@@ -194,9 +194,9 @@
   {
    "id": "AB06",
    "fasa": 3,
-   "nama_fasa": "Pengalaman kamu",
+   "nama_fasa": "Pengalaman anda",
    "jenis": "satu",
-   "soalan": "Pernahkah orang tidak dikenali minta gambar kamu?",
+   "soalan": "Pernahkah orang tidak dikenali minta gambar anda?",
    "dialog_baba": "Detektif Baba perlu tahu ini...",
    "pilihan": [
     {
@@ -215,7 +215,7 @@
      "teks": "Ya, dan saya dah hantar",
      "skor": 6,
      "kritikal": true,
-     "nasihat": "Kamu tidak bersalah. Jangan hantar lagi dan beritahu orang dewasa sekarang supaya mereka boleh membantu."
+     "nasihat": "Anda tidak bersalah. Jangan hantar lagi dan beritahu orang dewasa sekarang supaya mereka boleh membantu."
     }
    ],
    "id_asal": "AB23"
@@ -223,9 +223,9 @@
   {
    "id": "AB07",
    "fasa": 3,
-   "nama_fasa": "Pengalaman kamu",
+   "nama_fasa": "Pengalaman anda",
    "jenis": "satu",
-   "soalan": "Pernahkah kawan dalam talian ajak kamu berjumpa?",
+   "soalan": "Pernahkah kawan dalam talian ajak anda berjumpa?",
    "dialog_baba": "Ini soalan paling penting Baba...",
    "pilihan": [
     {
@@ -252,10 +252,10 @@
   {
    "id": "AB08",
    "fasa": 4,
-   "nama_fasa": "Apa yang kamu buat",
+   "nama_fasa": "Apa yang anda buat",
    "jenis": "satu",
-   "soalan": "Bila ada mesej pelik, apa yang kamu biasanya buat?",
-   "dialog_baba": "Apa langkah kamu, detektif muda?",
+   "soalan": "Bila ada mesej pelik, apa yang anda biasanya buat?",
+   "dialog_baba": "Apa langkah anda, detektif muda?",
    "pilihan": [
     {
      "teks": "Beritahu orang dewasa",
@@ -279,13 +279,13 @@
      "teks": "Balas mesej itu",
      "skor": 2,
      "kritikal": false,
-     "nasihat": "Membalas boleh membuatkan dia terus menghubungi kamu. Lebih baik sekat dan beritahu orang dewasa."
+     "nasihat": "Membalas boleh membuatkan dia terus menghubungi anda. Lebih baik sekat dan beritahu orang dewasa."
     },
     {
      "teks": "Ikut apa dia minta",
      "skor": 4,
      "kritikal": false,
-     "nasihat": "Kamu tidak perlu ikut sesiapa dalam talian. Berhenti dan beritahu orang dewasa."
+     "nasihat": "Anda tidak perlu ikut sesiapa dalam talian. Berhenti dan beritahu orang dewasa."
     }
    ],
    "id_asal": "AB31"
@@ -293,10 +293,10 @@
   {
    "id": "AB09",
    "fasa": 5,
-   "nama_fasa": "Perasaan kamu",
+   "nama_fasa": "Perasaan anda",
    "jenis": "satu",
-   "soalan": "Ada apa-apa dalam talian yang membuat kamu takut sekarang?",
-   "dialog_baba": "Baba ada di sini untuk kamu.",
+   "soalan": "Ada apa-apa dalam talian yang membuat anda takut sekarang?",
+   "dialog_baba": "Baba ada di sini untuk anda.",
    "pilihan": [
     {
      "teks": "Tidak",
@@ -308,13 +308,13 @@
      "teks": "Sedikit",
      "skor": 2,
      "kritikal": false,
-     "nasihat": "Ceritakan kepada orang dewasa supaya kamu tidak perlu takut seorang diri."
+     "nasihat": "Ceritakan kepada orang dewasa supaya anda tidak perlu takut seorang diri."
     },
     {
      "teks": "Ya, sangat takut",
      "skor": 5,
      "kritikal": false,
-     "nasihat": "Kamu tidak keseorangan. Beritahu orang dewasa sekarang atau hubungi Talian Kasih 15999."
+     "nasihat": "Anda tidak keseorangan. Beritahu orang dewasa sekarang atau hubungi Talian Kasih 15999."
     }
    ],
    "id_asal": "AB46"
@@ -322,9 +322,9 @@
   {
    "id": "AB10",
    "fasa": 5,
-   "nama_fasa": "Perasaan kamu",
+   "nama_fasa": "Perasaan anda",
    "jenis": "satu",
-   "soalan": "Mahu Baba bantu kamu bercakap dengan orang dewasa sekarang?",
+   "soalan": "Mahu Baba bantu anda bercakap dengan orang dewasa sekarang?",
    "dialog_baba": "Soalan terakhir! Baba sedia membantu.",
    "pilihan": [
     {
@@ -343,7 +343,7 @@
      "teks": "Ya",
      "skor": 2,
      "kritikal": false,
-     "nasihat": "Baba akan bawa kamu ke skrin Saya Perlukan Bantuan."
+     "nasihat": "Baba akan bawa anda ke skrin Saya Perlukan Bantuan."
     }
    ],
    "id_asal": "AB50"
@@ -355,17 +355,17 @@
    "label": "Selamat",
    "warna": "#2BB673",
    "reaksi": "Baba melompat gembira dan mengangguk",
-   "ringkasan": "Hebat! Kamu menggunakan internet dengan cara yang selamat dan bijak.",
+   "ringkasan": "Hebat! Anda menggunakan internet dengan cara yang selamat dan bijak.",
    "nasihat": [
     "Teruskan menggunakan nama samaran dan akaun peribadi.",
-    "Kekal berbual dengan orang yang kamu kenal dalam kehidupan sebenar.",
-    "Ceritakan kepada ibu bapa tentang aplikasi dan kawan dalam talian kamu.",
-    "Kongsi apa yang kamu tahu dengan kawan-kawan.",
+    "Kekal berbual dengan orang yang anda kenal dalam kehidupan sebenar.",
+    "Ceritakan kepada ibu bapa tentang aplikasi dan kawan dalam talian anda.",
+    "Kongsi apa yang anda tahu dengan kawan-kawan.",
     "Main Kuiz Pantas untuk kumpul bintang!"
    ],
    "dialog": [
-    "Kes ditutup! Detektif Baba sangat bangga dengan kamu!",
-    "Kamu sudah tahu cara menjaga diri di internet.",
+    "Kes ditutup! Detektif Baba sangat bangga dengan anda!",
+    "Anda sudah tahu cara menjaga diri di internet.",
     "Teruskan, dan ajak kawan-kawan belajar bersama!"
    ],
    "tindakan": [
@@ -390,7 +390,7 @@
    "label": "Berhati-hati",
    "warna": "#F5B700",
    "reaksi": "Baba memegang dagu sambil berfikir",
-   "ringkasan": "Kamu kebanyakannya selamat, tetapi ada beberapa tabiat yang boleh diperbaiki.",
+   "ringkasan": "Anda kebanyakannya selamat, tetapi ada beberapa tabiat yang boleh diperbaiki.",
    "nasihat": [
     "Tukar akaun kepada peribadi dan gambar profil kepada avatar.",
     "Gunakan peranti di ruang tamu, bukan dalam bilik tertutup.",
@@ -425,9 +425,9 @@
    "label": "Risiko tinggi",
    "warna": "#F07A1A",
    "reaksi": "Baba berdiri tegak dengan telinga tegak, berwaspada",
-   "ringkasan": "Ada tanda amaran dalam pengalaman dalam talian kamu. Kamu perlu berbincang dengan orang dewasa.",
+   "ringkasan": "Ada tanda amaran dalam pengalaman dalam talian anda. Anda perlu berbincang dengan orang dewasa.",
    "nasihat": [
-    "Ceritakan kepada ibu bapa, guru atau kaunselor tentang kawan dalam talian yang membuat kamu ragu.",
+    "Ceritakan kepada ibu bapa, guru atau kaunselor tentang kawan dalam talian yang membuat anda ragu.",
     "Simpan bukti dengan tangkap layar sebelum sekat.",
     "Jangan berpindah ke aplikasi lain atau simpan rahsia dengan orang tidak dikenali.",
     "Tolak hadiah dan jangan hantar gambar kepada sesiapa dalam talian.",
@@ -435,8 +435,8 @@
    ],
    "dialog": [
     "Detektif Baba nampak beberapa lampu merah...",
-    "Ini bukan salah kamu, tapi kita perlukan bantuan orang dewasa.",
-    "Jom ceritakan kepada orang yang kamu percayai hari ini juga."
+    "Ini bukan salah anda, tapi kita perlukan bantuan orang dewasa.",
+    "Jom ceritakan kepada orang yang anda percayai hari ini juga."
    ],
    "tindakan": [
     "bantuan",
@@ -460,18 +460,18 @@
    "tahap": "Merah",
    "label": "Bahaya: dapatkan bantuan sekarang",
    "warna": "#D7262E",
-   "reaksi": "Baba memakai topi polis dan memeluk kamu",
-   "ringkasan": "Kamu mungkin berada dalam keadaan yang berbahaya. Kamu tidak salah, dan kamu berhak mendapat bantuan sekarang.",
+   "reaksi": "Baba memakai topi polis dan memeluk anda",
+   "ringkasan": "Anda mungkin berada dalam keadaan yang berbahaya. Anda tidak salah, dan anda berhak mendapat bantuan sekarang.",
    "nasihat": [
     "Berhenti membalas orang itu dan jangan hantar apa-apa lagi.",
     "Jangan padam mesej; simpan sebagai bukti.",
-    "Beritahu ibu bapa, guru atau orang dewasa yang kamu percayai sekarang.",
+    "Beritahu ibu bapa, guru atau orang dewasa yang anda percayai sekarang.",
     "Hubungi Talian Kasih 15999 atau WhatsApp 019-261 5999.",
-    "Jika kamu dalam bahaya sekarang, hubungi 999."
+    "Jika anda dalam bahaya sekarang, hubungi 999."
    ],
    "dialog": [
-    "Detektif Baba sangat risau tentang kamu.",
-    "Dengar sini: ini BUKAN salah kamu. Kamu sangat berani kerana menjawab.",
+    "Detektif Baba sangat risau tentang anda.",
+    "Dengar sini: ini BUKAN salah anda. Anda sangat berani kerana menjawab.",
     "Jom tekan butang Bantuan. Baba akan tunjukkan siapa yang boleh menolong."
    ],
    "tindakan": [

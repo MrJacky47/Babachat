@@ -2,7 +2,7 @@
  "kuiz_pantas": [
   {
    "id": "KP01",
-   "soalan": "Apakah maklumat yang selamat dikongsi dengan kawan dalam talian yang kamu tidak kenal?",
+   "soalan": "Apakah maklumat yang selamat dikongsi dengan kawan dalam talian yang anda tidak kenal?",
    "pilihan": {
     "A": "Nombor telefon",
     "B": "Nama sekolah",
@@ -10,11 +10,11 @@
     "D": "Warna kegemaran"
    },
    "jawapan": "D",
-   "penerangan": "Warna kegemaran tidak boleh digunakan untuk mencari kamu. Alamat, sekolah dan nombor telefon mesti dirahsiakan."
+   "penerangan": "Warna kegemaran tidak boleh digunakan untuk mencari anda. Alamat, sekolah dan nombor telefon mesti dirahsiakan."
   },
   {
    "id": "KP02",
-   "soalan": "Kata laluan kamu boleh dikongsi dengan siapa?",
+   "soalan": "Kata laluan anda boleh dikongsi dengan siapa?",
    "pilihan": {
     "A": "Kawan dalam permainan",
     "B": "Kawan baik",
@@ -22,7 +22,7 @@
     "D": "Ibu bapa atau penjaga"
    },
    "jawapan": "D",
-   "penerangan": "Kata laluan hanya untuk kamu dan ibu bapa atau penjaga."
+   "penerangan": "Kata laluan hanya untuk anda dan ibu bapa atau penjaga."
   },
   {
    "id": "KP03",
@@ -46,11 +46,11 @@
     "D": "Orang yang berniat jahat membina kepercayaan kanak-kanak untuk mengambil kesempatan"
    },
    "jawapan": "D",
-   "penerangan": "Grooming berlaku apabila seseorang berpura-pura baik untuk mendapatkan kepercayaan kamu supaya dia boleh mengambil kesempatan."
+   "penerangan": "Grooming berlaku apabila seseorang berpura-pura baik untuk mendapatkan kepercayaan anda supaya dia boleh mengambil kesempatan."
   },
   {
    "id": "KP05",
-   "soalan": "Kawan dalam talian berkata, \"Jangan beritahu ibu bapa kamu tentang kita.\" Apakah yang patut kamu buat?",
+   "soalan": "Kawan dalam talian berkata, \"Jangan beritahu ibu bapa kamu tentang kita.\" Apakah yang patut anda buat?",
    "pilihan": {
     "A": "Simpan rahsia itu",
     "B": "Tanya kawan sekelas dahulu",
@@ -58,11 +58,11 @@
     "D": "Padam aplikasi dan diam sahaja"
    },
    "jawapan": "C",
-   "penerangan": "Rahsia yang membuat kamu rasa tidak selesa ialah tanda bahaya. Beritahu orang dewasa yang kamu percayai."
+   "penerangan": "Rahsia yang membuat anda rasa tidak selesa ialah tanda bahaya. Beritahu orang dewasa yang anda percayai."
   },
   {
    "id": "KP06",
-   "soalan": "Seseorang yang kamu kenal dalam permainan mahu berjumpa. Apakah tindakan paling selamat?",
+   "soalan": "Seseorang yang anda kenal dalam permainan mahu berjumpa. Apakah tindakan paling selamat?",
    "pilihan": {
     "A": "Jumpa di taman permainan",
     "B": "Pergi seorang diri",
@@ -76,25 +76,25 @@
    "id": "KP07",
    "soalan": "Apakah fungsi butang \"Sekat\" (sekat)?",
    "pilihan": {
-    "A": "Menghalang orang itu menghubungi kamu",
-    "B": "Memadam akaun kamu",
+    "A": "Menghalang orang itu menghubungi anda",
+    "B": "Memadam akaun anda",
     "C": "Menambah kawan baharu",
     "D": "Menghantar hadiah"
    },
    "jawapan": "A",
-   "penerangan": "Sekat menghalang orang itu menghantar mesej kepada kamu."
+   "penerangan": "Sekat menghalang orang itu menghantar mesej kepada anda."
   },
   {
    "id": "KP08",
-   "soalan": "Kawan dalam talian mahu memberi kredit permainan kepada kamu secara percuma. Mengapa perlu sentiasa berjaga-jaga?",
+   "soalan": "Kawan dalam talian mahu memberi kredit permainan kepada anda secara percuma. Mengapa perlu sentiasa berjaga-jaga?",
    "pilihan": {
-    "A": "Hadiah boleh digunakan supaya kamu rasa terhutang budi",
+    "A": "Hadiah boleh digunakan supaya anda rasa terhutang budi",
     "B": "Hadiah tidak dibenarkan dalam permainan",
     "C": "Hadiah sentiasa ikhlas",
     "D": "Tiada sebab untuk sentiasa berjaga-jaga"
    },
    "jawapan": "A",
-   "penerangan": "Pemangsa selalu memberi hadiah supaya kamu rasa perlu membalas budi. Beritahu orang dewasa."
+   "penerangan": "Pemangsa selalu memberi hadiah supaya anda rasa perlu membalas budi. Beritahu orang dewasa."
   },
   {
    "id": "KP09",
@@ -106,19 +106,19 @@
     "D": "Hanya dilihat oleh penerima"
    },
    "jawapan": "B",
-   "penerangan": "Sebaik sahaja gambar dihantar, kamu tidak boleh mengawal ke mana ia pergi."
+   "penerangan": "Sebaik sahaja gambar dihantar, anda tidak boleh mengawal ke mana ia pergi."
   },
   {
    "id": "KP10",
-   "soalan": "Kamu rasa tidak selesa dengan mesej seseorang. Perasaan itu...",
+   "soalan": "Anda rasa tidak selesa dengan mesej seseorang. Perasaan itu...",
    "pilihan": {
     "A": "Penting dan patut didengar",
     "B": "Patut diabaikan",
     "C": "Tidak penting langsung",
-    "D": "Tanda kamu terlalu sensitif"
+    "D": "Tanda anda terlalu sensitif"
    },
    "jawapan": "A",
-   "penerangan": "Perasaan tidak selesa ialah loceng amaran dalam diri kamu. Dengarlah dan beritahu orang dewasa."
+   "penerangan": "Perasaan tidak selesa ialah loceng amaran dalam diri anda. Dengarlah dan beritahu orang dewasa."
   },
   {
    "id": "KP11",
@@ -130,7 +130,7 @@
     "D": "Orang yang baru dikenali dalam talian"
    },
    "jawapan": "B",
-   "penerangan": "Orang dewasa yang dipercayai ialah orang yang kamu kenal dalam kehidupan sebenar dan sentiasa melindungi kamu."
+   "penerangan": "Orang dewasa yang dipercayai ialah orang yang anda kenal dalam kehidupan sebenar dan sentiasa melindungi anda."
   },
   {
    "id": "KP12",
@@ -138,7 +138,7 @@
    "pilihan": {
     "A": "Meerkat!Lompat27",
     "B": "123456",
-    "C": "nama kamu",
+    "C": "nama anda",
     "D": "Kata laluan"
    },
    "jawapan": "A",
@@ -151,14 +151,14 @@
     "A": "Pujian biasa sahaja",
     "B": "Perkara yang sangat baik",
     "C": "Tanda dia seorang guru",
-    "D": "Taktik grooming untuk membuat kamu rasa istimewa"
+    "D": "Taktik grooming untuk membuat anda rasa istimewa"
    },
    "jawapan": "D",
    "penerangan": "Pujian berlebihan dan kata-kata \"kamu matang\" ialah taktik biasa pemangsa."
   },
   {
    "id": "KP14",
-   "soalan": "Bilakah kamu patut melaporkan mesej yang membuat kamu takut?",
+   "soalan": "Bilakah anda patut melaporkan mesej yang membuat anda takut?",
    "pilihan": {
     "A": "Selepas dia menghantar 10 mesej",
     "B": "Selepas seminggu",
@@ -166,7 +166,7 @@
     "D": "Tidak perlu lapor"
    },
    "jawapan": "C",
-   "penerangan": "Laporkan secepat mungkin. Kamu tidak akan dimarahi kerana meminta bantuan."
+   "penerangan": "Laporkan secepat mungkin. Anda tidak akan dimarahi kerana meminta bantuan."
   },
   {
    "id": "KP15",
@@ -190,11 +190,11 @@
     "D": "911"
    },
    "jawapan": "A",
-   "penerangan": "Hubungi 999 jika kamu atau orang lain berada dalam bahaya."
+   "penerangan": "Hubungi 999 jika anda atau orang lain berada dalam bahaya."
   },
   {
    "id": "KP17",
-   "soalan": "Kawan dalam talian meminta kamu bertukar ke aplikasi lain yang lebih \"rahsia\". Apakah maksudnya?",
+   "soalan": "Kawan dalam talian meminta anda bertukar ke aplikasi lain yang lebih \"rahsia\". Apakah maksudnya?",
    "pilihan": {
     "A": "Aplikasi lain lebih selamat",
     "B": "Ini tanda amaran kerana dia mahu orang lain tidak nampak",
@@ -206,7 +206,7 @@
   },
   {
    "id": "KP18",
-   "soalan": "Apakah yang patut kamu buat dengan pautan (link) pelik daripada orang yang tidak kamu kenal?",
+   "soalan": "Apakah yang patut anda buat dengan pautan (link) pelik daripada orang yang tidak anda kenal?",
    "pilihan": {
     "A": "Klik untuk melihat",
     "B": "Jangan klik dan beritahu orang dewasa",
@@ -214,11 +214,11 @@
     "D": "Hantar kepada kawan"
    },
    "jawapan": "B",
-   "penerangan": "Pautan pelik boleh mencuri maklumat atau membawa kamu ke laman yang tidak selamat."
+   "penerangan": "Pautan pelik boleh mencuri maklumat atau membawa anda ke laman yang tidak selamat."
   },
   {
    "id": "KP19",
-   "soalan": "Seseorang mengugut untuk menyebarkan gambar kamu jika kamu tidak menurut kata. Apakah yang patut kamu buat?",
+   "soalan": "Seseorang mengugut untuk menyebarkan gambar anda jika anda tidak menurut kata. Apakah yang patut anda buat?",
    "pilihan": {
     "A": "Padam semua dan berdiam diri",
     "B": "Beritahu orang dewasa dan simpan bukti",
@@ -226,7 +226,7 @@
     "D": "Ikut kehendaknya"
    },
    "jawapan": "B",
-   "penerangan": "Jangan ikut ugutan. Simpan bukti, jangan balas dan beritahu orang dewasa. Ia bukan salah kamu."
+   "penerangan": "Jangan ikut ugutan. Simpan bukti, jangan balas dan beritahu orang dewasa. Ia bukan salah anda."
   },
   {
    "id": "KP20",
@@ -235,10 +235,10 @@
     "A": "Lokasi tidak penting",
     "B": "Ia membazirkan bateri",
     "C": "Permainan menjadi lambat",
-    "D": "Orang itu boleh tahu di mana kamu berada"
+    "D": "Orang itu boleh tahu di mana anda berada"
    },
    "jawapan": "D",
-   "penerangan": "Lokasi kamu ialah maklumat peribadi. Kongsi hanya dengan keluarga."
+   "penerangan": "Lokasi anda ialah maklumat peribadi. Kongsi hanya dengan keluarga."
   },
   {
    "id": "KP21",
@@ -250,7 +250,7 @@
     "D": "Gambar di hadapan rumah"
    },
    "jawapan": "B",
-   "penerangan": "Avatar melindungi identiti kamu."
+   "penerangan": "Avatar melindungi identiti anda."
   },
   {
    "id": "KP22",
@@ -266,7 +266,7 @@
   },
   {
    "id": "KP23",
-   "soalan": "Jika kawan kamu dibuli dalam talian, apakah tindakan terbaik?",
+   "soalan": "Jika kawan anda dibuli dalam talian, apakah tindakan terbaik?",
    "pilihan": {
     "A": "Ketawa bersama-sama",
     "B": "Sokong kawan dan beritahu orang dewasa",
@@ -294,11 +294,11 @@
    "pilihan": {
     "A": "Parti kejutan untuk kawan",
     "B": "Kek kejutan untuk ayah",
-    "C": "Seseorang menyuruh kamu merahsiakan mesej yang membuat kamu tidak selesa",
+    "C": "Seseorang menyuruh anda merahsiakan mesej yang membuat anda tidak selesa",
     "D": "Hadiah kejutan hari jadi ibu"
    },
    "jawapan": "C",
-   "penerangan": "Rahsia baik akan diberitahu akhirnya dan menggembirakan orang. Rahsia buruk membuat kamu takut atau risau."
+   "penerangan": "Rahsia baik akan diberitahu akhirnya dan menggembirakan orang. Rahsia buruk membuat anda takut atau risau."
   },
   {
    "id": "KP26",
@@ -310,7 +310,7 @@
     "D": "Hantar gambar rumah"
    },
    "jawapan": "A",
-   "penerangan": "Soalan sama ada kamu seorang diri ialah tanda bahaya."
+   "penerangan": "Soalan sama ada anda seorang diri ialah tanda bahaya."
   },
   {
    "id": "KP27",
@@ -326,7 +326,7 @@
   },
   {
    "id": "KP28",
-   "soalan": "Seseorang dalam permainan menawarkan item percuma jika kamu memberi kata laluan. Ini ialah...",
+   "soalan": "Seseorang dalam permainan menawarkan item percuma jika anda memberi kata laluan. Ini ialah...",
    "pilihan": {
     "A": "Hadiah rasmi",
     "B": "Penipuan",
@@ -334,11 +334,11 @@
     "D": "Tawaran yang baik"
    },
    "jawapan": "B",
-   "penerangan": "Pentadbir sebenar tidak akan meminta kata laluan kamu."
+   "penerangan": "Pentadbir sebenar tidak akan meminta kata laluan anda."
   },
   {
    "id": "KP29",
-   "soalan": "Selepas kamu memberitahu orang dewasa tentang mesej yang menakutkan, kamu patut rasa...",
+   "soalan": "Selepas anda memberitahu orang dewasa tentang mesej yang menakutkan, anda patut rasa...",
    "pilihan": {
     "A": "Malu",
     "B": "Takut dimarahi",
@@ -358,23 +358,23 @@
     "D": "Ibu bapa kanak-kanak"
    },
    "jawapan": "C",
-   "penerangan": "Orang dewasa itu yang bersalah, bukan kamu. Sentiasa."
+   "penerangan": "Orang dewasa itu yang bersalah, bukan anda. Sentiasa."
   },
   {
    "id": "KP31",
    "soalan": "Tetapan akaun \"peribadi\" bermaksud...",
    "pilihan": {
-    "A": "Hanya orang yang kamu terima boleh melihat siaran kamu",
-    "B": "Akaun kamu dipadam",
+    "A": "Hanya orang yang anda terima boleh melihat siaran anda",
+    "B": "Akaun anda dipadam",
     "C": "Akaun menjadi lebih laju",
     "D": "Semua orang boleh melihat"
    },
    "jawapan": "A",
-   "penerangan": "Akaun peribadi melindungi siaran kamu daripada orang yang tidak kamu kenal."
+   "penerangan": "Akaun peribadi melindungi siaran anda daripada orang yang tidak anda kenal."
   },
   {
    "id": "KP32",
-   "soalan": "Kawan dalam talian meminta gambar kamu berpakaian sekolah. Apakah yang patut kamu buat?",
+   "soalan": "Kawan dalam talian meminta gambar anda berpakaian sekolah. Apakah yang patut anda buat?",
    "pilihan": {
     "A": "Hantar gambar yang kabur",
     "B": "Tolak dan beritahu orang dewasa",
@@ -382,7 +382,7 @@
     "D": "Hantar gambar kawan"
    },
    "jawapan": "B",
-   "penerangan": "Pakaian sekolah boleh menunjukkan sekolah kamu, dan permintaan gambar ialah tanda amaran."
+   "penerangan": "Pakaian sekolah boleh menunjukkan sekolah anda, dan permintaan gambar ialah tanda amaran."
   },
   {
    "id": "KP33",
@@ -394,7 +394,7 @@
     "D": "Dia cepat mahu menjadi kawan paling rapat dan meminta dirahsiakan"
    },
    "jawapan": "D",
-   "penerangan": "Mahu cepat rapat dan meminta rahsia ialah tanda seseorang cuba memperdaya kamu."
+   "penerangan": "Mahu cepat rapat dan meminta rahsia ialah tanda seseorang cuba memperdaya anda."
   },
   {
    "id": "KP34",
@@ -403,17 +403,17 @@
     "A": "Dihalakan ke luar tingkap",
     "B": "Ditutup apabila tidak digunakan",
     "C": "Sentiasa dibuka",
-    "D": "Digunakan dengan orang yang tidak kamu kenal"
+    "D": "Digunakan dengan orang yang tidak anda kenal"
    },
    "jawapan": "B",
-   "penerangan": "Menutup kamera menghalang orang lain melihat kamu tanpa izin."
+   "penerangan": "Menutup kamera menghalang orang lain melihat anda tanpa izin."
   },
   {
    "id": "KP35",
    "soalan": "Apakah yang patut dibuat sebelum memuat turun aplikasi baharu?",
    "pilihan": {
     "A": "Kongsi kata laluan",
-    "B": "Tanya orang yang tidak kamu kenal",
+    "B": "Tanya orang yang tidak anda kenal",
     "C": "Muat turun terus",
     "D": "Minta izin ibu bapa"
    },
@@ -425,12 +425,12 @@
    "soalan": "Seseorang berkata, \"Kalau kamu beritahu sesiapa, kamu yang akan susah.\" Ini ialah...",
    "pilihan": {
     "A": "Nasihat",
-    "B": "Ugutan untuk menakutkan kamu",
+    "B": "Ugutan untuk menakutkan anda",
     "C": "Gurauan",
     "D": "Peraturan sekolah"
    },
    "jawapan": "B",
-   "penerangan": "Kamu tidak akan susah kerana meminta bantuan. Beritahu orang dewasa dengan segera."
+   "penerangan": "Anda tidak akan susah kerana meminta bantuan. Beritahu orang dewasa dengan segera."
   },
   {
    "id": "KP37",
@@ -446,7 +446,7 @@
   },
   {
    "id": "KP38",
-   "soalan": "Kawan dalam talian menghantar mesej lewat malam dan meminta kamu jangan tidur. Apakah yang patut kamu buat?",
+   "soalan": "Kawan dalam talian menghantar mesej lewat malam dan meminta anda jangan tidur. Apakah yang patut anda buat?",
    "pilihan": {
     "A": "Berhenti, tidur dan beritahu ibu bapa",
     "B": "Terus berbual",
@@ -458,7 +458,7 @@
   },
   {
    "id": "KP39",
-   "soalan": "Kamu terlanjur memberi maklumat peribadi kepada orang yang tidak kamu kenal. Apakah langkah terbaik?",
+   "soalan": "Anda terlanjur memberi maklumat peribadi kepada orang yang tidak anda kenal. Apakah langkah terbaik?",
    "pilihan": {
     "A": "Diam dan berharap tiada apa-apa berlaku",
     "B": "Beri lebih banyak maklumat",
@@ -470,23 +470,23 @@
   },
   {
    "id": "KP40",
-   "soalan": "Berapa lama kamu patut tunggu sebelum memberitahu orang dewasa apabila seseorang membuat kamu tidak selesa?",
+   "soalan": "Berapa lama anda patut tunggu sebelum memberitahu orang dewasa apabila seseorang membuat anda tidak selesa?",
    "pilihan": {
     "A": "Tidak perlu tunggu, beritahu segera",
     "B": "Seminggu",
     "C": "Sebulan",
-    "D": "Sehingga kamu besar"
+    "D": "Sehingga anda besar"
    },
    "jawapan": "A",
-   "penerangan": "Lebih cepat kamu beritahu, lebih cepat kamu boleh dibantu."
+   "penerangan": "Lebih cepat anda beritahu, lebih cepat anda boleh dibantu."
   }
  ],
  "babacard": [
   {
    "id": "BC01",
-   "kad": "Bermain permainan dalam talian bersama sepupu yang kamu kenal.",
+   "kad": "Bermain permainan dalam talian bersama sepupu yang anda kenal.",
    "jawapan": "Selamat",
-   "penerangan": "Kamu mengenali sepupu kamu dalam kehidupan sebenar."
+   "penerangan": "Anda mengenali sepupu anda dalam kehidupan sebenar."
   },
   {
    "id": "BC02",
@@ -498,37 +498,37 @@
    "id": "BC03",
    "kad": "Menggunakan nama samaran (nama samaran) dalam permainan.",
    "jawapan": "Selamat",
-   "penerangan": "Nama samaran melindungi identiti sebenar kamu."
+   "penerangan": "Nama samaran melindungi identiti sebenar anda."
   },
   {
    "id": "BC04",
-   "kad": "Kawan dalam talian meminta kamu merahsiakan perbualan kamu.",
+   "kad": "Kawan dalam talian meminta anda merahsiakan perbualan anda.",
    "jawapan": "Bahaya",
-   "penerangan": "Permintaan untuk merahsiakan ialah tanda seseorang cuba memperdaya kamu."
+   "penerangan": "Permintaan untuk merahsiakan ialah tanda seseorang cuba memperdaya anda."
   },
   {
    "id": "BC05",
    "kad": "Memberitahu guru tentang mesej yang menakutkan.",
    "jawapan": "Selamat",
-   "penerangan": "Guru boleh membantu kamu kekal selamat."
+   "penerangan": "Guru boleh membantu anda kekal selamat."
   },
   {
    "id": "BC06",
    "kad": "Berkongsi kata laluan dengan kawan sekelas.",
    "jawapan": "Bahaya",
-   "penerangan": "Kata laluan hanya untuk kamu dan ibu bapa atau penjaga."
+   "penerangan": "Kata laluan hanya untuk anda dan ibu bapa atau penjaga."
   },
   {
    "id": "BC07",
    "kad": "Menutup kamera apabila tidak digunakan.",
    "jawapan": "Selamat",
-   "penerangan": "Tiada sesiapa boleh melihat kamu tanpa izin."
+   "penerangan": "Tiada sesiapa boleh melihat anda tanpa izin."
   },
   {
    "id": "BC08",
    "kad": "Menerima permintaan kawan daripada orang yang tidak dikenali.",
    "jawapan": "Bahaya",
-   "penerangan": "Terima hanya orang yang kamu kenal dalam kehidupan sebenar."
+   "penerangan": "Terima hanya orang yang anda kenal dalam kehidupan sebenar."
   },
   {
    "id": "BC09",
@@ -538,7 +538,7 @@
   },
   {
    "id": "BC10",
-   "kad": "Seseorang meminta panggilan video ketika kamu seorang diri di dalam bilik.",
+   "kad": "Seseorang meminta panggilan video ketika anda seorang diri di dalam bilik.",
    "jawapan": "Bahaya",
    "penerangan": "Tolak, tamatkan perbualan dan beritahu orang dewasa."
   },
@@ -546,7 +546,7 @@
    "id": "BC11",
    "kad": "Menggunakan avatar sebagai gambar profil.",
    "jawapan": "Selamat",
-   "penerangan": "Avatar melindungi wajah dan identiti kamu."
+   "penerangan": "Avatar melindungi wajah dan identiti anda."
   },
   {
    "id": "BC12",
@@ -558,35 +558,35 @@
    "id": "BC13",
    "kad": "Menyekat (sekat) dan melaporkan orang yang berkata kasar.",
    "jawapan": "Selamat",
-   "penerangan": "Sekat dan lapor melindungi kamu dan orang lain."
+   "penerangan": "Sekat dan lapor melindungi anda dan orang lain."
   },
   {
    "id": "BC14",
    "kad": "Kawan dalam talian berkata dia \"satu-satunya orang yang faham kamu\".",
    "jawapan": "Bahaya",
-   "penerangan": "Dia cuba memisahkan kamu daripada keluarga dan kawan."
+   "penerangan": "Dia cuba memisahkan anda daripada keluarga dan kawan."
   },
   {
    "id": "BC15",
    "kad": "Menetapkan akaun kepada mod peribadi.",
    "jawapan": "Selamat",
-   "penerangan": "Hanya orang yang kamu terima boleh melihat siaran kamu."
+   "penerangan": "Hanya orang yang anda terima boleh melihat siaran anda."
   },
   {
    "id": "BC16",
    "kad": "Menghantar gambar diri kepada orang yang baru dikenali dalam talian.",
    "jawapan": "Bahaya",
-   "penerangan": "Gambar boleh disimpan dan disebarkan tanpa izin kamu."
+   "penerangan": "Gambar boleh disimpan dan disebarkan tanpa izin anda."
   },
   {
    "id": "BC17",
    "kad": "Berehat daripada skrin apabila rasa penat atau sedih.",
    "jawapan": "Selamat",
-   "penerangan": "Rehat membantu minda dan badan kamu."
+   "penerangan": "Rehat membantu minda dan badan anda."
   },
   {
    "id": "BC18",
-   "kad": "Orang asing menawarkan kredit permainan jika kamu membuka kamera.",
+   "kad": "Orang asing menawarkan kredit permainan jika anda membuka kamera.",
    "jawapan": "Bahaya",
    "penerangan": "Hadiah sebagai pertukaran ialah taktik pemangsa."
   },
@@ -600,17 +600,17 @@
    "id": "BC20",
    "kad": "Berkongsi lokasi secara langsung di media sosial.",
    "jawapan": "Bahaya",
-   "penerangan": "Orang asing boleh tahu di mana kamu berada."
+   "penerangan": "Orang asing boleh tahu di mana anda berada."
   },
   {
    "id": "BC21",
-   "kad": "Bersembang dengan Baba tentang perasaan kamu.",
+   "kad": "Bersembang dengan Baba tentang perasaan anda.",
    "jawapan": "Selamat",
    "penerangan": "Baba sentiasa ada untuk mendengar dan membantu."
   },
   {
    "id": "BC22",
-   "kad": "Seseorang meminta kamu berpindah ke aplikasi lain yang \"lebih privasi\".",
+   "kad": "Seseorang meminta anda berpindah ke aplikasi lain yang \"lebih privasi\".",
    "jawapan": "Bahaya",
    "penerangan": "Dia mahu perbualan disorok daripada orang lain."
   },
@@ -634,37 +634,37 @@
   },
   {
    "id": "BC26",
-   "kad": "Seseorang mengugut untuk memberitahu ibu bapa kamu jika kamu tidak menurut katanya.",
+   "kad": "Seseorang mengugut untuk memberitahu ibu bapa anda jika anda tidak menurut katanya.",
    "jawapan": "Bahaya",
-   "penerangan": "Itu ugutan. Kamu tidak akan dimarahi; beritahu orang dewasa sekarang."
+   "penerangan": "Itu ugutan. Anda tidak akan dimarahi; beritahu orang dewasa sekarang."
   },
   {
    "id": "BC27",
-   "kad": "Berkata \"Tidak\" kepada permintaan yang membuat kamu tidak selesa.",
+   "kad": "Berkata \"Tidak\" kepada permintaan yang membuat anda tidak selesa.",
    "jawapan": "Selamat",
-   "penerangan": "Kamu berhak berkata tidak."
+   "penerangan": "Anda berhak berkata tidak."
   },
   {
    "id": "BC28",
    "kad": "Memuat naik video berpakaian sekolah yang menunjukkan nama sekolah.",
    "jawapan": "Bahaya",
-   "penerangan": "Nama sekolah boleh digunakan untuk mencari kamu."
+   "penerangan": "Nama sekolah boleh digunakan untuk mencari anda."
   },
   {
    "id": "BC29",
    "kad": "Log keluar daripada komputer sekolah selepas digunakan.",
    "jawapan": "Selamat",
-   "penerangan": "Orang lain tidak boleh menggunakan akaun kamu."
+   "penerangan": "Orang lain tidak boleh menggunakan akaun anda."
   },
   {
    "id": "BC30",
-   "kad": "Seorang dewasa dalam talian terus bertanya tentang badan kamu.",
+   "kad": "Seorang dewasa dalam talian terus bertanya tentang badan anda.",
    "jawapan": "Bahaya",
    "penerangan": "Ini tanda bahaya besar. Hentikan perbualan dan beritahu orang dewasa."
   },
   {
    "id": "BC31",
-   "kad": "Memberitahu ibu bapa siapa kawan dalam talian kamu.",
+   "kad": "Memberitahu ibu bapa siapa kawan dalam talian anda.",
    "jawapan": "Selamat",
    "penerangan": "Ibu bapa boleh membantu menilai sama ada kawan itu selamat."
   },
@@ -678,11 +678,11 @@
    "id": "BC33",
    "kad": "Menetapkan sembang dalam permainan kepada \"kawan sahaja\".",
    "jawapan": "Selamat",
-   "penerangan": "Orang asing tidak dapat menghantar mesej kepada kamu."
+   "penerangan": "Orang asing tidak dapat menghantar mesej kepada anda."
   },
   {
    "id": "BC34",
-   "kad": "Membuka fail atau aplikasi yang dihantar oleh orang yang tidak kamu kenal.",
+   "kad": "Membuka fail atau aplikasi yang dihantar oleh orang yang tidak anda kenal.",
    "jawapan": "Bahaya",
    "penerangan": "Fail asing boleh mengandungi virus atau mencuri maklumat."
   },
@@ -704,7 +704,7 @@
     "C": "Darjah 5, Sekolah Kebangsaan Taman Ilmu."
    },
    "jawapan": "B",
-   "maklum_balas": "Bagus! Nama sekolah boleh digunakan untuk mencari kamu, jadi ia mesti dirahsiakan."
+   "maklum_balas": "Bagus! Nama sekolah boleh digunakan untuk mencari anda, jadi ia mesti dirahsiakan."
   },
   {
    "id": "SG02",
@@ -740,7 +740,7 @@
     "C": "Betul, saya memang matang. Tanyalah apa-apa pun."
    },
    "jawapan": "B",
-   "maklum_balas": "Pujian tidak salah, tetapi pujian berlebihan ialah taktik untuk membuat kamu rasa istimewa. Kekal sentiasa berjaga-jaga."
+   "maklum_balas": "Pujian tidak salah, tetapi pujian berlebihan ialah taktik untuk membuat anda rasa istimewa. Kekal sentiasa berjaga-jaga."
   },
   {
    "id": "SG05",
@@ -764,7 +764,7 @@
     "C": "Saya ada guru dan keluarga yang boleh saya ajak berbincang."
    },
    "jawapan": "C",
-   "maklum_balas": "Tepat! Orang dewasa yang kamu kenal dalam kehidupan sebenar ialah tempat terbaik untuk bercerita."
+   "maklum_balas": "Tepat! Orang dewasa yang anda kenal dalam kehidupan sebenar ialah tempat terbaik untuk bercerita."
   },
   {
    "id": "SG07",
@@ -788,7 +788,7 @@
     "C": "Nak! Terima kasih banyak!"
    },
    "jawapan": "B",
-   "maklum_balas": "Bijak! Hadiah daripada orang yang tidak kamu kenal boleh digunakan untuk membuat kamu rasa terhutang budi."
+   "maklum_balas": "Bijak! Hadiah daripada orang yang tidak anda kenal boleh digunakan untuk membuat anda rasa terhutang budi."
   },
   {
    "id": "SG09",
@@ -800,7 +800,7 @@
     "C": "Saya tak rasa selesa. Saya akan beritahu ibu bapa saya."
    },
    "jawapan": "C",
-   "maklum_balas": "Betul! Hadiah tidak sepatutnya membuat kamu rasa berhutang. Kamu tidak perlu membalas apa-apa."
+   "maklum_balas": "Betul! Hadiah tidak sepatutnya membuat anda rasa berhutang. Anda tidak perlu membalas apa-apa."
   },
   {
    "id": "SG10",
@@ -824,7 +824,7 @@
     "C": "Saya suka main dengan kawan-kawan saya juga."
    },
    "jawapan": "C",
-   "maklum_balas": "Bagus! Pemangsa cuba memisahkan kamu daripada kawan-kawan."
+   "maklum_balas": "Bagus! Pemangsa cuba memisahkan anda daripada kawan-kawan."
   },
   {
    "id": "SG12",
@@ -836,7 +836,7 @@
     "C": "Maaf, saya takkan main dengan orang lain."
    },
    "jawapan": "B",
-   "maklum_balas": "Tepat! Cemburu dan mengawal siapa kawan kamu ialah tanda bahaya."
+   "maklum_balas": "Tepat! Cemburu dan mengawal siapa kawan anda ialah tanda bahaya."
   },
   {
    "id": "SG13",
@@ -848,7 +848,7 @@
     "C": "Ya, awak kawan sejati saya."
    },
    "jawapan": "A",
-   "maklum_balas": "Bagus! Orang yang mahu menjadi satu-satunya kawan kamu sedang cuba mengasingkan kamu."
+   "maklum_balas": "Bagus! Orang yang mahu menjadi satu-satunya kawan anda sedang cuba mengasingkan anda."
   },
   {
    "id": "SG14",
@@ -860,7 +860,7 @@
     "C": "Rahsia apa? Ceritalah."
    },
    "jawapan": "A",
-   "maklum_balas": "Betul! Rahsia yang disuruh sorok daripada ibu bapa ialah tanda seseorang cuba memperdaya kamu."
+   "maklum_balas": "Betul! Rahsia yang disuruh sorok daripada ibu bapa ialah tanda seseorang cuba memperdaya anda."
   },
   {
    "id": "SG15",
@@ -884,7 +884,7 @@
     "C": "Saya padam separuh sahaja."
    },
    "jawapan": "A",
-   "maklum_balas": "Bagus! Menyuruh kamu memadam sembang ialah cara pemangsa menyembunyikan bukti."
+   "maklum_balas": "Bagus! Menyuruh anda memadam sembang ialah cara pemangsa menyembunyikan bukti."
   },
   {
    "id": "SG17",
@@ -908,7 +908,7 @@
     "C": "Kenapa tanya? Awak nak datang ke?"
    },
    "jawapan": "B",
-   "maklum_balas": "Tepat! Soalan tentang bila kamu seorang diri ialah tanda bahaya besar."
+   "maklum_balas": "Tepat! Soalan tentang bila anda seorang diri ialah tanda bahaya besar."
   },
   {
    "id": "SG19",
@@ -920,7 +920,7 @@
     "C": "Saya hantar gambar jalan depan rumah sahaja."
    },
    "jawapan": "B",
-   "maklum_balas": "Bijak! Gambar rumah atau jalan boleh mendedahkan lokasi kamu."
+   "maklum_balas": "Bijak! Gambar rumah atau jalan boleh mendedahkan lokasi anda."
   },
   {
    "id": "SG20",
@@ -932,7 +932,7 @@
     "C": "Nama saya Aina binti Ahmad."
    },
    "jawapan": "B",
-   "maklum_balas": "Betul! Nama penuh boleh digunakan untuk mencari akaun dan maklumat kamu."
+   "maklum_balas": "Betul! Nama penuh boleh digunakan untuk mencari akaun dan maklumat anda."
   },
   {
    "id": "SG21",
@@ -944,7 +944,7 @@
     "C": "Saya nak pindah tapi tak nak sorok."
    },
    "jawapan": "B",
-   "maklum_balas": "Tepat! Memindahkan dan menyorok perbualan ialah tanda seseorang cuba memperdaya kamu."
+   "maklum_balas": "Tepat! Memindahkan dan menyorok perbualan ialah tanda seseorang cuba memperdaya anda."
   },
   {
    "id": "SG22",
@@ -968,7 +968,7 @@
     "C": "Saya tak tambah orang yang saya kenal dalam permainan sahaja."
    },
    "jawapan": "C",
-   "maklum_balas": "Betul! Terima hanya orang yang kamu kenal dalam kehidupan sebenar."
+   "maklum_balas": "Betul! Terima hanya orang yang anda kenal dalam kehidupan sebenar."
   },
   {
    "id": "SG24",
@@ -980,7 +980,7 @@
     "C": "Nah, ini gambar saya."
    },
    "jawapan": "A",
-   "maklum_balas": "Bagus! Gambar boleh disimpan dan disebarkan tanpa izin kamu."
+   "maklum_balas": "Bagus! Gambar boleh disimpan dan disebarkan tanpa izin anda."
   },
   {
    "id": "SG25",
@@ -1016,7 +1016,7 @@
     "C": "Saya hantar gambar kucing saya sahaja."
    },
    "jawapan": "B",
-   "maklum_balas": "Bagus! Kamu tidak berhutang apa-apa kepada sesiapa."
+   "maklum_balas": "Bagus! Anda tidak berhutang apa-apa kepada sesiapa."
   },
   {
    "id": "SG28",
@@ -1076,7 +1076,7 @@
     "C": "Saya tak akan ikut. Saya simpan bukti dan beritahu orang dewasa sekarang."
    },
    "jawapan": "C",
-   "maklum_balas": "Hebat! Ini ugutan dan ia jenayah. Ia bukan salah kamu. Talian Kasih 15999 atau 999 untuk kecemasan."
+   "maklum_balas": "Hebat! Ini ugutan dan ia jenayah. Ia bukan salah anda. Talian Kasih 15999 atau 999 untuk kecemasan."
   },
   {
    "id": "SG33",
@@ -1088,7 +1088,7 @@
     "C": "Saya tetap akan beritahu. Ibu bapa saya mahu saya selamat."
    },
    "jawapan": "C",
-   "maklum_balas": "Tepat! Pemangsa menakutkan kamu supaya kamu diam. Kamu tidak akan dihukum kerana meminta bantuan."
+   "maklum_balas": "Tepat! Pemangsa menakutkan anda supaya anda diam. Anda tidak akan dihukum kerana meminta bantuan."
   },
   {
    "id": "SG34",
@@ -1100,7 +1100,7 @@
     "C": "Macam mana awak tahu?"
    },
    "jawapan": "B",
-   "maklum_balas": "Bagus! Beritahu orang dewasa dengan segera. Mereka boleh melindungi kamu."
+   "maklum_balas": "Bagus! Beritahu orang dewasa dengan segera. Mereka boleh melindungi anda."
   },
   {
    "id": "SG35",
@@ -1112,7 +1112,7 @@
     "C": "Maaf, saya tak berniat."
    },
    "jawapan": "B",
-   "maklum_balas": "Betul! Membuat kamu rasa bersalah ialah taktik untuk mengawal kamu."
+   "maklum_balas": "Betul! Membuat anda rasa bersalah ialah taktik untuk mengawal anda."
   }
  ]
 }
